@@ -1,0 +1,776 @@
+{
+  "fixed": {
+    "summary": {
+      "count": 14,
+      "words_min": 23,
+      "words_median": 48.5,
+      "words_mean": 54.29,
+      "words_max": 100,
+      "complete": 12,
+      "broken_blocks": 2
+    },
+    "broken": [
+      {
+        "document": "D07",
+        "section": "Раздел 7, пункты 7.7–7.8",
+        "start": 55
+      },
+      {
+        "document": "D10",
+        "section": "Раздел 4, пункты 4.2–4.5",
+        "start": 64
+      }
+    ],
+    "trials": [
+      {
+        "id": "Q01",
+        "complete": true,
+        "covered": [
+          "cert-office",
+          "cert-online"
+        ],
+        "top": [
+          {
+            "chunk": "D04-fixed-601512b25461a5ee",
+            "score": 3.029173
+          },
+          {
+            "chunk": "D03-fixed-2fa5f35cdc75e32d",
+            "score": 3.020415
+          },
+          {
+            "chunk": "D01-fixed-db9dd74538d455c2",
+            "score": 2.949256
+          },
+          {
+            "chunk": "D06-fixed-5b67646e1552bc90",
+            "score": 2.479696
+          },
+          {
+            "chunk": "D06-fixed-64006c2c739a1a38",
+            "score": 2.201401
+          }
+        ]
+      },
+      {
+        "id": "Q02",
+        "complete": true,
+        "covered": [
+          "cert-online",
+          "cert-types",
+          "income"
+        ],
+        "top": [
+          {
+            "chunk": "D09-fixed-9cb8d4eec1c74136",
+            "score": 13.980419
+          },
+          {
+            "chunk": "D01-fixed-db9dd74538d455c2",
+            "score": 3.120464
+          },
+          {
+            "chunk": "D02-fixed-5f70937c306cf1b9",
+            "score": 1.993857
+          },
+          {
+            "chunk": "D06-fixed-5b67646e1552bc90",
+            "score": 1.325386
+          },
+          {
+            "chunk": "D07-fixed-ed73d0e26370f72d",
+            "score": 1.064491
+          }
+        ]
+      },
+      {
+        "id": "Q03",
+        "complete": true,
+        "covered": [
+          "calendar-url"
+        ],
+        "top": [
+          {
+            "chunk": "D08-fixed-72b33c8fd52a04b1",
+            "score": 21.40805
+          },
+          {
+            "chunk": "D11-fixed-6f2203efd72aba2c",
+            "score": 8.348206
+          },
+          {
+            "chunk": "D03-fixed-2fa5f35cdc75e32d",
+            "score": 4.713203
+          },
+          {
+            "chunk": "D07-fixed-ed73d0e26370f72d",
+            "score": 3.40571
+          },
+          {
+            "chunk": "D06-fixed-5b67646e1552bc90",
+            "score": 2.828981
+          }
+        ]
+      },
+      {
+        "id": "Q04",
+        "complete": true,
+        "covered": [
+          "programs"
+        ],
+        "top": [
+          {
+            "chunk": "D03-fixed-2fa5f35cdc75e32d",
+            "score": 4.895554
+          },
+          {
+            "chunk": "D08-fixed-72b33c8fd52a04b1",
+            "score": 4.832475
+          },
+          {
+            "chunk": "D11-fixed-6f2203efd72aba2c",
+            "score": 4.805764
+          },
+          {
+            "chunk": "D06-fixed-64006c2c739a1a38",
+            "score": 3.627018
+          },
+          {
+            "chunk": "D04-fixed-601512b25461a5ee",
+            "score": 3.093415
+          }
+        ]
+      },
+      {
+        "id": "Q05",
+        "complete": true,
+        "covered": [
+          "retake-enrol",
+          "retake-full"
+        ],
+        "top": [
+          {
+            "chunk": "D07-fixed-54d5f4c3ae71ad38",
+            "score": 10.291529
+          },
+          {
+            "chunk": "D07-fixed-ed73d0e26370f72d",
+            "score": 6.426811
+          },
+          {
+            "chunk": "D04-fixed-601512b25461a5ee",
+            "score": 2.262688
+          },
+          {
+            "chunk": "D02-fixed-5f70937c306cf1b9",
+            "score": 2.23303
+          },
+          {
+            "chunk": "D06-fixed-5b67646e1552bc90",
+            "score": 1.887974
+          }
+        ]
+      },
+      {
+        "id": "Q06",
+        "complete": true,
+        "covered": [
+          "correspondence"
+        ],
+        "top": [
+          {
+            "chunk": "D09-fixed-9cb8d4eec1c74136",
+            "score": 2.925905
+          },
+          {
+            "chunk": "D04-fixed-601512b25461a5ee",
+            "score": 2.531612
+          },
+          {
+            "chunk": "D06-fixed-5b67646e1552bc90",
+            "score": 2.418139
+          },
+          {
+            "chunk": "D07-fixed-ed73d0e26370f72d",
+            "score": 2.418139
+          },
+          {
+            "chunk": "D05-fixed-ac5080c255466b6a",
+            "score": 1.866271
+          }
+        ]
+      },
+      {
+        "id": "Q07",
+        "complete": true,
+        "covered": [
+          "practice-approve",
+          "practice-form",
+          "practice-return",
+          "practice-start"
+        ],
+        "top": [
+          {
+            "chunk": "D06-fixed-5b67646e1552bc90",
+            "score": 8.335666
+          },
+          {
+            "chunk": "D06-fixed-64006c2c739a1a38",
+            "score": 4.650161
+          },
+          {
+            "chunk": "D07-fixed-ed73d0e26370f72d",
+            "score": 3.111588
+          },
+          {
+            "chunk": "D03-fixed-2fa5f35cdc75e32d",
+            "score": 2.235529
+          },
+          {
+            "chunk": "D02-fixed-5f70937c306cf1b9",
+            "score": 2.112985
+          }
+        ]
+      },
+      {
+        "id": "Q08",
+        "complete": true,
+        "covered": [
+          "practice-start",
+          "practice-url"
+        ],
+        "top": [
+          {
+            "chunk": "D06-fixed-5b67646e1552bc90",
+            "score": 5.356716
+          },
+          {
+            "chunk": "D11-fixed-6f2203efd72aba2c",
+            "score": 5.056728
+          },
+          {
+            "chunk": "D06-fixed-64006c2c739a1a38",
+            "score": 4.089858
+          },
+          {
+            "chunk": "D09-fixed-9cb8d4eec1c74136",
+            "score": 2.925905
+          },
+          {
+            "chunk": "D08-fixed-72b33c8fd52a04b1",
+            "score": 2.410702
+          }
+        ]
+      },
+      {
+        "id": "Q09",
+        "complete": true,
+        "covered": [
+          "pgas-eligible"
+        ],
+        "top": [
+          {
+            "chunk": "D07-fixed-ed73d0e26370f72d",
+            "score": 7.213985
+          },
+          {
+            "chunk": "D10-fixed-d35386681a7db32a",
+            "score": 4.141371
+          },
+          {
+            "chunk": "D03-fixed-2fa5f35cdc75e32d",
+            "score": 3.509512
+          },
+          {
+            "chunk": "D04-fixed-601512b25461a5ee",
+            "score": 2.837438
+          },
+          {
+            "chunk": "D06-fixed-5b67646e1552bc90",
+            "score": 2.304648
+          }
+        ]
+      },
+      {
+        "id": "Q10",
+        "complete": true,
+        "covered": [
+          "pgas-commission"
+        ],
+        "top": [
+          {
+            "chunk": "D10-fixed-d35386681a7db32a",
+            "score": 11.625708
+          },
+          {
+            "chunk": "D06-fixed-5b67646e1552bc90",
+            "score": 1.520154
+          },
+          {
+            "chunk": "D07-fixed-ed73d0e26370f72d",
+            "score": 1.376715
+          },
+          {
+            "chunk": "D06-fixed-64006c2c739a1a38",
+            "score": 1.301937
+          },
+          {
+            "chunk": "D07-fixed-54d5f4c3ae71ad38",
+            "score": 1.236388
+          }
+        ]
+      },
+      {
+        "id": "Q11",
+        "complete": true,
+        "covered": [
+          "pass"
+        ],
+        "top": [
+          {
+            "chunk": "D02-fixed-5f70937c306cf1b9",
+            "score": 5.619344
+          },
+          {
+            "chunk": "D03-fixed-2fa5f35cdc75e32d",
+            "score": 1.653308
+          },
+          {
+            "chunk": "D10-fixed-d35386681a7db32a",
+            "score": 1.520154
+          },
+          {
+            "chunk": "D07-fixed-ed73d0e26370f72d",
+            "score": 1.376715
+          },
+          {
+            "chunk": "D10-fixed-c59482893e0707f9",
+            "score": 1.359603
+          }
+        ]
+      },
+      {
+        "id": "Q12",
+        "complete": true,
+        "covered": [
+          "career"
+        ],
+        "top": [
+          {
+            "chunk": "D05-fixed-ac5080c255466b6a",
+            "score": 9.188124
+          },
+          {
+            "chunk": "D06-fixed-5b67646e1552bc90",
+            "score": 2.514929
+          },
+          {
+            "chunk": "D10-fixed-d35386681a7db32a",
+            "score": 2.155727
+          },
+          {
+            "chunk": "D07-fixed-ed73d0e26370f72d",
+            "score": 2.110595
+          },
+          {
+            "chunk": "D02-fixed-5f70937c306cf1b9",
+            "score": 2.098003
+          }
+        ]
+      }
+    ],
+    "negative_control": {
+      "id": "N01",
+      "question": "Какого числа у моей группы начинается зимняя сессия?",
+      "top": [
+        {
+          "chunk": "D04-fixed-601512b25461a5ee",
+          "score": 2.531612
+        }
+      ],
+      "expected": "Нужен график программы, группы и года"
+    }
+  },
+  "semantic": {
+    "summary": {
+      "count": 15,
+      "words_min": 24,
+      "words_median": 48,
+      "words_mean": 46.67,
+      "words_max": 83,
+      "complete": 12,
+      "broken_blocks": 0
+    },
+    "broken": [],
+    "trials": [
+      {
+        "id": "Q01",
+        "complete": true,
+        "covered": [
+          "cert-office",
+          "cert-online"
+        ],
+        "top": [
+          {
+            "chunk": "D04-semantic-c15c2fc67a192d71",
+            "score": 3.181061
+          },
+          {
+            "chunk": "D01-semantic-781471c0e56bf600",
+            "score": 2.863804
+          },
+          {
+            "chunk": "D03-semantic-1f39d378be49ee77",
+            "score": 2.845202
+          },
+          {
+            "chunk": "D06-semantic-60687598345e0ebe",
+            "score": 2.604875
+          },
+          {
+            "chunk": "D02-semantic-9dd50d55b7bdf892",
+            "score": 2.506071
+          }
+        ]
+      },
+      {
+        "id": "Q02",
+        "complete": true,
+        "covered": [
+          "cert-online",
+          "cert-types",
+          "income"
+        ],
+        "top": [
+          {
+            "chunk": "D09-semantic-a43d6f0f08c70d67",
+            "score": 13.721758
+          },
+          {
+            "chunk": "D01-semantic-781471c0e56bf600",
+            "score": 3.013649
+          },
+          {
+            "chunk": "D02-semantic-fe00b2eabba6e27a",
+            "score": 2.54327
+          },
+          {
+            "chunk": "D07-semantic-a279849649e3916e",
+            "score": 1.39288
+          },
+          {
+            "chunk": "D06-semantic-017c41d631cf61b0",
+            "score": 1.382737
+          }
+        ]
+      },
+      {
+        "id": "Q03",
+        "complete": true,
+        "covered": [
+          "calendar-url"
+        ],
+        "top": [
+          {
+            "chunk": "D08-semantic-9297a7fef30051e4",
+            "score": 21.047928
+          },
+          {
+            "chunk": "D11-semantic-d1300b666e347453",
+            "score": 8.21415
+          },
+          {
+            "chunk": "D03-semantic-1f39d378be49ee77",
+            "score": 4.381677
+          },
+          {
+            "chunk": "D07-semantic-3af86cdd1b541e96",
+            "score": 3.948967
+          },
+          {
+            "chunk": "D06-semantic-017c41d631cf61b0",
+            "score": 1.987284
+          }
+        ]
+      },
+      {
+        "id": "Q04",
+        "complete": true,
+        "covered": [
+          "programs"
+        ],
+        "top": [
+          {
+            "chunk": "D11-semantic-d1300b666e347453",
+            "score": 4.719787
+          },
+          {
+            "chunk": "D03-semantic-1f39d378be49ee77",
+            "score": 4.704255
+          },
+          {
+            "chunk": "D08-semantic-9297a7fef30051e4",
+            "score": 4.626342
+          },
+          {
+            "chunk": "D06-semantic-017c41d631cf61b0",
+            "score": 3.695572
+          },
+          {
+            "chunk": "D04-semantic-c15c2fc67a192d71",
+            "score": 2.893258
+          }
+        ]
+      },
+      {
+        "id": "Q05",
+        "complete": true,
+        "covered": [
+          "retake-enrol",
+          "retake-full"
+        ],
+        "top": [
+          {
+            "chunk": "D07-semantic-a279849649e3916e",
+            "score": 12.873277
+          },
+          {
+            "chunk": "D02-semantic-9dd50d55b7bdf892",
+            "score": 2.872133
+          },
+          {
+            "chunk": "D04-semantic-c15c2fc67a192d71",
+            "score": 2.328202
+          },
+          {
+            "chunk": "D06-semantic-60687598345e0ebe",
+            "score": 1.948159
+          },
+          {
+            "chunk": "D08-semantic-9297a7fef30051e4",
+            "score": 1.684275
+          }
+        ]
+      },
+      {
+        "id": "Q06",
+        "complete": true,
+        "covered": [
+          "correspondence"
+        ],
+        "top": [
+          {
+            "chunk": "D07-semantic-3af86cdd1b541e96",
+            "score": 3.203804
+          },
+          {
+            "chunk": "D09-semantic-a43d6f0f08c70d67",
+            "score": 2.868141
+          },
+          {
+            "chunk": "D06-semantic-017c41d631cf61b0",
+            "score": 2.567286
+          },
+          {
+            "chunk": "D04-semantic-c15c2fc67a192d71",
+            "score": 2.446079
+          },
+          {
+            "chunk": "D05-semantic-5b8dd48ed841003e",
+            "score": 1.928215
+          }
+        ]
+      },
+      {
+        "id": "Q07",
+        "complete": true,
+        "covered": [
+          "practice-approve",
+          "practice-form",
+          "practice-return",
+          "practice-start"
+        ],
+        "top": [
+          {
+            "chunk": "D06-semantic-017c41d631cf61b0",
+            "score": 9.214269
+          },
+          {
+            "chunk": "D07-semantic-a279849649e3916e",
+            "score": 3.124915
+          },
+          {
+            "chunk": "D06-semantic-60687598345e0ebe",
+            "score": 2.386453
+          },
+          {
+            "chunk": "D03-semantic-1f39d378be49ee77",
+            "score": 1.79601
+          },
+          {
+            "chunk": "D02-semantic-9dd50d55b7bdf892",
+            "score": 1.588638
+          }
+        ]
+      },
+      {
+        "id": "Q08",
+        "complete": true,
+        "covered": [
+          "practice-start",
+          "practice-url"
+        ],
+        "top": [
+          {
+            "chunk": "D11-semantic-d1300b666e347453",
+            "score": 5.013065
+          },
+          {
+            "chunk": "D06-semantic-60687598345e0ebe",
+            "score": 4.55876
+          },
+          {
+            "chunk": "D06-semantic-017c41d631cf61b0",
+            "score": 4.071282
+          },
+          {
+            "chunk": "D09-semantic-a43d6f0f08c70d67",
+            "score": 2.868141
+          },
+          {
+            "chunk": "D08-semantic-9297a7fef30051e4",
+            "score": 2.397284
+          }
+        ]
+      },
+      {
+        "id": "Q09",
+        "complete": true,
+        "covered": [
+          "pgas-eligible"
+        ],
+        "top": [
+          {
+            "chunk": "D07-semantic-3af86cdd1b541e96",
+            "score": 5.388081
+          },
+          {
+            "chunk": "D07-semantic-a279849649e3916e",
+            "score": 4.287472
+          },
+          {
+            "chunk": "D10-semantic-dc01f7866f3a6dbd",
+            "score": 4.006047
+          },
+          {
+            "chunk": "D03-semantic-1f39d378be49ee77",
+            "score": 3.078737
+          },
+          {
+            "chunk": "D04-semantic-c15c2fc67a192d71",
+            "score": 2.6805
+          }
+        ]
+      },
+      {
+        "id": "Q10",
+        "complete": true,
+        "covered": [
+          "pgas-commission"
+        ],
+        "top": [
+          {
+            "chunk": "D10-semantic-4477c2e1608ae306",
+            "score": 11.667448
+          },
+          {
+            "chunk": "D10-semantic-dc01f7866f3a6dbd",
+            "score": 4.888611
+          },
+          {
+            "chunk": "D06-semantic-017c41d631cf61b0",
+            "score": 1.679566
+          },
+          {
+            "chunk": "D07-semantic-a279849649e3916e",
+            "score": 1.640312
+          },
+          {
+            "chunk": "D06-semantic-60687598345e0ebe",
+            "score": 1.630796
+          }
+        ]
+      },
+      {
+        "id": "Q11",
+        "complete": true,
+        "covered": [
+          "pass"
+        ],
+        "top": [
+          {
+            "chunk": "D02-semantic-fe00b2eabba6e27a",
+            "score": 5.237838
+          },
+          {
+            "chunk": "D02-semantic-9dd50d55b7bdf892",
+            "score": 2.506071
+          },
+          {
+            "chunk": "D03-semantic-1f39d378be49ee77",
+            "score": 1.763028
+          },
+          {
+            "chunk": "D07-semantic-a279849649e3916e",
+            "score": 1.640312
+          },
+          {
+            "chunk": "D10-semantic-4477c2e1608ae306",
+            "score": 1.378437
+          }
+        ]
+      },
+      {
+        "id": "Q12",
+        "complete": true,
+        "covered": [
+          "career"
+        ],
+        "top": [
+          {
+            "chunk": "D05-semantic-5b8dd48ed841003e",
+            "score": 8.927201
+          },
+          {
+            "chunk": "D06-semantic-017c41d631cf61b0",
+            "score": 2.72449
+          },
+          {
+            "chunk": "D02-semantic-9dd50d55b7bdf892",
+            "score": 2.164714
+          },
+          {
+            "chunk": "D10-semantic-4477c2e1608ae306",
+            "score": 1.954356
+          },
+          {
+            "chunk": "D08-semantic-9297a7fef30051e4",
+            "score": 1.806206
+          }
+        ]
+      }
+    ],
+    "negative_control": {
+      "id": "N01",
+      "question": "Какого числа у моей группы начинается зимняя сессия?",
+      "top": [
+        {
+          "chunk": "D04-semantic-c15c2fc67a192d71",
+          "score": 2.446079
+        }
+      ],
+      "expected": "Нужен график программы, группы и года"
+    }
+  },
+  "selected": "semantic"
+}
