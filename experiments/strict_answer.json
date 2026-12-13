@@ -1,0 +1,9 @@
+{
+  "type": "refusal",
+  "answer": "R-02: нет проверенных, актуальных и применимых материалов для ответа.",
+  "sources": [],
+  "research_only": false,
+  "retrieved_ids": [],
+  "latency_ms": 0.018,
+  "generator": "qwen2.5:1.5b"
+}

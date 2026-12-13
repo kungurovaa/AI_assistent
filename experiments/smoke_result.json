@@ -1,0 +1,25 @@
+{
+  "type": "answer",
+  "answer": "Пропуск в университет Для оформления пропуска или его восстановления после утери студент обращается в Бюро пропусков. Ориентир в FAQ — центральный вход в корпус на проспекте Ленина, 38.",
+  "sources": [
+    {
+      "id": "D02-semantic-fe00b2eabba6e27a",
+      "parent_id": "D02-semantic-fe00b2eabba6e27a",
+      "title": "Часто задаваемые вопросы",
+      "url": "https://www.magtu.ru/faq.html",
+      "source_ref": "documents/D02.json",
+      "section": "Как оформить пропуск для прохода в университет?",
+      "page": "",
+      "status": "draft",
+      "verified_at": "",
+      "review_due": ""
+    }
+  ],
+  "research_only": true,
+  "retrieved_ids": [
+    "D02-semantic-fe00b2eabba6e27a",
+    "D02-semantic-9dd50d55b7bdf892"
+  ],
+  "latency_ms": 43.71,
+  "generator": "extractive-smoke-test (not LLM)"
+}

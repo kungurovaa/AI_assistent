@@ -1,0 +1,12 @@
+{
+  "type": "refusal",
+  "answer": "R-02: нет проверенных, актуальных и применимых материалов.",
+  "sources": [],
+  "research_only": false,
+  "retrieved_ids": [],
+  "route": "find_department",
+  "tool_calls": [
+    "find_department"
+  ],
+  "latency_ms": 1.273
+}

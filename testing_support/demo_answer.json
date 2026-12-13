@@ -1,0 +1,53 @@
+{
+  "type": "answer",
+  "answer": "Пропуск в университет Для оформления пропуска или его восстановления после утери студент обращается в Бюро пропусков. Ориентир в FAQ — центральный вход в корпус на проспекте Ленина, 38.\n\nВход на образовательный портал Если студенту нужно получить или восстановить данные для входа на образовательный портал, FAQ направляет его в дирекцию своего института или в деканат своего факультета. Портал даёт студентам доступ к материалам учебных курсов и позволяет поддерживать связь с преподавателями.\n\nПоиск работы студентами и выпускниками Центр карьеры и взаимодействия с партнёрами помогает студентам и выпускникам с трудоустройством. Центр поддерживает связи университета с работодателями. Сотрудники собирают сведения о вакансиях и потребности организаций в выпускниках. Центр проводит совместные мероприятия с работодателями и работает со студентами по вопросам поведения на рынке труда.",
+  "sources": [
+    {
+      "id": "D02-semantic-fe00b2eabba6e27a",
+      "parent_id": "D02-semantic-fe00b2eabba6e27a",
+      "title": "Часто задаваемые вопросы",
+      "url": "https://www.magtu.ru/faq.html",
+      "source_ref": "documents/D02.json",
+      "section": "Как оформить пропуск для прохода в университет?",
+      "page": "",
+      "status": "draft",
+      "verified_at": "",
+      "review_due": ""
+    },
+    {
+      "id": "D02-semantic-9dd50d55b7bdf892",
+      "parent_id": "D02-semantic-9dd50d55b7bdf892",
+      "title": "Часто задаваемые вопросы",
+      "url": "https://www.magtu.ru/faq.html",
+      "source_ref": "documents/D02.json",
+      "section": "Для чего нужен Образовательный портал?",
+      "page": "",
+      "status": "draft",
+      "verified_at": "",
+      "review_due": ""
+    },
+    {
+      "id": "D05-semantic-5b8dd48ed841003e",
+      "parent_id": "D05-semantic-5b8dd48ed841003e",
+      "title": "Центр карьеры и взаимодействия с партнёрами",
+      "url": "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/upravlenie-kommunikatsij-i-marketinga/tsentr-karery-i-vzaimodejstviya-s-partnjorami.html",
+      "source_ref": "documents/D05.json",
+      "section": "Цели",
+      "page": "",
+      "status": "draft",
+      "verified_at": "",
+      "review_due": ""
+    }
+  ],
+  "research_only": true,
+  "retrieved_ids": [
+    "D02-semantic-fe00b2eabba6e27a",
+    "D02-semantic-9dd50d55b7bdf892",
+    "D05-semantic-5b8dd48ed841003e"
+  ],
+  "route": "find_department",
+  "tool_calls": [
+    "find_department"
+  ],
+  "latency_ms": 38.297
+}

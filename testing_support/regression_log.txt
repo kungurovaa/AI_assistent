@@ -1,0 +1,45 @@
+test_all_security_regressions_and_known_gap (test_agent.AgentTest.test_all_security_regressions_and_known_gap) ... ok
+test_cache_rechecks_status_and_date (test_agent.AgentTest.test_cache_rechecks_status_and_date) ... ok
+test_date_validation_and_preservation (test_agent.AgentTest.test_date_validation_and_preservation) ... ok
+test_expired_schedule (test_agent.AgentTest.test_expired_schedule) ... ok
+test_full_table_order_and_metadata (test_agent.AgentTest.test_full_table_order_and_metadata) ... ok
+test_missing_and_multi_intent (test_agent.AgentTest.test_missing_and_multi_intent) ... ok
+test_no_classes_vs_absence_vs_incomplete (test_agent.AgentTest.test_no_classes_vs_absence_vs_incomplete) ... ok
+test_overlap_conflict_and_bad_manifest (test_agent.AgentTest.test_overlap_conflict_and_bad_manifest) ... ok
+test_production_no_demo_and_no_draft (test_agent.AgentTest.test_production_no_demo_and_no_draft) ... ok
+test_routes (test_agent.AgentTest.test_routes) ... ok
+test_session_keeps_day_and_isolation (test_agent.AgentTest.test_session_keeps_day_and_isolation) ... ok
+test_subgroup_then_change (test_agent.AgentTest.test_subgroup_then_change) ... ok
+test_technical_error_distinct_from_no_data (test_agent.AgentTest.test_technical_error_distinct_from_no_data) ... ok
+test_wrong_tool_and_user_override (test_agent.AgentTest.test_wrong_tool_and_user_override) ... ok
+test_bare_group (test_agent_v2.V2Tests.test_bare_group) ... ok
+test_conflict (test_agent_v2.V2Tests.test_conflict) ... ok
+test_forged_content_known_id (test_agent_v2.V2Tests.test_forged_content_known_id) ... ok
+test_missing_phone (test_agent_v2.V2Tests.test_missing_phone) ... ok
+test_missing_type (test_agent_v2.V2Tests.test_missing_type) ... ok
+test_multi_source (test_agent_v2.V2Tests.test_multi_source) ... ok
+test_natural_date_and_count (test_agent_v2.V2Tests.test_natural_date_and_count) ... ok
+test_other_session (test_agent_v2.V2Tests.test_other_session) ... ok
+test_override_block (test_agent_v2.V2Tests.test_override_block) ... ok
+test_plural_certificate (test_agent_v2.V2Tests.test_plural_certificate) ... ok
+test_scope_and_strict_draft (test_agent_v2.V2Tests.test_scope_and_strict_draft) ... ok
+test_alternative_fact_groups (test_rag.TestPipeline.test_alternative_fact_groups) ... ok
+test_draft_refusal_does_not_call_model (test_rag.TestPipeline.test_draft_refusal_does_not_call_model) ... ok
+test_empty_and_generation_error (test_rag.TestPipeline.test_empty_and_generation_error) ... ok
+test_expired_future_revoked_conflict_audience (test_rag.TestPipeline.test_expired_future_revoked_conflict_audience) ... ok
+test_full_original_cards_rebuild (test_rag.TestPipeline.test_full_original_cards_rebuild) ... ok
+test_github_snapshot_benchmark (test_rag.TestPipeline.test_github_snapshot_benchmark) ... ok
+test_invalid_ids_and_urls_are_blocked (test_rag.TestPipeline.test_invalid_ids_and_urls_are_blocked) ... ok
+test_ollama_adapter_mocked_http (test_rag.TestPipeline.test_ollama_adapter_mocked_http) ... ok
+test_original_lab2_export (test_rag.TestPipeline.test_original_lab2_export) ... ok
+test_reference_bm25_matches_lab2 (test_rag.TestPipeline.test_reference_bm25_matches_lab2) ... ok
+test_requires_audience (test_rag.TestPipeline.test_requires_audience) ... ok
+test_research_marked_and_draft_unchanged (test_rag.TestPipeline.test_research_marked_and_draft_unchanged) ... ok
+test_response_sources_from_metadata (test_rag.TestPipeline.test_response_sources_from_metadata) ... ok
+test_split_offsets_and_metadata (test_rag.TestPipeline.test_split_offsets_and_metadata) ... ok
+test_vector_and_bm25_retrieval (test_rag.TestPipeline.test_vector_and_bm25_retrieval) ... ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 0.302s
+
+OK
