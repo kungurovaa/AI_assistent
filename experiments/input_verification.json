@@ -1,0 +1,96 @@
+{
+  "verification": "passed",
+  "sha256_raw": {
+    "knowledge.csv": "455f68406b567d2f8afc7ff9fcc673db3b18ae3d0c3b8f4498886cd9b067029b",
+    "semantic.jsonl": "79a4a07805151907bfe33e3d99d6ee220c8c600c415c9fa170b230222c2c267d",
+    "fixed.jsonl": "5475f9fde8d031b5aba142cc7a37bae59118acb3810e1ab29a0f57cca6047a80",
+    "questions.json": "146e86572ed2922e44f938e3d2a2866edd82e99a4068adfac2c5958f0624e5b1",
+    "comparison.json": "602dfff856efb00480b01af137a99abb6b5917736073a9f890097d6e779d00b2",
+    "prepare.py": "a5490f08b5d69f652e3cb50423687568ad45414b210fea18456b79218eb473c5",
+    "sources.csv": "c8dd9a2f0cc26c219ce40b535421d0f655754116040c7c41c403f9eb907555ad"
+  },
+  "all_chunk_input_bytes_match_snapshot": true,
+  "csv_matches_original_semantic_export": true,
+  "document_count": 11,
+  "semantic_chunks": 15,
+  "fixed_chunks": 14,
+  "source_registry_counts": {
+    "included": 8,
+    "unavailable": 3,
+    "navigation_only": 2
+  },
+  "questions": 12,
+  "question_evidence_keys": 18,
+  "statuses": {
+    "draft": 15
+  },
+  "original_prepare_bm25_reproduced_exactly": true,
+  "original_comparison": {
+    "fixed": {
+      "count": 14,
+      "words_min": 23,
+      "words_median": 48.5,
+      "words_mean": 54.29,
+      "words_max": 100,
+      "complete": 12,
+      "broken_blocks": 2
+    },
+    "semantic": {
+      "count": 15,
+      "words_min": 24,
+      "words_median": 48,
+      "words_mean": 46.67,
+      "words_max": 83,
+      "complete": 12,
+      "broken_blocks": 0
+    }
+  },
+  "negative_control": {
+    "fixed": {
+      "id": "N01",
+      "question": "Какого числа у моей группы начинается зимняя сессия?",
+      "top": [
+        {
+          "chunk": "D04-fixed-601512b25461a5ee",
+          "score": 2.531612
+        }
+      ],
+      "expected": "Нужен график программы, группы и года"
+    },
+    "semantic": {
+      "id": "N01",
+      "question": "Какого числа у моей группы начинается зимняя сессия?",
+      "top": [
+        {
+          "chunk": "D04-semantic-c15c2fc67a192d71",
+          "score": 2.446079
+        }
+      ],
+      "expected": "Нужен график программы, группы и года"
+    }
+  },
+  "document_cards_available": 11,
+  "document_cards_sha256_raw": {
+    "D01.json": "14763b873b914d44f7233bc0278b513e62827be8bddf2e597c27eea2571b3e9a",
+    "D02.json": "e586887f839a62a6ced244c32f4572d9d806192f79126d6954a198293c6fc4a1",
+    "D03.json": "a4770d36be3bc4bc11bfccf9911a8641002c8b0924d1093fdd2f0ec283e1218a",
+    "D04.json": "15ac4047a0503d017656fba336d834b2ce3ef5d941f89c78fe895f876e0b9d15",
+    "D05.json": "826e3c039a6f71aced6220e1d5fc22549ebf25abb0d9fe1d91db8a65de01bb03",
+    "D06.json": "ca5d8a100b739ddbd3a59c90149db07cc0ae2dc90a723af01c51cee9a414beda",
+    "D07.json": "a96c635a514bae3e291c25b6593ce78f35bbbc9fe58f8f67f7c2f5c2089ad503",
+    "D08.json": "d047f5801ea877dd89c7ee652a4aaa59191e2d80e437d745bba0bb15eeec01c3",
+    "D09.json": "8c2be950258410d70d9ebce95b97561c0bdc0c76d891be25765d85f0b86199b2",
+    "D10.json": "9f86b66dd73807a409ad7ca757e647c894981cab1232cc47c266368e95fc0d5d",
+    "D11.json": "4966e67dadbd09274519f31c6210a823ca00f9d4c780ee1a760a3b6cca2a9eb3"
+  },
+  "full_original_prepare_build_verified": true,
+  "rebuild_sha256_lf": {
+    "fixed.jsonl": "5475f9fde8d031b5aba142cc7a37bae59118acb3810e1ab29a0f57cca6047a80",
+    "semantic.jsonl": "79a4a07805151907bfe33e3d99d6ee220c8c600c415c9fa170b230222c2c267d",
+    "comparison.json": "602dfff856efb00480b01af137a99abb6b5917736073a9f890097d6e779d00b2",
+    "knowledge.csv": "455f68406b567d2f8afc7ff9fcc673db3b18ae3d0c3b8f4498886cd9b067029b"
+  },
+  "all_card_fact_keys": 32,
+  "benchmark_fact_offsets_match_original_cards": true,
+  "limitation": "Full rebuild verified; this is a consistency check, not fresh human verification of official sources."
+}

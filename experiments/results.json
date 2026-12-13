@@ -1,0 +1,3948 @@
+{
+  "input": {
+    "repository": "https://github.com/kungurovaa/AI_assistent",
+    "reference_revision": "e4e6d1c6a379f9ad56edc4fd6c19a55845c0e86a",
+    "origin_note": "Original GitHub export supplied by the participant, including all 11 document cards; full prepare.py rebuild verified.",
+    "sha256_raw": {
+      "knowledge.csv": "455f68406b567d2f8afc7ff9fcc673db3b18ae3d0c3b8f4498886cd9b067029b",
+      "questions.json": "146e86572ed2922e44f938e3d2a2866edd82e99a4068adfac2c5958f0624e5b1",
+      "semantic.jsonl": "79a4a07805151907bfe33e3d99d6ee220c8c600c415c9fa170b230222c2c267d"
+    },
+    "normalized_fingerprint": "3c76a4d689b09aa7506a0ebb8037ab2daffad1ee35301498cee6440a692306e3",
+    "parent_chunks": 15,
+    "question_evidence_keys": 18,
+    "evidence_origin": "original document cards",
+    "card_sha256_raw": {
+      "D01.json": "14763b873b914d44f7233bc0278b513e62827be8bddf2e597c27eea2571b3e9a",
+      "D02.json": "e586887f839a62a6ced244c32f4572d9d806192f79126d6954a198293c6fc4a1",
+      "D03.json": "a4770d36be3bc4bc11bfccf9911a8641002c8b0924d1093fdd2f0ec283e1218a",
+      "D04.json": "15ac4047a0503d017656fba336d834b2ce3ef5d941f89c78fe895f876e0b9d15",
+      "D05.json": "826e3c039a6f71aced6220e1d5fc22549ebf25abb0d9fe1d91db8a65de01bb03",
+      "D06.json": "ca5d8a100b739ddbd3a59c90149db07cc0ae2dc90a723af01c51cee9a414beda",
+      "D07.json": "a96c635a514bae3e291c25b6593ce78f35bbbc9fe58f8f67f7c2f5c2089ad503",
+      "D08.json": "d047f5801ea877dd89c7ee652a4aaa59191e2d80e437d745bba0bb15eeec01c3",
+      "D09.json": "8c2be950258410d70d9ebce95b97561c0bdc0c76d891be25765d85f0b86199b2",
+      "D10.json": "9f86b66dd73807a409ad7ca757e647c894981cab1232cc47c266368e95fc0d5d",
+      "D11.json": "4966e67dadbd09274519f31c6210a823ca00f9d4c780ee1a760a3b6cca2a9eb3"
+    },
+    "questions": 12,
+    "status_counts": {
+      "draft": 15
+    }
+  },
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scikit_learn": "1.8.0",
+    "system": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "backend": "numpy",
+    "generation": "not run"
+  },
+  "selection_rule": "complete, mean evidence recall, precision, then fewer context words; selection and evaluation use the same questions (exploratory)",
+  "experiment_groups": {
+    "chunk_size": [
+      "size_30",
+      "baseline",
+      "size_100"
+    ],
+    "top_k": [
+      "baseline",
+      "k_4",
+      "k_8"
+    ],
+    "embedding": [
+      "baseline",
+      "embedding_char",
+      "embedding_hybrid"
+    ]
+  },
+  "selected": {
+    "chunk_size": "baseline",
+    "top_k": "k_8",
+    "embedding": "embedding_hybrid"
+  },
+  "recommended": "embedding_hybrid",
+  "runs": {
+    "baseline": {
+      "config": {
+        "chunk_size": 60,
+        "top_k": 2,
+        "embedding": "word",
+        "backend": "numpy",
+        "min_score": 0.0,
+        "model_path": null
+      },
+      "summary": {
+        "chunks": 17,
+        "questions": 12,
+        "complete": 10,
+        "evidence_recall": 0.8333333333333334,
+        "mrr_complete": 0.7083333333333334,
+        "precision": 0.5416666666666666,
+        "context_words": 87.41666666666667,
+        "median_search_ms": 0.42691149997153843,
+        "index_build_ms": 4.841776999910508
+      },
+      "trials": [
+        {
+          "id": "Q01",
+          "complete": false,
+          "coverage": 0.0,
+          "reciprocal_rank_complete": 0,
+          "precision": 0.0,
+          "context_words": 93,
+          "latency_ms": 0.598416000002544,
+          "covered_keys": [],
+          "top": [
+            {
+              "id": "D04-semantic-c15c2fc67a192d71",
+              "score": 0.08839905
+            },
+            {
+              "id": "D03-semantic-1f39d378be49ee77",
+              "score": 0.07227784
+            }
+          ]
+        },
+        {
+          "id": "Q02",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 1.0,
+          "context_words": 87,
+          "latency_ms": 0.523202000067613,
+          "covered_keys": [
+            "cert-online",
+            "cert-types",
+            "income"
+          ],
+          "top": [
+            {
+              "id": "D09-semantic-a43d6f0f08c70d67",
+              "score": 0.3116239
+            },
+            {
+              "id": "D01-semantic-781471c0e56bf600",
+              "score": 0.06365319
+            }
+          ]
+        },
+        {
+          "id": "Q03",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 79,
+          "latency_ms": 0.4401459998462087,
+          "covered_keys": [
+            "calendar-url"
+          ],
+          "top": [
+            {
+              "id": "D08-semantic-9297a7fef30051e4",
+              "score": 0.49684715
+            },
+            {
+              "id": "D11-semantic-d1300b666e347453",
+              "score": 0.13992479
+            }
+          ]
+        },
+        {
+          "id": "Q04",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 0.5,
+          "precision": 0.5,
+          "context_words": 80,
+          "latency_ms": 0.4200199998649623,
+          "covered_keys": [
+            "programs"
+          ],
+          "top": [
+            {
+              "id": "D11-semantic-d1300b666e347453",
+              "score": 0.12691648
+            },
+            {
+              "id": "D03-semantic-1f39d378be49ee77",
+              "score": 0.12417606
+            }
+          ]
+        },
+        {
+          "id": "Q05",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 99,
+          "latency_ms": 0.4430800001955504,
+          "covered_keys": [
+            "retake-enrol",
+            "retake-full"
+          ],
+          "top": [
+            {
+              "id": "D07-semantic-a279849649e3916e",
+              "score": 0.28408122
+            },
+            {
+              "id": "D02-semantic-9dd50d55b7bdf892",
+              "score": 0.06430034
+            }
+          ]
+        },
+        {
+          "id": "Q06",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 84,
+          "latency_ms": 0.4532519999429496,
+          "covered_keys": [
+            "correspondence"
+          ],
+          "top": [
+            {
+              "id": "D07-semantic-3af86cdd1b541e96",
+              "score": 0.06630174
+            },
+            {
+              "id": "D09-semantic-a43d6f0f08c70d67",
+              "score": 0.06584661
+            }
+          ]
+        },
+        {
+          "id": "Q07",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 0.5,
+          "precision": 1.0,
+          "context_words": 83,
+          "latency_ms": 0.43380300007811456,
+          "covered_keys": [
+            "practice-approve",
+            "practice-form",
+            "practice-return",
+            "practice-start"
+          ],
+          "top": [
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w0-60",
+              "score": 0.22985341
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w60-83",
+              "score": 0.07566577
+            }
+          ]
+        },
+        {
+          "id": "Q08",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 0.5,
+          "precision": 1.0,
+          "context_words": 54,
+          "latency_ms": 0.386982000009084,
+          "covered_keys": [
+            "practice-start",
+            "practice-url"
+          ],
+          "top": [
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w60-83",
+              "score": 0.15894569
+            },
+            {
+              "id": "D11-semantic-d1300b666e347453",
+              "score": 0.13645822
+            }
+          ]
+        },
+        {
+          "id": "Q09",
+          "complete": false,
+          "coverage": 0.0,
+          "reciprocal_rank_complete": 0,
+          "precision": 0.0,
+          "context_words": 112,
+          "latency_ms": 0.36869799987471197,
+          "covered_keys": [],
+          "top": [
+            {
+              "id": "D07-semantic-3af86cdd1b541e96",
+              "score": 0.10251638
+            },
+            {
+              "id": "D07-semantic-a279849649e3916e",
+              "score": 0.08127216
+            }
+          ]
+        },
+        {
+          "id": "Q10",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 99,
+          "latency_ms": 0.4145949999383447,
+          "covered_keys": [
+            "pgas-commission"
+          ],
+          "top": [
+            {
+              "id": "D10-semantic-4477c2e1608ae306",
+              "score": 0.28413746
+            },
+            {
+              "id": "D10-semantic-dc01f7866f3a6dbd:w0-60",
+              "score": 0.06906654
+            }
+          ]
+        },
+        {
+          "id": "Q11",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 70,
+          "latency_ms": 0.36860000000160653,
+          "covered_keys": [
+            "pass"
+          ],
+          "top": [
+            {
+              "id": "D02-semantic-fe00b2eabba6e27a",
+              "score": 0.16557927
+            },
+            {
+              "id": "D02-semantic-9dd50d55b7bdf892",
+              "score": 0.07167
+            }
+          ]
+        },
+        {
+          "id": "Q12",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 109,
+          "latency_ms": 0.4180700000233628,
+          "covered_keys": [
+            "career"
+          ],
+          "top": [
+            {
+              "id": "D05-semantic-5b8dd48ed841003e",
+              "score": 0.33498144
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w0-60",
+              "score": 0.0700454
+            }
+          ]
+        }
+      ],
+      "negative_control": {
+        "id": "N01",
+        "expected": "refusal or clarification; no date in corpus",
+        "top": [
+          {
+            "id": "D04-semantic-c15c2fc67a192d71",
+            "score": 0.11231647
+          }
+        ]
+      }
+    },
+    "size_30": {
+      "config": {
+        "chunk_size": 30,
+        "top_k": 2,
+        "embedding": "word",
+        "backend": "numpy",
+        "min_score": 0.0,
+        "model_path": null
+      },
+      "summary": {
+        "chunks": 29,
+        "questions": 12,
+        "complete": 8,
+        "evidence_recall": 0.75,
+        "mrr_complete": 0.5,
+        "precision": 0.5833333333333334,
+        "context_words": 54.666666666666664,
+        "median_search_ms": 0.4207709999946019,
+        "index_build_ms": 4.951519000087501
+      },
+      "trials": [
+        {
+          "id": "Q01",
+          "complete": false,
+          "coverage": 0.0,
+          "reciprocal_rank_complete": 0,
+          "precision": 0.0,
+          "context_words": 60,
+          "latency_ms": 0.6050080000932212,
+          "covered_keys": [],
+          "top": [
+            {
+              "id": "D04-semantic-c15c2fc67a192d71:w0-30",
+              "score": 0.10493156
+            },
+            {
+              "id": "D05-semantic-5b8dd48ed841003e:w0-30",
+              "score": 0.08640027
+            }
+          ]
+        },
+        {
+          "id": "Q02",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 57,
+          "latency_ms": 0.4295870000987634,
+          "covered_keys": [
+            "cert-types"
+          ],
+          "top": [
+            {
+              "id": "D09-semantic-a43d6f0f08c70d67",
+              "score": 0.30549335
+            },
+            {
+              "id": "D02-semantic-fe00b2eabba6e27a",
+              "score": 0.06482799
+            }
+          ]
+        },
+        {
+          "id": "Q03",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 0.5,
+          "precision": 0.5,
+          "context_words": 48,
+          "latency_ms": 0.4468460001589847,
+          "covered_keys": [
+            "calendar-url"
+          ],
+          "top": [
+            {
+              "id": "D08-semantic-9297a7fef30051e4:w30-48",
+              "score": 0.4116064
+            },
+            {
+              "id": "D08-semantic-9297a7fef30051e4:w0-30",
+              "score": 0.35172009
+            }
+          ]
+        },
+        {
+          "id": "Q04",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 0.5,
+          "precision": 0.5,
+          "context_words": 60,
+          "latency_ms": 0.3835980000985728,
+          "covered_keys": [
+            "programs"
+          ],
+          "top": [
+            {
+              "id": "D11-semantic-d1300b666e347453:w0-30",
+              "score": 0.13554703
+            },
+            {
+              "id": "D03-semantic-1f39d378be49ee77:w0-30",
+              "score": 0.11006333
+            }
+          ]
+        },
+        {
+          "id": "Q05",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 0.5,
+          "precision": 1.0,
+          "context_words": 57,
+          "latency_ms": 0.540817999990395,
+          "covered_keys": [
+            "retake-enrol",
+            "retake-full"
+          ],
+          "top": [
+            {
+              "id": "D07-semantic-a279849649e3916e:w30-57",
+              "score": 0.25397235
+            },
+            {
+              "id": "D07-semantic-a279849649e3916e:w0-30",
+              "score": 0.18735677
+            }
+          ]
+        },
+        {
+          "id": "Q06",
+          "complete": false,
+          "coverage": 0.0,
+          "reciprocal_rank_complete": 0,
+          "precision": 0.5,
+          "context_words": 39,
+          "latency_ms": 0.40798100008032634,
+          "covered_keys": [],
+          "top": [
+            {
+              "id": "D07-semantic-3af86cdd1b541e96:w30-55",
+              "score": 0.10131959
+            },
+            {
+              "id": "D04-semantic-c15c2fc67a192d71:w30-44",
+              "score": 0.09513625
+            }
+          ]
+        },
+        {
+          "id": "Q07",
+          "complete": false,
+          "coverage": 0.5,
+          "reciprocal_rank_complete": 0,
+          "precision": 1.0,
+          "context_words": 60,
+          "latency_ms": 0.4300789998978871,
+          "covered_keys": [
+            "practice-approve",
+            "practice-form"
+          ],
+          "top": [
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w30-60",
+              "score": 0.20577061
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w0-30",
+              "score": 0.15449598
+            }
+          ]
+        },
+        {
+          "id": "Q08",
+          "complete": false,
+          "coverage": 0.5,
+          "reciprocal_rank_complete": 0,
+          "precision": 1.0,
+          "context_words": 53,
+          "latency_ms": 0.40367199994761904,
+          "covered_keys": [
+            "practice-start"
+          ],
+          "top": [
+            {
+              "id": "D11-semantic-d1300b666e347453:w0-30",
+              "score": 0.16616674
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w60-83",
+              "score": 0.16382994
+            }
+          ]
+        },
+        {
+          "id": "Q09",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 0.5,
+          "precision": 0.5,
+          "context_words": 55,
+          "latency_ms": 0.4469570001219836,
+          "covered_keys": [
+            "pgas-eligible"
+          ],
+          "top": [
+            {
+              "id": "D07-semantic-3af86cdd1b541e96:w30-55",
+              "score": 0.14133702
+            },
+            {
+              "id": "D10-semantic-dc01f7866f3a6dbd:w0-30",
+              "score": 0.10485254
+            }
+          ]
+        },
+        {
+          "id": "Q10",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 60,
+          "latency_ms": 0.37400900009743054,
+          "covered_keys": [
+            "pgas-commission"
+          ],
+          "top": [
+            {
+              "id": "D10-semantic-4477c2e1608ae306:w0-30",
+              "score": 0.32650051
+            },
+            {
+              "id": "D10-semantic-dc01f7866f3a6dbd:w0-30",
+              "score": 0.0895156
+            }
+          ]
+        },
+        {
+          "id": "Q11",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 58,
+          "latency_ms": 0.4119549998904404,
+          "covered_keys": [
+            "pass"
+          ],
+          "top": [
+            {
+              "id": "D02-semantic-fe00b2eabba6e27a",
+              "score": 0.16393435
+            },
+            {
+              "id": "D07-semantic-a279849649e3916e:w0-30",
+              "score": 0.06919905
+            }
+          ]
+        },
+        {
+          "id": "Q12",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 49,
+          "latency_ms": 0.4090699999323988,
+          "covered_keys": [
+            "career"
+          ],
+          "top": [
+            {
+              "id": "D05-semantic-5b8dd48ed841003e:w0-30",
+              "score": 0.32687801
+            },
+            {
+              "id": "D05-semantic-5b8dd48ed841003e:w30-49",
+              "score": 0.20133498
+            }
+          ]
+        }
+      ],
+      "negative_control": {
+        "id": "N01",
+        "expected": "refusal or clarification; no date in corpus",
+        "top": [
+          {
+            "id": "D04-semantic-c15c2fc67a192d71:w30-44",
+            "score": 0.20042937
+          }
+        ]
+      }
+    },
+    "size_100": {
+      "config": {
+        "chunk_size": 100,
+        "top_k": 2,
+        "embedding": "word",
+        "backend": "numpy",
+        "min_score": 0.0,
+        "model_path": null
+      },
+      "summary": {
+        "chunks": 15,
+        "questions": 12,
+        "complete": 9,
+        "evidence_recall": 0.7916666666666666,
+        "mrr_complete": 0.6666666666666666,
+        "precision": 0.4583333333333333,
+        "context_words": 94.5,
+        "median_search_ms": 0.4164569999147716,
+        "index_build_ms": 3.6346319998301624
+      },
+      "trials": [
+        {
+          "id": "Q01",
+          "complete": false,
+          "coverage": 0.0,
+          "reciprocal_rank_complete": 0,
+          "precision": 0.0,
+          "context_words": 93,
+          "latency_ms": 0.5011209998428967,
+          "covered_keys": [],
+          "top": [
+            {
+              "id": "D04-semantic-c15c2fc67a192d71",
+              "score": 0.09091657
+            },
+            {
+              "id": "D03-semantic-1f39d378be49ee77",
+              "score": 0.07312465
+            }
+          ]
+        },
+        {
+          "id": "Q02",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 1.0,
+          "context_words": 87,
+          "latency_ms": 0.4514269999162934,
+          "covered_keys": [
+            "cert-online",
+            "cert-types",
+            "income"
+          ],
+          "top": [
+            {
+              "id": "D09-semantic-a43d6f0f08c70d67",
+              "score": 0.31215689
+            },
+            {
+              "id": "D01-semantic-781471c0e56bf600",
+              "score": 0.06196326
+            }
+          ]
+        },
+        {
+          "id": "Q03",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 79,
+          "latency_ms": 0.42031099997075216,
+          "covered_keys": [
+            "calendar-url"
+          ],
+          "top": [
+            {
+              "id": "D08-semantic-9297a7fef30051e4",
+              "score": 0.49644905
+            },
+            {
+              "id": "D11-semantic-d1300b666e347453",
+              "score": 0.1374321
+            }
+          ]
+        },
+        {
+          "id": "Q04",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 0.5,
+          "precision": 0.5,
+          "context_words": 80,
+          "latency_ms": 0.40904100001171173,
+          "covered_keys": [
+            "programs"
+          ],
+          "top": [
+            {
+              "id": "D11-semantic-d1300b666e347453",
+              "score": 0.12528524
+            },
+            {
+              "id": "D03-semantic-1f39d378be49ee77",
+              "score": 0.1219357
+            }
+          ]
+        },
+        {
+          "id": "Q05",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 99,
+          "latency_ms": 0.4129879998799879,
+          "covered_keys": [
+            "retake-enrol",
+            "retake-full"
+          ],
+          "top": [
+            {
+              "id": "D07-semantic-a279849649e3916e",
+              "score": 0.28322595
+            },
+            {
+              "id": "D02-semantic-9dd50d55b7bdf892",
+              "score": 0.06254837
+            }
+          ]
+        },
+        {
+          "id": "Q06",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 0.5,
+          "precision": 0.5,
+          "context_words": 84,
+          "latency_ms": 0.41992599994955526,
+          "covered_keys": [
+            "correspondence"
+          ],
+          "top": [
+            {
+              "id": "D09-semantic-a43d6f0f08c70d67",
+              "score": 0.06598318
+            },
+            {
+              "id": "D07-semantic-3af86cdd1b541e96",
+              "score": 0.06571519
+            }
+          ]
+        },
+        {
+          "id": "Q07",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 140,
+          "latency_ms": 0.3709420000177488,
+          "covered_keys": [
+            "practice-approve",
+            "practice-form",
+            "practice-return",
+            "practice-start"
+          ],
+          "top": [
+            {
+              "id": "D06-semantic-017c41d631cf61b0",
+              "score": 0.22083452
+            },
+            {
+              "id": "D07-semantic-a279849649e3916e",
+              "score": 0.06723445
+            }
+          ]
+        },
+        {
+          "id": "Q08",
+          "complete": false,
+          "coverage": 0.5,
+          "reciprocal_rank_complete": 0,
+          "precision": 0.5,
+          "context_words": 55,
+          "latency_ms": 0.39786000002095534,
+          "covered_keys": [
+            "practice-url"
+          ],
+          "top": [
+            {
+              "id": "D11-semantic-d1300b666e347453",
+              "score": 0.13220517
+            },
+            {
+              "id": "D06-semantic-60687598345e0ebe",
+              "score": 0.11457224
+            }
+          ]
+        },
+        {
+          "id": "Q09",
+          "complete": false,
+          "coverage": 0.0,
+          "reciprocal_rank_complete": 0,
+          "precision": 0.0,
+          "context_words": 112,
+          "latency_ms": 0.4499119997944945,
+          "covered_keys": [],
+          "top": [
+            {
+              "id": "D07-semantic-3af86cdd1b541e96",
+              "score": 0.10265813
+            },
+            {
+              "id": "D07-semantic-a279849649e3916e",
+              "score": 0.0806936
+            }
+          ]
+        },
+        {
+          "id": "Q10",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 103,
+          "latency_ms": 0.4301839999243384,
+          "covered_keys": [
+            "pgas-commission"
+          ],
+          "top": [
+            {
+              "id": "D10-semantic-4477c2e1608ae306",
+              "score": 0.28386551
+            },
+            {
+              "id": "D10-semantic-dc01f7866f3a6dbd",
+              "score": 0.06699418
+            }
+          ]
+        },
+        {
+          "id": "Q11",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 70,
+          "latency_ms": 0.3660700001546502,
+          "covered_keys": [
+            "pass"
+          ],
+          "top": [
+            {
+              "id": "D02-semantic-fe00b2eabba6e27a",
+              "score": 0.16569497
+            },
+            {
+              "id": "D02-semantic-9dd50d55b7bdf892",
+              "score": 0.07215405
+            }
+          ]
+        },
+        {
+          "id": "Q12",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 132,
+          "latency_ms": 0.35309200006850006,
+          "covered_keys": [
+            "career"
+          ],
+          "top": [
+            {
+              "id": "D05-semantic-5b8dd48ed841003e",
+              "score": 0.33450812
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0",
+              "score": 0.06073878
+            }
+          ]
+        }
+      ],
+      "negative_control": {
+        "id": "N01",
+        "expected": "refusal or clarification; no date in corpus",
+        "top": [
+          {
+            "id": "D04-semantic-c15c2fc67a192d71",
+            "score": 0.1123822
+          }
+        ]
+      }
+    },
+    "k_4": {
+      "config": {
+        "chunk_size": 60,
+        "top_k": 4,
+        "embedding": "word",
+        "backend": "numpy",
+        "min_score": 0.0,
+        "model_path": null
+      },
+      "summary": {
+        "chunks": 17,
+        "questions": 12,
+        "complete": 11,
+        "evidence_recall": 0.9166666666666666,
+        "mrr_complete": 0.7361111111111112,
+        "precision": 0.2916666666666667,
+        "context_words": 174.83333333333334,
+        "median_search_ms": 0.4579215000148906,
+        "index_build_ms": 3.3934250000129396
+      },
+      "trials": [
+        {
+          "id": "Q01",
+          "complete": false,
+          "coverage": 0.0,
+          "reciprocal_rank_complete": 0,
+          "precision": 0.0,
+          "context_words": 184,
+          "latency_ms": 0.4352930000095512,
+          "covered_keys": [],
+          "top": [
+            {
+              "id": "D04-semantic-c15c2fc67a192d71",
+              "score": 0.08839905
+            },
+            {
+              "id": "D03-semantic-1f39d378be49ee77",
+              "score": 0.07227784
+            },
+            {
+              "id": "D05-semantic-5b8dd48ed841003e",
+              "score": 0.0640847
+            },
+            {
+              "id": "D02-semantic-9dd50d55b7bdf892",
+              "score": 0.06385582
+            }
+          ]
+        },
+        {
+          "id": "Q02",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 175,
+          "latency_ms": 0.4845189998832211,
+          "covered_keys": [
+            "cert-online",
+            "cert-types",
+            "income"
+          ],
+          "top": [
+            {
+              "id": "D09-semantic-a43d6f0f08c70d67",
+              "score": 0.3116239
+            },
+            {
+              "id": "D01-semantic-781471c0e56bf600",
+              "score": 0.06365319
+            },
+            {
+              "id": "D02-semantic-fe00b2eabba6e27a",
+              "score": 0.0621435
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w0-60",
+              "score": 0.03037455
+            }
+          ]
+        },
+        {
+          "id": "Q03",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.25,
+          "context_words": 183,
+          "latency_ms": 0.3982260000157112,
+          "covered_keys": [
+            "calendar-url"
+          ],
+          "top": [
+            {
+              "id": "D08-semantic-9297a7fef30051e4",
+              "score": 0.49684715
+            },
+            {
+              "id": "D11-semantic-d1300b666e347453",
+              "score": 0.13992479
+            },
+            {
+              "id": "D03-semantic-1f39d378be49ee77",
+              "score": 0.08140925
+            },
+            {
+              "id": "D07-semantic-3af86cdd1b541e96",
+              "score": 0.04859065
+            }
+          ]
+        },
+        {
+          "id": "Q04",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 0.5,
+          "precision": 0.25,
+          "context_words": 151,
+          "latency_ms": 0.41439400001763715,
+          "covered_keys": [
+            "programs"
+          ],
+          "top": [
+            {
+              "id": "D11-semantic-d1300b666e347453",
+              "score": 0.12691648
+            },
+            {
+              "id": "D03-semantic-1f39d378be49ee77",
+              "score": 0.12417606
+            },
+            {
+              "id": "D08-semantic-9297a7fef30051e4",
+              "score": 0.11301146
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w60-83",
+              "score": 0.09723091
+            }
+          ]
+        },
+        {
+          "id": "Q05",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.25,
+          "context_words": 167,
+          "latency_ms": 0.4871799999364157,
+          "covered_keys": [
+            "retake-enrol",
+            "retake-full"
+          ],
+          "top": [
+            {
+              "id": "D07-semantic-a279849649e3916e",
+              "score": 0.28408122
+            },
+            {
+              "id": "D02-semantic-9dd50d55b7bdf892",
+              "score": 0.06430034
+            },
+            {
+              "id": "D04-semantic-c15c2fc67a192d71",
+              "score": 0.04968476
+            },
+            {
+              "id": "D06-semantic-60687598345e0ebe",
+              "score": 0.04721177
+            }
+          ]
+        },
+        {
+          "id": "Q06",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.25,
+          "context_words": 188,
+          "latency_ms": 0.6484159998763062,
+          "covered_keys": [
+            "correspondence"
+          ],
+          "top": [
+            {
+              "id": "D07-semantic-3af86cdd1b541e96",
+              "score": 0.06630174
+            },
+            {
+              "id": "D09-semantic-a43d6f0f08c70d67",
+              "score": 0.06584661
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w0-60",
+              "score": 0.06560364
+            },
+            {
+              "id": "D04-semantic-c15c2fc67a192d71",
+              "score": 0.05335809
+            }
+          ]
+        },
+        {
+          "id": "Q07",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 0.5,
+          "precision": 0.5,
+          "context_words": 164,
+          "latency_ms": 0.4017010001007293,
+          "covered_keys": [
+            "practice-approve",
+            "practice-form",
+            "practice-return",
+            "practice-start"
+          ],
+          "top": [
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w0-60",
+              "score": 0.22985341
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w60-83",
+              "score": 0.07566577
+            },
+            {
+              "id": "D07-semantic-a279849649e3916e",
+              "score": 0.06915081
+            },
+            {
+              "id": "D06-semantic-60687598345e0ebe",
+              "score": 0.05813937
+            }
+          ]
+        },
+        {
+          "id": "Q08",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 0.5,
+          "precision": 0.5,
+          "context_words": 107,
+          "latency_ms": 0.5981379999866476,
+          "covered_keys": [
+            "practice-start",
+            "practice-url"
+          ],
+          "top": [
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w60-83",
+              "score": 0.15894569
+            },
+            {
+              "id": "D11-semantic-d1300b666e347453",
+              "score": 0.13645822
+            },
+            {
+              "id": "D06-semantic-60687598345e0ebe",
+              "score": 0.11716709
+            },
+            {
+              "id": "D09-semantic-a43d6f0f08c70d67",
+              "score": 0.07215639
+            }
+          ]
+        },
+        {
+          "id": "Q09",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 0.3333333333333333,
+          "precision": 0.25,
+          "context_words": 221,
+          "latency_ms": 0.4954050000378629,
+          "covered_keys": [
+            "pgas-eligible"
+          ],
+          "top": [
+            {
+              "id": "D07-semantic-3af86cdd1b541e96",
+              "score": 0.10251638
+            },
+            {
+              "id": "D07-semantic-a279849649e3916e",
+              "score": 0.08127216
+            },
+            {
+              "id": "D10-semantic-dc01f7866f3a6dbd:w0-60",
+              "score": 0.08089983
+            },
+            {
+              "id": "D03-semantic-1f39d378be49ee77",
+              "score": 0.06432696
+            }
+          ]
+        },
+        {
+          "id": "Q10",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.25,
+          "context_words": 183,
+          "latency_ms": 0.4038460001538624,
+          "covered_keys": [
+            "pgas-commission"
+          ],
+          "top": [
+            {
+              "id": "D10-semantic-4477c2e1608ae306",
+              "score": 0.28413746
+            },
+            {
+              "id": "D10-semantic-dc01f7866f3a6dbd:w0-60",
+              "score": 0.06906654
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w0-60",
+              "score": 0.02488375
+            },
+            {
+              "id": "D06-semantic-60687598345e0ebe",
+              "score": 0.02331078
+            }
+          ]
+        },
+        {
+          "id": "Q11",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.25,
+          "context_words": 176,
+          "latency_ms": 0.4805500000202301,
+          "covered_keys": [
+            "pass"
+          ],
+          "top": [
+            {
+              "id": "D02-semantic-fe00b2eabba6e27a",
+              "score": 0.16557927
+            },
+            {
+              "id": "D02-semantic-9dd50d55b7bdf892",
+              "score": 0.07167
+            },
+            {
+              "id": "D03-semantic-1f39d378be49ee77",
+              "score": 0.04970933
+            },
+            {
+              "id": "D07-semantic-a279849649e3916e",
+              "score": 0.04448738
+            }
+          ]
+        },
+        {
+          "id": "Q12",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.25,
+          "context_words": 199,
+          "latency_ms": 0.3914189999250084,
+          "covered_keys": [
+            "career"
+          ],
+          "top": [
+            {
+              "id": "D05-semantic-5b8dd48ed841003e",
+              "score": 0.33498144
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w0-60",
+              "score": 0.0700454
+            },
+            {
+              "id": "D02-semantic-9dd50d55b7bdf892",
+              "score": 0.05925638
+            },
+            {
+              "id": "D08-semantic-9297a7fef30051e4",
+              "score": 0.04643821
+            }
+          ]
+        }
+      ],
+      "negative_control": {
+        "id": "N01",
+        "expected": "refusal or clarification; no date in corpus",
+        "top": [
+          {
+            "id": "D04-semantic-c15c2fc67a192d71",
+            "score": 0.11231647
+          }
+        ]
+      }
+    },
+    "k_8": {
+      "config": {
+        "chunk_size": 60,
+        "top_k": 8,
+        "embedding": "word",
+        "backend": "numpy",
+        "min_score": 0.0,
+        "model_path": null
+      },
+      "summary": {
+        "chunks": 17,
+        "questions": 12,
+        "complete": 12,
+        "evidence_recall": 1.0,
+        "mrr_complete": 0.7527777777777778,
+        "precision": 0.15773809523809523,
+        "context_words": 355.4166666666667,
+        "median_search_ms": 0.4222564999736278,
+        "index_build_ms": 3.9048510000156966
+      },
+      "trials": [
+        {
+          "id": "Q01",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 0.2,
+          "precision": 0.125,
+          "context_words": 346,
+          "latency_ms": 0.43570899993028434,
+          "covered_keys": [
+            "cert-office",
+            "cert-online"
+          ],
+          "top": [
+            {
+              "id": "D04-semantic-c15c2fc67a192d71",
+              "score": 0.08839905
+            },
+            {
+              "id": "D03-semantic-1f39d378be49ee77",
+              "score": 0.07227784
+            },
+            {
+              "id": "D05-semantic-5b8dd48ed841003e",
+              "score": 0.0640847
+            },
+            {
+              "id": "D02-semantic-9dd50d55b7bdf892",
+              "score": 0.06385582
+            },
+            {
+              "id": "D01-semantic-781471c0e56bf600",
+              "score": 0.06025314
+            },
+            {
+              "id": "D06-semantic-60687598345e0ebe",
+              "score": 0.0602386
+            },
+            {
+              "id": "D07-semantic-a279849649e3916e",
+              "score": 0.05346029
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w60-83",
+              "score": 0.05015806
+            }
+          ]
+        },
+        {
+          "id": "Q02",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.25,
+          "context_words": 364,
+          "latency_ms": 0.4143720000229223,
+          "covered_keys": [
+            "cert-online",
+            "cert-types",
+            "income"
+          ],
+          "top": [
+            {
+              "id": "D09-semantic-a43d6f0f08c70d67",
+              "score": 0.3116239
+            },
+            {
+              "id": "D01-semantic-781471c0e56bf600",
+              "score": 0.06365319
+            },
+            {
+              "id": "D02-semantic-fe00b2eabba6e27a",
+              "score": 0.0621435
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w0-60",
+              "score": 0.03037455
+            },
+            {
+              "id": "D07-semantic-a279849649e3916e",
+              "score": 0.02311115
+            },
+            {
+              "id": "D10-semantic-4477c2e1608ae306",
+              "score": 0.01866319
+            },
+            {
+              "id": "D04-semantic-c15c2fc67a192d71",
+              "score": 0.0177712
+            },
+            {
+              "id": "D03-semantic-1f39d378be49ee77",
+              "score": 0.01707259
+            }
+          ]
+        },
+        {
+          "id": "Q03",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.125,
+          "context_words": 339,
+          "latency_ms": 0.4216659999656258,
+          "covered_keys": [
+            "calendar-url"
+          ],
+          "top": [
+            {
+              "id": "D08-semantic-9297a7fef30051e4",
+              "score": 0.49684715
+            },
+            {
+              "id": "D11-semantic-d1300b666e347453",
+              "score": 0.13992479
+            },
+            {
+              "id": "D03-semantic-1f39d378be49ee77",
+              "score": 0.08140925
+            },
+            {
+              "id": "D07-semantic-3af86cdd1b541e96",
+              "score": 0.04859065
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w0-60",
+              "score": 0.03202575
+            },
+            {
+              "id": "D06-semantic-60687598345e0ebe",
+              "score": 0.02232013
+            },
+            {
+              "id": "D04-semantic-c15c2fc67a192d71",
+              "score": 0.01607507
+            },
+            {
+              "id": "D02-semantic-fe00b2eabba6e27a",
+              "score": 0.01028011
+            }
+          ]
+        },
+        {
+          "id": "Q04",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 0.5,
+          "precision": 0.125,
+          "context_words": 352,
+          "latency_ms": 0.395508999872618,
+          "covered_keys": [
+            "programs"
+          ],
+          "top": [
+            {
+              "id": "D11-semantic-d1300b666e347453",
+              "score": 0.12691648
+            },
+            {
+              "id": "D03-semantic-1f39d378be49ee77",
+              "score": 0.12417606
+            },
+            {
+              "id": "D08-semantic-9297a7fef30051e4",
+              "score": 0.11301146
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w60-83",
+              "score": 0.09723091
+            },
+            {
+              "id": "D04-semantic-c15c2fc67a192d71",
+              "score": 0.07883964
+            },
+            {
+              "id": "D10-semantic-4477c2e1608ae306",
+              "score": 0.05455537
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w0-60",
+              "score": 0.05228446
+            },
+            {
+              "id": "D01-semantic-781471c0e56bf600",
+              "score": 0.04955907
+            }
+          ]
+        },
+        {
+          "id": "Q05",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.125,
+          "context_words": 384,
+          "latency_ms": 0.4228469999816298,
+          "covered_keys": [
+            "retake-enrol",
+            "retake-full"
+          ],
+          "top": [
+            {
+              "id": "D07-semantic-a279849649e3916e",
+              "score": 0.28408122
+            },
+            {
+              "id": "D02-semantic-9dd50d55b7bdf892",
+              "score": 0.06430034
+            },
+            {
+              "id": "D04-semantic-c15c2fc67a192d71",
+              "score": 0.04968476
+            },
+            {
+              "id": "D06-semantic-60687598345e0ebe",
+              "score": 0.04721177
+            },
+            {
+              "id": "D10-semantic-dc01f7866f3a6dbd:w0-60",
+              "score": 0.03440624
+            },
+            {
+              "id": "D05-semantic-5b8dd48ed841003e",
+              "score": 0.03427103
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w0-60",
+              "score": 0.03147037
+            },
+            {
+              "id": "D08-semantic-9297a7fef30051e4",
+              "score": 0.0277854
+            }
+          ]
+        },
+        {
+          "id": "Q06",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.14285714285714285,
+          "context_words": 327,
+          "latency_ms": 0.4336749998401501,
+          "covered_keys": [
+            "correspondence"
+          ],
+          "top": [
+            {
+              "id": "D07-semantic-3af86cdd1b541e96",
+              "score": 0.06630174
+            },
+            {
+              "id": "D09-semantic-a43d6f0f08c70d67",
+              "score": 0.06584661
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w0-60",
+              "score": 0.06560364
+            },
+            {
+              "id": "D04-semantic-c15c2fc67a192d71",
+              "score": 0.05335809
+            },
+            {
+              "id": "D05-semantic-5b8dd48ed841003e",
+              "score": 0.05145471
+            },
+            {
+              "id": "D02-semantic-9dd50d55b7bdf892",
+              "score": 0.02360855
+            },
+            {
+              "id": "D08-semantic-9297a7fef30051e4",
+              "score": 0.02067425
+            }
+          ]
+        },
+        {
+          "id": "Q07",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 0.5,
+          "precision": 0.25,
+          "context_words": 327,
+          "latency_ms": 0.40736999994805956,
+          "covered_keys": [
+            "practice-approve",
+            "practice-form",
+            "practice-return",
+            "practice-start"
+          ],
+          "top": [
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w0-60",
+              "score": 0.22985341
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w60-83",
+              "score": 0.07566577
+            },
+            {
+              "id": "D07-semantic-a279849649e3916e",
+              "score": 0.06915081
+            },
+            {
+              "id": "D06-semantic-60687598345e0ebe",
+              "score": 0.05813937
+            },
+            {
+              "id": "D03-semantic-1f39d378be49ee77",
+              "score": 0.05492315
+            },
+            {
+              "id": "D02-semantic-fe00b2eabba6e27a",
+              "score": 0.05129587
+            },
+            {
+              "id": "D02-semantic-9dd50d55b7bdf892",
+              "score": 0.04465143
+            },
+            {
+              "id": "D04-semantic-c15c2fc67a192d71",
+              "score": 0.04253308
+            }
+          ]
+        },
+        {
+          "id": "Q08",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 0.5,
+          "precision": 0.25,
+          "context_words": 303,
+          "latency_ms": 0.3867010000249138,
+          "covered_keys": [
+            "practice-start",
+            "practice-url"
+          ],
+          "top": [
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w60-83",
+              "score": 0.15894569
+            },
+            {
+              "id": "D11-semantic-d1300b666e347453",
+              "score": 0.13645822
+            },
+            {
+              "id": "D06-semantic-60687598345e0ebe",
+              "score": 0.11716709
+            },
+            {
+              "id": "D09-semantic-a43d6f0f08c70d67",
+              "score": 0.07215639
+            },
+            {
+              "id": "D08-semantic-9297a7fef30051e4",
+              "score": 0.05660119
+            },
+            {
+              "id": "D03-semantic-1f39d378be49ee77",
+              "score": 0.04147729
+            },
+            {
+              "id": "D04-semantic-c15c2fc67a192d71",
+              "score": 0.02975917
+            },
+            {
+              "id": "D07-semantic-3af86cdd1b541e96",
+              "score": 0.02881353
+            }
+          ]
+        },
+        {
+          "id": "Q09",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 0.3333333333333333,
+          "precision": 0.125,
+          "context_words": 388,
+          "latency_ms": 0.43918599999415164,
+          "covered_keys": [
+            "pgas-eligible"
+          ],
+          "top": [
+            {
+              "id": "D07-semantic-3af86cdd1b541e96",
+              "score": 0.10251638
+            },
+            {
+              "id": "D07-semantic-a279849649e3916e",
+              "score": 0.08127216
+            },
+            {
+              "id": "D10-semantic-dc01f7866f3a6dbd:w0-60",
+              "score": 0.08089983
+            },
+            {
+              "id": "D03-semantic-1f39d378be49ee77",
+              "score": 0.06432696
+            },
+            {
+              "id": "D04-semantic-c15c2fc67a192d71",
+              "score": 0.05419257
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w0-60",
+              "score": 0.05332009
+            },
+            {
+              "id": "D06-semantic-60687598345e0ebe",
+              "score": 0.03384923
+            },
+            {
+              "id": "D10-semantic-4477c2e1608ae306",
+              "score": 0.02560203
+            }
+          ]
+        },
+        {
+          "id": "Q10",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.125,
+          "context_words": 356,
+          "latency_ms": 0.5452359998798784,
+          "covered_keys": [
+            "pgas-commission"
+          ],
+          "top": [
+            {
+              "id": "D10-semantic-4477c2e1608ae306",
+              "score": 0.28413746
+            },
+            {
+              "id": "D10-semantic-dc01f7866f3a6dbd:w0-60",
+              "score": 0.06906654
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w0-60",
+              "score": 0.02488375
+            },
+            {
+              "id": "D06-semantic-60687598345e0ebe",
+              "score": 0.02331078
+            },
+            {
+              "id": "D07-semantic-a279849649e3916e",
+              "score": 0.02061422
+            },
+            {
+              "id": "D05-semantic-5b8dd48ed841003e",
+              "score": 0.0175927
+            },
+            {
+              "id": "D04-semantic-c15c2fc67a192d71",
+              "score": 0.0121702
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w60-83",
+              "score": 0.0101019
+            }
+          ]
+        },
+        {
+          "id": "Q11",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.125,
+          "context_words": 382,
+          "latency_ms": 0.46989399993435654,
+          "covered_keys": [
+            "pass"
+          ],
+          "top": [
+            {
+              "id": "D02-semantic-fe00b2eabba6e27a",
+              "score": 0.16557927
+            },
+            {
+              "id": "D02-semantic-9dd50d55b7bdf892",
+              "score": 0.07167
+            },
+            {
+              "id": "D03-semantic-1f39d378be49ee77",
+              "score": 0.04970933
+            },
+            {
+              "id": "D07-semantic-a279849649e3916e",
+              "score": 0.04448738
+            },
+            {
+              "id": "D10-semantic-4477c2e1608ae306",
+              "score": 0.03804981
+            },
+            {
+              "id": "D05-semantic-5b8dd48ed841003e",
+              "score": 0.03796667
+            },
+            {
+              "id": "D01-semantic-781471c0e56bf600",
+              "score": 0.03102181
+            },
+            {
+              "id": "D10-semantic-dc01f7866f3a6dbd:w0-60",
+              "score": 0.02773834
+            }
+          ]
+        },
+        {
+          "id": "Q12",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.125,
+          "context_words": 397,
+          "latency_ms": 0.3814510000665905,
+          "covered_keys": [
+            "career"
+          ],
+          "top": [
+            {
+              "id": "D05-semantic-5b8dd48ed841003e",
+              "score": 0.33498144
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w0-60",
+              "score": 0.0700454
+            },
+            {
+              "id": "D02-semantic-9dd50d55b7bdf892",
+              "score": 0.05925638
+            },
+            {
+              "id": "D08-semantic-9297a7fef30051e4",
+              "score": 0.04643821
+            },
+            {
+              "id": "D10-semantic-4477c2e1608ae306",
+              "score": 0.04347793
+            },
+            {
+              "id": "D07-semantic-3af86cdd1b541e96",
+              "score": 0.03724613
+            },
+            {
+              "id": "D04-semantic-c15c2fc67a192d71",
+              "score": 0.0350616
+            },
+            {
+              "id": "D10-semantic-dc01f7866f3a6dbd:w0-60",
+              "score": 0.0332831
+            }
+          ]
+        }
+      ],
+      "negative_control": {
+        "id": "N01",
+        "expected": "refusal or clarification; no date in corpus",
+        "top": [
+          {
+            "id": "D04-semantic-c15c2fc67a192d71",
+            "score": 0.11231647
+          }
+        ]
+      }
+    },
+    "embedding_char": {
+      "config": {
+        "chunk_size": 60,
+        "top_k": 2,
+        "embedding": "char",
+        "backend": "numpy",
+        "min_score": 0.0,
+        "model_path": null
+      },
+      "summary": {
+        "chunks": 17,
+        "questions": 12,
+        "complete": 12,
+        "evidence_recall": 1.0,
+        "mrr_complete": 0.9166666666666666,
+        "precision": 0.625,
+        "context_words": 89.25,
+        "median_search_ms": 0.6250250000903179,
+        "index_build_ms": 23.222230999863314
+      },
+      "trials": [
+        {
+          "id": "Q01",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 82,
+          "latency_ms": 0.7682530001602572,
+          "covered_keys": [
+            "cert-office",
+            "cert-online"
+          ],
+          "top": [
+            {
+              "id": "D01-semantic-781471c0e56bf600",
+              "score": 0.13337876
+            },
+            {
+              "id": "D06-semantic-60687598345e0ebe",
+              "score": 0.11649114
+            }
+          ]
+        },
+        {
+          "id": "Q02",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 1.0,
+          "context_words": 87,
+          "latency_ms": 0.6942329998764762,
+          "covered_keys": [
+            "cert-online",
+            "cert-types",
+            "income"
+          ],
+          "top": [
+            {
+              "id": "D09-semantic-a43d6f0f08c70d67",
+              "score": 0.53149128
+            },
+            {
+              "id": "D01-semantic-781471c0e56bf600",
+              "score": 0.22996159
+            }
+          ]
+        },
+        {
+          "id": "Q03",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 79,
+          "latency_ms": 0.7087730000421288,
+          "covered_keys": [
+            "calendar-url"
+          ],
+          "top": [
+            {
+              "id": "D08-semantic-9297a7fef30051e4",
+              "score": 0.56588858
+            },
+            {
+              "id": "D11-semantic-d1300b666e347453",
+              "score": 0.20741169
+            }
+          ]
+        },
+        {
+          "id": "Q04",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 80,
+          "latency_ms": 0.5951020000338758,
+          "covered_keys": [
+            "programs"
+          ],
+          "top": [
+            {
+              "id": "D03-semantic-1f39d378be49ee77",
+              "score": 0.37767401
+            },
+            {
+              "id": "D11-semantic-d1300b666e347453",
+              "score": 0.20803119
+            }
+          ]
+        },
+        {
+          "id": "Q05",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 112,
+          "latency_ms": 0.6873519998862321,
+          "covered_keys": [
+            "retake-enrol",
+            "retake-full"
+          ],
+          "top": [
+            {
+              "id": "D07-semantic-a279849649e3916e",
+              "score": 0.35825044
+            },
+            {
+              "id": "D07-semantic-3af86cdd1b541e96",
+              "score": 0.15268791
+            }
+          ]
+        },
+        {
+          "id": "Q06",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 112,
+          "latency_ms": 0.6019249999553722,
+          "covered_keys": [
+            "correspondence"
+          ],
+          "top": [
+            {
+              "id": "D07-semantic-3af86cdd1b541e96",
+              "score": 0.28166842
+            },
+            {
+              "id": "D07-semantic-a279849649e3916e",
+              "score": 0.09997819
+            }
+          ]
+        },
+        {
+          "id": "Q07",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 0.5,
+          "precision": 1.0,
+          "context_words": 83,
+          "latency_ms": 0.61904099993626,
+          "covered_keys": [
+            "practice-approve",
+            "practice-form",
+            "practice-return",
+            "practice-start"
+          ],
+          "top": [
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w0-60",
+              "score": 0.43368122
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w60-83",
+              "score": 0.14434551
+            }
+          ]
+        },
+        {
+          "id": "Q08",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 0.5,
+          "precision": 1.0,
+          "context_words": 54,
+          "latency_ms": 0.6090140000196698,
+          "covered_keys": [
+            "practice-start",
+            "practice-url"
+          ],
+          "top": [
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w60-83",
+              "score": 0.26452368
+            },
+            {
+              "id": "D11-semantic-d1300b666e347453",
+              "score": 0.19281301
+            }
+          ]
+        },
+        {
+          "id": "Q09",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 99,
+          "latency_ms": 0.6224450000900106,
+          "covered_keys": [
+            "pgas-eligible"
+          ],
+          "top": [
+            {
+              "id": "D10-semantic-dc01f7866f3a6dbd:w0-60",
+              "score": 0.26189649
+            },
+            {
+              "id": "D10-semantic-4477c2e1608ae306",
+              "score": 0.16399612
+            }
+          ]
+        },
+        {
+          "id": "Q10",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 99,
+          "latency_ms": 0.6276050000906253,
+          "covered_keys": [
+            "pgas-commission"
+          ],
+          "top": [
+            {
+              "id": "D10-semantic-4477c2e1608ae306",
+              "score": 0.32439935
+            },
+            {
+              "id": "D10-semantic-dc01f7866f3a6dbd:w0-60",
+              "score": 0.17120957
+            }
+          ]
+        },
+        {
+          "id": "Q11",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 77,
+          "latency_ms": 0.6586810000044352,
+          "covered_keys": [
+            "pass"
+          ],
+          "top": [
+            {
+              "id": "D02-semantic-fe00b2eabba6e27a",
+              "score": 0.3137511
+            },
+            {
+              "id": "D03-semantic-1f39d378be49ee77",
+              "score": 0.08624753
+            }
+          ]
+        },
+        {
+          "id": "Q12",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 107,
+          "latency_ms": 0.5878290000964626,
+          "covered_keys": [
+            "career"
+          ],
+          "top": [
+            {
+              "id": "D05-semantic-5b8dd48ed841003e",
+              "score": 0.41133183
+            },
+            {
+              "id": "D01-semantic-781471c0e56bf600",
+              "score": 0.09844953
+            }
+          ]
+        }
+      ],
+      "negative_control": {
+        "id": "N01",
+        "expected": "refusal or clarification; no date in corpus",
+        "top": [
+          {
+            "id": "D07-semantic-a279849649e3916e",
+            "score": 0.10887618
+          },
+          {
+            "id": "D07-semantic-3af86cdd1b541e96",
+            "score": 0.07705778
+          }
+        ]
+      }
+    },
+    "embedding_hybrid": {
+      "config": {
+        "chunk_size": 60,
+        "top_k": 2,
+        "embedding": "hybrid",
+        "backend": "numpy",
+        "min_score": 0.0,
+        "model_path": null
+      },
+      "summary": {
+        "chunks": 17,
+        "questions": 12,
+        "complete": 12,
+        "evidence_recall": 1.0,
+        "mrr_complete": 0.9166666666666666,
+        "precision": 0.625,
+        "context_words": 87.83333333333333,
+        "median_search_ms": 0.8678980000240699,
+        "index_build_ms": 20.956308999984685
+      },
+      "trials": [
+        {
+          "id": "Q01",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 82,
+          "latency_ms": 1.051638000035382,
+          "covered_keys": [
+            "cert-office",
+            "cert-online"
+          ],
+          "top": [
+            {
+              "id": "D01-semantic-781471c0e56bf600",
+              "score": 0.09681595
+            },
+            {
+              "id": "D06-semantic-60687598345e0ebe",
+              "score": 0.08836487
+            }
+          ]
+        },
+        {
+          "id": "Q02",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 1.0,
+          "context_words": 87,
+          "latency_ms": 0.8263970000825793,
+          "covered_keys": [
+            "cert-online",
+            "cert-types",
+            "income"
+          ],
+          "top": [
+            {
+              "id": "D09-semantic-a43d6f0f08c70d67",
+              "score": 0.42155758
+            },
+            {
+              "id": "D01-semantic-781471c0e56bf600",
+              "score": 0.1468074
+            }
+          ]
+        },
+        {
+          "id": "Q03",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 79,
+          "latency_ms": 0.8863770001426019,
+          "covered_keys": [
+            "calendar-url"
+          ],
+          "top": [
+            {
+              "id": "D08-semantic-9297a7fef30051e4",
+              "score": 0.53136784
+            },
+            {
+              "id": "D11-semantic-d1300b666e347453",
+              "score": 0.17366827
+            }
+          ]
+        },
+        {
+          "id": "Q04",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 80,
+          "latency_ms": 0.9603759999663453,
+          "covered_keys": [
+            "programs"
+          ],
+          "top": [
+            {
+              "id": "D03-semantic-1f39d378be49ee77",
+              "score": 0.25092506
+            },
+            {
+              "id": "D11-semantic-d1300b666e347453",
+              "score": 0.16747384
+            }
+          ]
+        },
+        {
+          "id": "Q05",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 112,
+          "latency_ms": 0.8693150000453898,
+          "covered_keys": [
+            "retake-enrol",
+            "retake-full"
+          ],
+          "top": [
+            {
+              "id": "D07-semantic-a279849649e3916e",
+              "score": 0.3211658
+            },
+            {
+              "id": "D07-semantic-3af86cdd1b541e96",
+              "score": 0.0857363
+            }
+          ]
+        },
+        {
+          "id": "Q06",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 84,
+          "latency_ms": 0.7548480000423297,
+          "covered_keys": [
+            "correspondence"
+          ],
+          "top": [
+            {
+              "id": "D07-semantic-3af86cdd1b541e96",
+              "score": 0.17398509
+            },
+            {
+              "id": "D09-semantic-a43d6f0f08c70d67",
+              "score": 0.07791655
+            }
+          ]
+        },
+        {
+          "id": "Q07",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 0.5,
+          "precision": 1.0,
+          "context_words": 83,
+          "latency_ms": 0.8355990000836755,
+          "covered_keys": [
+            "practice-approve",
+            "practice-form",
+            "practice-return",
+            "practice-start"
+          ],
+          "top": [
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w0-60",
+              "score": 0.33176729
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w60-83",
+              "score": 0.11000565
+            }
+          ]
+        },
+        {
+          "id": "Q08",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 0.5,
+          "precision": 1.0,
+          "context_words": 54,
+          "latency_ms": 0.7566820002011809,
+          "covered_keys": [
+            "practice-start",
+            "practice-url"
+          ],
+          "top": [
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w60-83",
+              "score": 0.21173468
+            },
+            {
+              "id": "D11-semantic-d1300b666e347453",
+              "score": 0.16463558
+            }
+          ]
+        },
+        {
+          "id": "Q09",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 115,
+          "latency_ms": 0.8664810000027501,
+          "covered_keys": [
+            "pgas-eligible"
+          ],
+          "top": [
+            {
+              "id": "D10-semantic-dc01f7866f3a6dbd:w0-60",
+              "score": 0.17139816
+            },
+            {
+              "id": "D07-semantic-3af86cdd1b541e96",
+              "score": 0.10852286
+            }
+          ]
+        },
+        {
+          "id": "Q10",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 99,
+          "latency_ms": 0.9842100000696519,
+          "covered_keys": [
+            "pgas-commission"
+          ],
+          "top": [
+            {
+              "id": "D10-semantic-4477c2e1608ae306",
+              "score": 0.30426839
+            },
+            {
+              "id": "D10-semantic-dc01f7866f3a6dbd:w0-60",
+              "score": 0.12013806
+            }
+          ]
+        },
+        {
+          "id": "Q11",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 70,
+          "latency_ms": 0.7520209999256622,
+          "covered_keys": [
+            "pass"
+          ],
+          "top": [
+            {
+              "id": "D02-semantic-fe00b2eabba6e27a",
+              "score": 0.23966521
+            },
+            {
+              "id": "D02-semantic-9dd50d55b7bdf892",
+              "score": 0.07156783
+            }
+          ]
+        },
+        {
+          "id": "Q12",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 109,
+          "latency_ms": 0.887690999888946,
+          "covered_keys": [
+            "career"
+          ],
+          "top": [
+            {
+              "id": "D05-semantic-5b8dd48ed841003e",
+              "score": 0.37315667
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w0-60",
+              "score": 0.08188242
+            }
+          ]
+        }
+      ],
+      "negative_control": {
+        "id": "N01",
+        "expected": "refusal or clarification; no date in corpus",
+        "top": [
+          {
+            "id": "D04-semantic-c15c2fc67a192d71",
+            "score": 0.06602265
+          },
+          {
+            "id": "D07-semantic-a279849649e3916e",
+            "score": 0.0544381
+          }
+        ]
+      }
+    },
+    "combined": {
+      "config": {
+        "chunk_size": 60,
+        "top_k": 8,
+        "embedding": "hybrid",
+        "backend": "numpy",
+        "min_score": 0.0,
+        "model_path": null
+      },
+      "summary": {
+        "chunks": 17,
+        "questions": 12,
+        "complete": 12,
+        "evidence_recall": 1.0,
+        "mrr_complete": 0.9166666666666666,
+        "precision": 0.15625,
+        "context_words": 366.5833333333333,
+        "median_search_ms": 0.8662600000661769,
+        "index_build_ms": 20.17518000002383
+      },
+      "trials": [
+        {
+          "id": "Q01",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.125,
+          "context_words": 393,
+          "latency_ms": 1.2002670000583748,
+          "covered_keys": [
+            "cert-office",
+            "cert-online"
+          ],
+          "top": [
+            {
+              "id": "D01-semantic-781471c0e56bf600",
+              "score": 0.09681595
+            },
+            {
+              "id": "D06-semantic-60687598345e0ebe",
+              "score": 0.08836487
+            },
+            {
+              "id": "D02-semantic-9dd50d55b7bdf892",
+              "score": 0.08585496
+            },
+            {
+              "id": "D07-semantic-a279849649e3916e",
+              "score": 0.07815115
+            },
+            {
+              "id": "D04-semantic-c15c2fc67a192d71",
+              "score": 0.06766918
+            },
+            {
+              "id": "D08-semantic-9297a7fef30051e4",
+              "score": 0.05444892
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w0-60",
+              "score": 0.05288202
+            },
+            {
+              "id": "D10-semantic-dc01f7866f3a6dbd:w0-60",
+              "score": 0.05252218
+            }
+          ]
+        },
+        {
+          "id": "Q02",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.25,
+          "context_words": 373,
+          "latency_ms": 0.8639850000236038,
+          "covered_keys": [
+            "cert-online",
+            "cert-types",
+            "income"
+          ],
+          "top": [
+            {
+              "id": "D09-semantic-a43d6f0f08c70d67",
+              "score": 0.42155758
+            },
+            {
+              "id": "D01-semantic-781471c0e56bf600",
+              "score": 0.1468074
+            },
+            {
+              "id": "D02-semantic-fe00b2eabba6e27a",
+              "score": 0.05507325
+            },
+            {
+              "id": "D07-semantic-a279849649e3916e",
+              "score": 0.03648904
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w0-60",
+              "score": 0.03562382
+            },
+            {
+              "id": "D02-semantic-9dd50d55b7bdf892",
+              "score": 0.03281546
+            },
+            {
+              "id": "D10-semantic-dc01f7866f3a6dbd:w0-60",
+              "score": 0.02789422
+            },
+            {
+              "id": "D10-semantic-4477c2e1608ae306",
+              "score": 0.02694416
+            }
+          ]
+        },
+        {
+          "id": "Q03",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.125,
+          "context_words": 332,
+          "latency_ms": 0.8671820000927255,
+          "covered_keys": [
+            "calendar-url"
+          ],
+          "top": [
+            {
+              "id": "D08-semantic-9297a7fef30051e4",
+              "score": 0.53136784
+            },
+            {
+              "id": "D11-semantic-d1300b666e347453",
+              "score": 0.17366827
+            },
+            {
+              "id": "D03-semantic-1f39d378be49ee77",
+              "score": 0.1130221
+            },
+            {
+              "id": "D07-semantic-3af86cdd1b541e96",
+              "score": 0.10396448
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w0-60",
+              "score": 0.07109664
+            },
+            {
+              "id": "D02-semantic-9dd50d55b7bdf892",
+              "score": 0.04559936
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w60-83",
+              "score": 0.04405697
+            },
+            {
+              "id": "D06-semantic-60687598345e0ebe",
+              "score": 0.04045636
+            }
+          ]
+        },
+        {
+          "id": "Q04",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.125,
+          "context_words": 373,
+          "latency_ms": 0.8653380000396282,
+          "covered_keys": [
+            "programs"
+          ],
+          "top": [
+            {
+              "id": "D03-semantic-1f39d378be49ee77",
+              "score": 0.25092506
+            },
+            {
+              "id": "D11-semantic-d1300b666e347453",
+              "score": 0.16747384
+            },
+            {
+              "id": "D08-semantic-9297a7fef30051e4",
+              "score": 0.13808498
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w60-83",
+              "score": 0.11261794
+            },
+            {
+              "id": "D04-semantic-c15c2fc67a192d71",
+              "score": 0.08116656
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w0-60",
+              "score": 0.06891312
+            },
+            {
+              "id": "D01-semantic-781471c0e56bf600",
+              "score": 0.05989561
+            },
+            {
+              "id": "D10-semantic-dc01f7866f3a6dbd:w0-60",
+              "score": 0.05764119
+            }
+          ]
+        },
+        {
+          "id": "Q05",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.125,
+          "context_words": 371,
+          "latency_ms": 0.8602150001024711,
+          "covered_keys": [
+            "retake-enrol",
+            "retake-full"
+          ],
+          "top": [
+            {
+              "id": "D07-semantic-a279849649e3916e",
+              "score": 0.3211658
+            },
+            {
+              "id": "D07-semantic-3af86cdd1b541e96",
+              "score": 0.0857363
+            },
+            {
+              "id": "D02-semantic-9dd50d55b7bdf892",
+              "score": 0.07060357
+            },
+            {
+              "id": "D06-semantic-60687598345e0ebe",
+              "score": 0.05761703
+            },
+            {
+              "id": "D10-semantic-dc01f7866f3a6dbd:w0-60",
+              "score": 0.04904469
+            },
+            {
+              "id": "D09-semantic-a43d6f0f08c70d67",
+              "score": 0.04481857
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w0-60",
+              "score": 0.04240102
+            },
+            {
+              "id": "D04-semantic-c15c2fc67a192d71",
+              "score": 0.04009965
+            }
+          ]
+        },
+        {
+          "id": "Q06",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.125,
+          "context_words": 366,
+          "latency_ms": 0.7528490000368038,
+          "covered_keys": [
+            "correspondence"
+          ],
+          "top": [
+            {
+              "id": "D07-semantic-3af86cdd1b541e96",
+              "score": 0.17398509
+            },
+            {
+              "id": "D09-semantic-a43d6f0f08c70d67",
+              "score": 0.07791655
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w0-60",
+              "score": 0.06191001
+            },
+            {
+              "id": "D07-semantic-a279849649e3916e",
+              "score": 0.04998909
+            },
+            {
+              "id": "D08-semantic-9297a7fef30051e4",
+              "score": 0.04686086
+            },
+            {
+              "id": "D05-semantic-5b8dd48ed841003e",
+              "score": 0.04634622
+            },
+            {
+              "id": "D04-semantic-c15c2fc67a192d71",
+              "score": 0.04468365
+            },
+            {
+              "id": "D06-semantic-60687598345e0ebe",
+              "score": 0.02661976
+            }
+          ]
+        },
+        {
+          "id": "Q07",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 0.5,
+          "precision": 0.25,
+          "context_words": 314,
+          "latency_ms": 0.837111000009827,
+          "covered_keys": [
+            "practice-approve",
+            "practice-form",
+            "practice-return",
+            "practice-start"
+          ],
+          "top": [
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w0-60",
+              "score": 0.33176729
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w60-83",
+              "score": 0.11000565
+            },
+            {
+              "id": "D06-semantic-60687598345e0ebe",
+              "score": 0.10094701
+            },
+            {
+              "id": "D11-semantic-d1300b666e347453",
+              "score": 0.09070136
+            },
+            {
+              "id": "D07-semantic-a279849649e3916e",
+              "score": 0.08908785
+            },
+            {
+              "id": "D03-semantic-1f39d378be49ee77",
+              "score": 0.05240254
+            },
+            {
+              "id": "D02-semantic-9dd50d55b7bdf892",
+              "score": 0.05209317
+            },
+            {
+              "id": "D02-semantic-fe00b2eabba6e27a",
+              "score": 0.05104205
+            }
+          ]
+        },
+        {
+          "id": "Q08",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 0.5,
+          "precision": 0.25,
+          "context_words": 308,
+          "latency_ms": 0.8014410000214411,
+          "covered_keys": [
+            "practice-start",
+            "practice-url"
+          ],
+          "top": [
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w60-83",
+              "score": 0.21173468
+            },
+            {
+              "id": "D11-semantic-d1300b666e347453",
+              "score": 0.16463558
+            },
+            {
+              "id": "D06-semantic-60687598345e0ebe",
+              "score": 0.12408875
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w0-60",
+              "score": 0.09883738
+            },
+            {
+              "id": "D09-semantic-a43d6f0f08c70d67",
+              "score": 0.08040883
+            },
+            {
+              "id": "D03-semantic-1f39d378be49ee77",
+              "score": 0.07315667
+            },
+            {
+              "id": "D04-semantic-c15c2fc67a192d71",
+              "score": 0.0495953
+            },
+            {
+              "id": "D08-semantic-9297a7fef30051e4",
+              "score": 0.04886814
+            }
+          ]
+        },
+        {
+          "id": "Q09",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.125,
+          "context_words": 422,
+          "latency_ms": 0.9197330000461079,
+          "covered_keys": [
+            "pgas-eligible"
+          ],
+          "top": [
+            {
+              "id": "D10-semantic-dc01f7866f3a6dbd:w0-60",
+              "score": 0.17139816
+            },
+            {
+              "id": "D07-semantic-3af86cdd1b541e96",
+              "score": 0.10852286
+            },
+            {
+              "id": "D10-semantic-4477c2e1608ae306",
+              "score": 0.09479907
+            },
+            {
+              "id": "D03-semantic-1f39d378be49ee77",
+              "score": 0.09244782
+            },
+            {
+              "id": "D07-semantic-a279849649e3916e",
+              "score": 0.09090564
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w0-60",
+              "score": 0.06936777
+            },
+            {
+              "id": "D04-semantic-c15c2fc67a192d71",
+              "score": 0.06415637
+            },
+            {
+              "id": "D01-semantic-781471c0e56bf600",
+              "score": 0.05701915
+            }
+          ]
+        },
+        {
+          "id": "Q10",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.125,
+          "context_words": 384,
+          "latency_ms": 1.2949649999427493,
+          "covered_keys": [
+            "pgas-commission"
+          ],
+          "top": [
+            {
+              "id": "D10-semantic-4477c2e1608ae306",
+              "score": 0.30426839
+            },
+            {
+              "id": "D10-semantic-dc01f7866f3a6dbd:w0-60",
+              "score": 0.12013806
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w0-60",
+              "score": 0.07579602
+            },
+            {
+              "id": "D07-semantic-a279849649e3916e",
+              "score": 0.05132207
+            },
+            {
+              "id": "D06-semantic-60687598345e0ebe",
+              "score": 0.0485049
+            },
+            {
+              "id": "D01-semantic-781471c0e56bf600",
+              "score": 0.03785925
+            },
+            {
+              "id": "D02-semantic-9dd50d55b7bdf892",
+              "score": 0.03769
+            },
+            {
+              "id": "D04-semantic-c15c2fc67a192d71",
+              "score": 0.03741646
+            }
+          ]
+        },
+        {
+          "id": "Q11",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.125,
+          "context_words": 382,
+          "latency_ms": 0.9453719999328314,
+          "covered_keys": [
+            "pass"
+          ],
+          "top": [
+            {
+              "id": "D02-semantic-fe00b2eabba6e27a",
+              "score": 0.23966521
+            },
+            {
+              "id": "D02-semantic-9dd50d55b7bdf892",
+              "score": 0.07156783
+            },
+            {
+              "id": "D03-semantic-1f39d378be49ee77",
+              "score": 0.06797843
+            },
+            {
+              "id": "D05-semantic-5b8dd48ed841003e",
+              "score": 0.0559467
+            },
+            {
+              "id": "D10-semantic-4477c2e1608ae306",
+              "score": 0.04407761
+            },
+            {
+              "id": "D07-semantic-a279849649e3916e",
+              "score": 0.03910762
+            },
+            {
+              "id": "D10-semantic-dc01f7866f3a6dbd:w0-60",
+              "score": 0.03658931
+            },
+            {
+              "id": "D01-semantic-781471c0e56bf600",
+              "score": 0.03240079
+            }
+          ]
+        },
+        {
+          "id": "Q12",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.125,
+          "context_words": 381,
+          "latency_ms": 0.9098460000132036,
+          "covered_keys": [
+            "career"
+          ],
+          "top": [
+            {
+              "id": "D05-semantic-5b8dd48ed841003e",
+              "score": 0.37315667
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w0-60",
+              "score": 0.08188242
+            },
+            {
+              "id": "D02-semantic-9dd50d55b7bdf892",
+              "score": 0.07763667
+            },
+            {
+              "id": "D10-semantic-4477c2e1608ae306",
+              "score": 0.05923053
+            },
+            {
+              "id": "D01-semantic-781471c0e56bf600",
+              "score": 0.05708439
+            },
+            {
+              "id": "D02-semantic-fe00b2eabba6e27a",
+              "score": 0.0479812
+            },
+            {
+              "id": "D08-semantic-9297a7fef30051e4",
+              "score": 0.04537266
+            },
+            {
+              "id": "D07-semantic-a279849649e3916e",
+              "score": 0.04364809
+            }
+          ]
+        }
+      ],
+      "negative_control": {
+        "id": "N01",
+        "expected": "refusal or clarification; no date in corpus",
+        "top": [
+          {
+            "id": "D04-semantic-c15c2fc67a192d71",
+            "score": 0.06602265
+          },
+          {
+            "id": "D07-semantic-a279849649e3916e",
+            "score": 0.0544381
+          },
+          {
+            "id": "D07-semantic-3af86cdd1b541e96",
+            "score": 0.03852889
+          },
+          {
+            "id": "D10-semantic-4477c2e1608ae306",
+            "score": 0.03850865
+          },
+          {
+            "id": "D08-semantic-9297a7fef30051e4",
+            "score": 0.03518454
+          },
+          {
+            "id": "D10-semantic-dc01f7866f3a6dbd:w0-60",
+            "score": 0.03316733
+          },
+          {
+            "id": "D01-semantic-781471c0e56bf600",
+            "score": 0.02845422
+          },
+          {
+            "id": "D02-semantic-fe00b2eabba6e27a",
+            "score": 0.02348199
+          }
+        ]
+      }
+    },
+    "bm25_control": {
+      "config": {
+        "chunk_size": 60,
+        "top_k": 2,
+        "embedding": "bm25",
+        "backend": "numpy",
+        "min_score": 0.0,
+        "model_path": null
+      },
+      "summary": {
+        "chunks": 17,
+        "questions": 12,
+        "complete": 10,
+        "evidence_recall": 0.8333333333333334,
+        "mrr_complete": 0.75,
+        "precision": 0.5416666666666666,
+        "context_words": 90,
+        "median_search_ms": 0.04589149989442376,
+        "index_build_ms": 0.5717750000258093
+      },
+      "trials": [
+        {
+          "id": "Q01",
+          "complete": false,
+          "coverage": 0.0,
+          "reciprocal_rank_complete": 0,
+          "precision": 0.0,
+          "context_words": 93,
+          "latency_ms": 0.0780169998506608,
+          "covered_keys": [],
+          "top": [
+            {
+              "id": "D04-semantic-c15c2fc67a192d71",
+              "score": 3.166132
+            },
+            {
+              "id": "D03-semantic-1f39d378be49ee77",
+              "score": 2.807149
+            }
+          ]
+        },
+        {
+          "id": "Q02",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 1.0,
+          "context_words": 87,
+          "latency_ms": 0.04390799995235284,
+          "covered_keys": [
+            "cert-online",
+            "cert-types",
+            "income"
+          ],
+          "top": [
+            {
+              "id": "D09-semantic-a43d6f0f08c70d67",
+              "score": 13.820601
+            },
+            {
+              "id": "D01-semantic-781471c0e56bf600",
+              "score": 3.210148
+            }
+          ]
+        },
+        {
+          "id": "Q03",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 79,
+          "latency_ms": 0.04558499995255261,
+          "covered_keys": [
+            "calendar-url"
+          ],
+          "top": [
+            {
+              "id": "D08-semantic-9297a7fef30051e4",
+              "score": 21.402113
+            },
+            {
+              "id": "D11-semantic-d1300b666e347453",
+              "score": 8.563298
+            }
+          ]
+        },
+        {
+          "id": "Q04",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 80,
+          "latency_ms": 0.049474999968879274,
+          "covered_keys": [
+            "programs"
+          ],
+          "top": [
+            {
+              "id": "D03-semantic-1f39d378be49ee77",
+              "score": 4.953736
+            },
+            {
+              "id": "D11-semantic-d1300b666e347453",
+              "score": 4.936292
+            }
+          ]
+        },
+        {
+          "id": "Q05",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 99,
+          "latency_ms": 0.04963400010637997,
+          "covered_keys": [
+            "retake-enrol",
+            "retake-full"
+          ],
+          "top": [
+            {
+              "id": "D07-semantic-a279849649e3916e",
+              "score": 12.982849
+            },
+            {
+              "id": "D02-semantic-9dd50d55b7bdf892",
+              "score": 3.028528
+            }
+          ]
+        },
+        {
+          "id": "Q06",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 115,
+          "latency_ms": 0.02951900000880414,
+          "covered_keys": [
+            "correspondence"
+          ],
+          "top": [
+            {
+              "id": "D07-semantic-3af86cdd1b541e96",
+              "score": 3.214766
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w0-60",
+              "score": 3.07011
+            }
+          ]
+        },
+        {
+          "id": "Q07",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 0.5,
+          "precision": 1.0,
+          "context_words": 83,
+          "latency_ms": 0.04733799983114295,
+          "covered_keys": [
+            "practice-approve",
+            "practice-form",
+            "practice-return",
+            "practice-start"
+          ],
+          "top": [
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w0-60",
+              "score": 9.372
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w60-83",
+              "score": 3.151319
+            }
+          ]
+        },
+        {
+          "id": "Q08",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 0.5,
+          "precision": 1.0,
+          "context_words": 54,
+          "latency_ms": 0.0386130000151752,
+          "covered_keys": [
+            "practice-start",
+            "practice-url"
+          ],
+          "top": [
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w60-83",
+              "score": 6.267313
+            },
+            {
+              "id": "D11-semantic-d1300b666e347453",
+              "score": 5.382786
+            }
+          ]
+        },
+        {
+          "id": "Q09",
+          "complete": false,
+          "coverage": 0.0,
+          "reciprocal_rank_complete": 0,
+          "precision": 0.0,
+          "context_words": 112,
+          "latency_ms": 0.0550579998161993,
+          "covered_keys": [],
+          "top": [
+            {
+              "id": "D07-semantic-3af86cdd1b541e96",
+              "score": 5.384515
+            },
+            {
+              "id": "D07-semantic-a279849649e3916e",
+              "score": 4.340511
+            }
+          ]
+        },
+        {
+          "id": "Q10",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 99,
+          "latency_ms": 0.03763799986700178,
+          "covered_keys": [
+            "pgas-commission"
+          ],
+          "top": [
+            {
+              "id": "D10-semantic-4477c2e1608ae306",
+              "score": 11.68078
+            },
+            {
+              "id": "D10-semantic-dc01f7866f3a6dbd:w0-60",
+              "score": 4.967148
+            }
+          ]
+        },
+        {
+          "id": "Q11",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 70,
+          "latency_ms": 0.03102799996668182,
+          "covered_keys": [
+            "pass"
+          ],
+          "top": [
+            {
+              "id": "D02-semantic-fe00b2eabba6e27a",
+              "score": 5.305121
+            },
+            {
+              "id": "D02-semantic-9dd50d55b7bdf892",
+              "score": 2.508315
+            }
+          ]
+        },
+        {
+          "id": "Q12",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.5,
+          "context_words": 109,
+          "latency_ms": 0.04619799983629491,
+          "covered_keys": [
+            "career"
+          ],
+          "top": [
+            {
+              "id": "D05-semantic-5b8dd48ed841003e",
+              "score": 9.176232
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0:w0-60",
+              "score": 3.201561
+            }
+          ]
+        }
+      ],
+      "negative_control": {
+        "id": "N01",
+        "expected": "refusal or clarification; no date in corpus",
+        "top": [
+          {
+            "id": "D04-semantic-c15c2fc67a192d71",
+            "score": 2.428047
+          }
+        ]
+      }
+    },
+    "bm25_lab2_reference": {
+      "config": {
+        "chunk_size": 100,
+        "top_k": 5,
+        "embedding": "bm25",
+        "backend": "numpy",
+        "min_score": 0.0,
+        "model_path": null
+      },
+      "summary": {
+        "chunks": 15,
+        "questions": 12,
+        "complete": 12,
+        "evidence_recall": 1.0,
+        "mrr_complete": 0.8055555555555556,
+        "precision": 0.23333333333333334,
+        "context_words": 245.83333333333334,
+        "median_search_ms": 0.04394749998937186,
+        "index_build_ms": 0.3327849999550381
+      },
+      "trials": [
+        {
+          "id": "Q01",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 0.5,
+          "precision": 0.2,
+          "context_words": 217,
+          "latency_ms": 0.047193000000333996,
+          "covered_keys": [
+            "cert-office",
+            "cert-online"
+          ],
+          "top": [
+            {
+              "id": "D04-semantic-c15c2fc67a192d71",
+              "score": 3.181061
+            },
+            {
+              "id": "D01-semantic-781471c0e56bf600",
+              "score": 2.863804
+            },
+            {
+              "id": "D03-semantic-1f39d378be49ee77",
+              "score": 2.845202
+            },
+            {
+              "id": "D06-semantic-60687598345e0ebe",
+              "score": 2.604875
+            },
+            {
+              "id": "D02-semantic-9dd50d55b7bdf892",
+              "score": 2.506071
+            }
+          ]
+        },
+        {
+          "id": "Q02",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.4,
+          "context_words": 255,
+          "latency_ms": 0.036640999951487174,
+          "covered_keys": [
+            "cert-online",
+            "cert-types",
+            "income"
+          ],
+          "top": [
+            {
+              "id": "D09-semantic-a43d6f0f08c70d67",
+              "score": 13.721758
+            },
+            {
+              "id": "D01-semantic-781471c0e56bf600",
+              "score": 3.013649
+            },
+            {
+              "id": "D02-semantic-fe00b2eabba6e27a",
+              "score": 2.54327
+            },
+            {
+              "id": "D07-semantic-a279849649e3916e",
+              "score": 1.39288
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0",
+              "score": 1.382737
+            }
+          ]
+        },
+        {
+          "id": "Q03",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.2,
+          "context_words": 266,
+          "latency_ms": 0.04330499996285653,
+          "covered_keys": [
+            "calendar-url"
+          ],
+          "top": [
+            {
+              "id": "D08-semantic-9297a7fef30051e4",
+              "score": 21.047928
+            },
+            {
+              "id": "D11-semantic-d1300b666e347453",
+              "score": 8.21415
+            },
+            {
+              "id": "D03-semantic-1f39d378be49ee77",
+              "score": 4.381677
+            },
+            {
+              "id": "D07-semantic-3af86cdd1b541e96",
+              "score": 3.948967
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0",
+              "score": 1.987284
+            }
+          ]
+        },
+        {
+          "id": "Q04",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 0.5,
+          "precision": 0.2,
+          "context_words": 255,
+          "latency_ms": 0.04622200003723265,
+          "covered_keys": [
+            "programs"
+          ],
+          "top": [
+            {
+              "id": "D11-semantic-d1300b666e347453",
+              "score": 4.719787
+            },
+            {
+              "id": "D03-semantic-1f39d378be49ee77",
+              "score": 4.704255
+            },
+            {
+              "id": "D08-semantic-9297a7fef30051e4",
+              "score": 4.626342
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0",
+              "score": 3.695572
+            },
+            {
+              "id": "D04-semantic-c15c2fc67a192d71",
+              "score": 2.893258
+            }
+          ]
+        },
+        {
+          "id": "Q05",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.2,
+          "context_words": 215,
+          "latency_ms": 0.047443000084967935,
+          "covered_keys": [
+            "retake-enrol",
+            "retake-full"
+          ],
+          "top": [
+            {
+              "id": "D07-semantic-a279849649e3916e",
+              "score": 12.873277
+            },
+            {
+              "id": "D02-semantic-9dd50d55b7bdf892",
+              "score": 2.872133
+            },
+            {
+              "id": "D04-semantic-c15c2fc67a192d71",
+              "score": 2.328202
+            },
+            {
+              "id": "D06-semantic-60687598345e0ebe",
+              "score": 1.948159
+            },
+            {
+              "id": "D08-semantic-9297a7fef30051e4",
+              "score": 1.684275
+            }
+          ]
+        },
+        {
+          "id": "Q06",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.2,
+          "context_words": 260,
+          "latency_ms": 0.027793000072051655,
+          "covered_keys": [
+            "correspondence"
+          ],
+          "top": [
+            {
+              "id": "D07-semantic-3af86cdd1b541e96",
+              "score": 3.203804
+            },
+            {
+              "id": "D09-semantic-a43d6f0f08c70d67",
+              "score": 2.868141
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0",
+              "score": 2.567286
+            },
+            {
+              "id": "D04-semantic-c15c2fc67a192d71",
+              "score": 2.446079
+            },
+            {
+              "id": "D05-semantic-5b8dd48ed841003e",
+              "score": 1.928215
+            }
+          ]
+        },
+        {
+          "id": "Q07",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.2,
+          "context_words": 255,
+          "latency_ms": 0.0445900000158872,
+          "covered_keys": [
+            "practice-approve",
+            "practice-form",
+            "practice-return",
+            "practice-start"
+          ],
+          "top": [
+            {
+              "id": "D06-semantic-017c41d631cf61b0",
+              "score": 9.214269
+            },
+            {
+              "id": "D07-semantic-a279849649e3916e",
+              "score": 3.124915
+            },
+            {
+              "id": "D06-semantic-60687598345e0ebe",
+              "score": 2.386453
+            },
+            {
+              "id": "D03-semantic-1f39d378be49ee77",
+              "score": 1.79601
+            },
+            {
+              "id": "D02-semantic-9dd50d55b7bdf892",
+              "score": 1.588638
+            }
+          ]
+        },
+        {
+          "id": "Q08",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 0.3333333333333333,
+          "precision": 0.4,
+          "context_words": 215,
+          "latency_ms": 0.03763799986700178,
+          "covered_keys": [
+            "practice-start",
+            "practice-url"
+          ],
+          "top": [
+            {
+              "id": "D11-semantic-d1300b666e347453",
+              "score": 5.013065
+            },
+            {
+              "id": "D06-semantic-60687598345e0ebe",
+              "score": 4.55876
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0",
+              "score": 4.071282
+            },
+            {
+              "id": "D09-semantic-a43d6f0f08c70d67",
+              "score": 2.868141
+            },
+            {
+              "id": "D08-semantic-9297a7fef30051e4",
+              "score": 2.397284
+            }
+          ]
+        },
+        {
+          "id": "Q09",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 0.3333333333333333,
+          "precision": 0.2,
+          "context_words": 269,
+          "latency_ms": 0.05218500018600025,
+          "covered_keys": [
+            "pgas-eligible"
+          ],
+          "top": [
+            {
+              "id": "D07-semantic-3af86cdd1b541e96",
+              "score": 5.388081
+            },
+            {
+              "id": "D07-semantic-a279849649e3916e",
+              "score": 4.287472
+            },
+            {
+              "id": "D10-semantic-dc01f7866f3a6dbd",
+              "score": 4.006047
+            },
+            {
+              "id": "D03-semantic-1f39d378be49ee77",
+              "score": 3.078737
+            },
+            {
+              "id": "D04-semantic-c15c2fc67a192d71",
+              "score": 2.6805
+            }
+          ]
+        },
+        {
+          "id": "Q10",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.2,
+          "context_words": 267,
+          "latency_ms": 0.036979000014980556,
+          "covered_keys": [
+            "pgas-commission"
+          ],
+          "top": [
+            {
+              "id": "D10-semantic-4477c2e1608ae306",
+              "score": 11.667448
+            },
+            {
+              "id": "D10-semantic-dc01f7866f3a6dbd",
+              "score": 4.888611
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0",
+              "score": 1.679566
+            },
+            {
+              "id": "D07-semantic-a279849649e3916e",
+              "score": 1.640312
+            },
+            {
+              "id": "D06-semantic-60687598345e0ebe",
+              "score": 1.630796
+            }
+          ]
+        },
+        {
+          "id": "Q11",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.2,
+          "context_words": 215,
+          "latency_ms": 0.05524700009118533,
+          "covered_keys": [
+            "pass"
+          ],
+          "top": [
+            {
+              "id": "D02-semantic-fe00b2eabba6e27a",
+              "score": 5.237838
+            },
+            {
+              "id": "D02-semantic-9dd50d55b7bdf892",
+              "score": 2.506071
+            },
+            {
+              "id": "D03-semantic-1f39d378be49ee77",
+              "score": 1.763028
+            },
+            {
+              "id": "D07-semantic-a279849649e3916e",
+              "score": 1.640312
+            },
+            {
+              "id": "D10-semantic-4477c2e1608ae306",
+              "score": 1.378437
+            }
+          ]
+        },
+        {
+          "id": "Q12",
+          "complete": true,
+          "coverage": 1.0,
+          "reciprocal_rank_complete": 1.0,
+          "precision": 0.2,
+          "context_words": 261,
+          "latency_ms": 0.040570999999545165,
+          "covered_keys": [
+            "career"
+          ],
+          "top": [
+            {
+              "id": "D05-semantic-5b8dd48ed841003e",
+              "score": 8.927201
+            },
+            {
+              "id": "D06-semantic-017c41d631cf61b0",
+              "score": 2.72449
+            },
+            {
+              "id": "D02-semantic-9dd50d55b7bdf892",
+              "score": 2.164714
+            },
+            {
+              "id": "D10-semantic-4477c2e1608ae306",
+              "score": 1.954356
+            },
+            {
+              "id": "D08-semantic-9297a7fef30051e4",
+              "score": 1.806206
+            }
+          ]
+        }
+      ],
+      "negative_control": {
+        "id": "N01",
+        "expected": "refusal or clarification; no date in corpus",
+        "top": [
+          {
+            "id": "D04-semantic-c15c2fc67a192d71",
+            "score": 2.446079
+          }
+        ]
+      }
+    }
+  },
+  "strict_control": {
+    "date": "2026-12-13",
+    "eligible": 0,
+    "response": {
+      "type": "refusal",
+      "answer": "R-02: нет проверенных, актуальных и применимых материалов для ответа.",
+      "sources": [],
+      "research_only": false,
+      "retrieved_ids": [],
+      "latency_ms": 0.004
+    }
+  }
+}
