@@ -92,21 +92,7 @@ python -m src.agent --interactive --schedule-csv data/schedule.csv --schedule-ma
 
 Это локальный прототип точного отбора, не полноценный загрузчик Qdrant из FR-01/FR-12. Реальная коллекция расписания и атомарная активация версий остаются последующим этапом. Для LLM справки используется прежний Ollama-адаптер; для расписания генератор не вызывается.
 
-## 6. Что добавить на GitHub
 
-```text
-src/agent/                         # 7 новых Python-модулей
-experiments/agent_ab.py
-experiments/agent_ab_results.json
-experiments/agent_security.py
-experiments/agent_security_results.json
-experiments/agent_test_results.txt
-tests/test_agent.py
-tests/fixtures/agent_schedule_demo.json
-docs/agent.md
-docs/security_tests.md
-docs/team_roles_6.md
-README_AGENT.md
 ```
 
 Всего 18 новых файлов. Старые `docs/rag.md`, `docs/team_roles_6.md`, `README_RAG.md`, исходные данные и код работы № 3 остаются без изменений. Файлы уже разделены между участницами; см. [распределение](docs/team_roles_6.md). Не коммитьте `.venv`, кэш и веса моделей. После объединения обеих частей повторите тесты и добавьте ссылки на фактические коммиты в документ ролей.
