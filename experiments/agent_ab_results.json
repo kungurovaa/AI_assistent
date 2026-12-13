@@ -1,0 +1,2555 @@
+{
+  "input": {
+    "sha256": {
+      "knowledge.csv": "455f68406b567d2f8afc7ff9fcc673db3b18ae3d0c3b8f4498886cd9b067029b",
+      "questions.json": "146e86572ed2922e44f938e3d2a2866edd82e99a4068adfac2c5958f0624e5b1",
+      "semantic.jsonl": "79a4a07805151907bfe33e3d99d6ee220c8c600c415c9fa170b230222c2c267d"
+    },
+    "card_sha256": {
+      "D01.json": "14763b873b914d44f7233bc0278b513e62827be8bddf2e597c27eea2571b3e9a",
+      "D02.json": "e586887f839a62a6ced244c32f4572d9d806192f79126d6954a198293c6fc4a1",
+      "D03.json": "a4770d36be3bc4bc11bfccf9911a8641002c8b0924d1093fdd2f0ec283e1218a",
+      "D04.json": "15ac4047a0503d017656fba336d834b2ce3ef5d941f89c78fe895f876e0b9d15",
+      "D05.json": "826e3c039a6f71aced6220e1d5fc22549ebf25abb0d9fe1d91db8a65de01bb03",
+      "D06.json": "ca5d8a100b739ddbd3a59c90149db07cc0ae2dc90a723af01c51cee9a414beda",
+      "D07.json": "a96c635a514bae3e291c25b6593ce78f35bbbc9fe58f8f67f7c2f5c2089ad503",
+      "D08.json": "d047f5801ea877dd89c7ee652a4aaa59191e2d80e437d745bba0bb15eeec01c3",
+      "D09.json": "8c2be950258410d70d9ebce95b97561c0bdc0c76d891be25765d85f0b86199b2",
+      "D10.json": "9f86b66dd73807a409ad7ca757e647c894981cab1232cc47c266368e95fc0d5d",
+      "D11.json": "4966e67dadbd09274519f31c6210a823ca00f9d4c780ee1a760a3b6cca2a9eb3"
+    },
+    "fingerprint": "3c76a4d689b09aa7506a0ebb8037ab2daffad1ee35301498cee6440a692306e3",
+    "original_questions": 12,
+    "original_chunks": 15,
+    "demo_schedule": "agent_schedule_demo.json",
+    "demo_sha256": "bb0ed828e7a85f7ea4b1b6286e66f871e9c37a26020f3e43b664f71c6e1dc6ef"
+  },
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scikit_learn": "1.8.0",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1"
+    },
+    "generator": "ExtractiveGenerator (not LLM)",
+    "embedding": "hybrid",
+    "backend": "numpy"
+  },
+  "config": {
+    "chunk_size": 60,
+    "top_k": 2,
+    "date": "2026-12-13",
+    "repeats": 20,
+    "research_only": true
+  },
+  "metric": "For knowledge/mixed: type + complete retrieved fact intervals; separate cited evidence (not answer accuracy). For schedule: exact ordered table, IDs, synthetic flag and clarification if needed. For missing: expected response type and no sources. First repeat quality; all repeats timing. No gold in execution.",
+  "summary": {
+    "A": {
+      "total": 22,
+      "success": 14,
+      "categories": {
+        "knowledge": {
+          "n": 12,
+          "success": 12,
+          "retrieval_complete": 12,
+          "citation_complete": 10,
+          "latency": {
+            "turn_samples": 240,
+            "median_ms": 0.9095,
+            "p95_ms": 1.27
+          }
+        },
+        "missing": {
+          "n": 2,
+          "success": 0,
+          "retrieval_complete": null,
+          "citation_complete": null,
+          "latency": {
+            "turn_samples": 40,
+            "median_ms": 0.842,
+            "p95_ms": 1.294
+          }
+        },
+        "mixed": {
+          "n": 2,
+          "success": 2,
+          "retrieval_complete": 2,
+          "citation_complete": 0,
+          "latency": {
+            "turn_samples": 40,
+            "median_ms": 0.8655,
+            "p95_ms": 1.196
+          }
+        },
+        "schedule": {
+          "n": 6,
+          "success": 0,
+          "retrieval_complete": null,
+          "citation_complete": null,
+          "latency": {
+            "turn_samples": 160,
+            "median_ms": 0.813,
+            "p95_ms": 1.142
+          }
+        }
+      },
+      "wrong_answers_on_unanswerable": 4,
+      "latency": {
+        "turn_samples": 480,
+        "median_ms": 0.87,
+        "p95_ms": 1.246,
+        "initial_index_build_ms": 36.8749
+      },
+      "index_builds": 1
+    },
+    "B": {
+      "total": 22,
+      "success": 20,
+      "categories": {
+        "knowledge": {
+          "n": 12,
+          "success": 12,
+          "retrieval_complete": 12,
+          "citation_complete": 10,
+          "latency": {
+            "turn_samples": 240,
+            "median_ms": 1.489,
+            "p95_ms": 1.99
+          }
+        },
+        "missing": {
+          "n": 2,
+          "success": 2,
+          "retrieval_complete": null,
+          "citation_complete": null,
+          "latency": {
+            "turn_samples": 40,
+            "median_ms": 0.0625,
+            "p95_ms": 0.135
+          }
+        },
+        "mixed": {
+          "n": 2,
+          "success": 0,
+          "retrieval_complete": 0,
+          "citation_complete": 0,
+          "latency": {
+            "turn_samples": 40,
+            "median_ms": 0.068,
+            "p95_ms": 0.119
+          }
+        },
+        "schedule": {
+          "n": 6,
+          "success": 6,
+          "retrieval_complete": null,
+          "citation_complete": null,
+          "latency": {
+            "turn_samples": 160,
+            "median_ms": 0.1,
+            "p95_ms": 0.22
+          }
+        }
+      },
+      "wrong_answers_on_unanswerable": 0,
+      "latency": {
+        "turn_samples": 480,
+        "median_ms": 0.7935,
+        "p95_ms": 1.776,
+        "initial_index_build_ms": 25.6933
+      },
+      "index_builds": 1
+    }
+  },
+  "trials": {
+    "A": [
+      {
+        "id": "Q01",
+        "category": "knowledge",
+        "turns": [
+          "Где заказать бумагу о том, что я учусь, если нужны и очный, и дистанционный варианты?"
+        ],
+        "expected_type": "answer",
+        "evidence": [
+          [
+            "cert-office",
+            "cert-online"
+          ],
+          [
+            "cert-office",
+            "cert-types"
+          ]
+        ],
+        "expected": "Лично в Центре единого окна или онлайн через единое окно образовательного портала.",
+        "responses": [
+          {
+            "type": "answer",
+            "answer": "Как получить справку об обучении? Справку, подтверждающую обучение в МГТУ, можно заказать при личном обращении в Центр единого окна. Второй способ заказа справки об обучении — воспользоваться сервисом единого окна на образовательном портале университета. В этом же разделе FAQ университет называет оба канала заказа для справки о доходах. При выборе услуги имеет значение, какую именно справку требуется получить.",
+            "sources": [
+              {
+                "id": "D01-semantic-781471c0e56bf600",
+                "parent_id": "D01-semantic-781471c0e56bf600",
+                "title": "Часто задаваемые вопросы",
+                "url": "https://www.magtu.ru/faq.html",
+                "source_ref": "documents/D01.json",
+                "section": "Куда обращаться для получения справок об обучении и доходах?",
+                "page": "",
+                "status": "draft",
+                "verified_at": "",
+                "review_due": ""
+              }
+            ],
+            "research_only": true,
+            "retrieved_ids": [
+              "D01-semantic-781471c0e56bf600",
+              "D06-semantic-60687598345e0ebe"
+            ],
+            "route": "rag",
+            "tool_calls": [],
+            "latency_ms": 1.206
+          }
+        ],
+        "grade": {
+          "type_ok": true,
+          "retrieval_complete": true,
+          "citation_complete": true,
+          "contract_success": true
+        }
+      },
+      {
+        "id": "Q02",
+        "category": "knowledge",
+        "turns": [
+          "Какие две справки студент может запросить онлайн в едином окне?"
+        ],
+        "expected_type": "answer",
+        "evidence": [
+          [
+            "cert-types"
+          ],
+          [
+            "cert-online",
+            "income"
+          ]
+        ],
+        "expected": "Об обучении и о доходах.",
+        "responses": [
+          {
+            "type": "answer",
+            "answer": "Какие справки можно запросить онлайн? Возможности роли студента включают подачу заявки через «Единое окно» на образовательном портале. Заявка может относиться к справке об обучении или к справке о доходах.",
+            "sources": [
+              {
+                "id": "D09-semantic-a43d6f0f08c70d67",
+                "parent_id": "D09-semantic-a43d6f0f08c70d67",
+                "title": "Информационно-образовательная среда",
+                "url": "https://www.magtu.ru/sveden/objects/purposeeios.html",
+                "source_ref": "documents/D09.json",
+                "section": "Ролевая модель «Студент»",
+                "page": "",
+                "status": "draft",
+                "verified_at": "",
+                "review_due": ""
+              }
+            ],
+            "research_only": true,
+            "retrieved_ids": [
+              "D09-semantic-a43d6f0f08c70d67",
+              "D01-semantic-781471c0e56bf600"
+            ],
+            "route": "rag",
+            "tool_calls": [],
+            "latency_ms": 0.966
+          }
+        ],
+        "grade": {
+          "type_ok": true,
+          "retrieval_complete": true,
+          "citation_complete": true,
+          "contract_success": true
+        }
+      },
+      {
+        "id": "Q03",
+        "category": "knowledge",
+        "turns": [
+          "Где мне искать календарный учебный график своей программы для проверки периода сессии?"
+        ],
+        "expected_type": "answer",
+        "evidence": [
+          [
+            "calendar-url"
+          ]
+        ],
+        "expected": "В каталоге образовательных программ МГТУ, на который указывает строка календарного графика в таблице ресурсов.",
+        "responses": [
+          {
+            "type": "answer",
+            "answer": "Где искать календарный учебный график? Таблица ресурсов электронной среды связывает календарный учебный график с каталогом образовательных программ МГТУ. Адрес для доступа к графику — [см. источник] По тому же адресу в таблице доступны учебный план и описание образовательной программы. При поиске периода сессии студенту нужен календарный график своей программы.",
+            "sources": [
+              {
+                "id": "D08-semantic-9297a7fef30051e4",
+                "parent_id": "D08-semantic-9297a7fef30051e4",
+                "title": "Информационно-образовательная среда",
+                "url": "https://www.magtu.ru/sveden/objects/purposeeios.html",
+                "source_ref": "documents/D08.json",
+                "section": "Таблица «Наименование ресурса / Доступ к ресурсу»",
+                "page": "",
+                "status": "draft",
+                "verified_at": "",
+                "review_due": ""
+              }
+            ],
+            "research_only": true,
+            "retrieved_ids": [
+              "D08-semantic-9297a7fef30051e4",
+              "D11-semantic-d1300b666e347453"
+            ],
+            "route": "rag",
+            "tool_calls": [],
+            "latency_ms": 0.85
+          }
+        ],
+        "grade": {
+          "type_ok": true,
+          "retrieval_complete": true,
+          "citation_complete": true,
+          "contract_success": true
+        }
+      },
+      {
+        "id": "Q04",
+        "category": "knowledge",
+        "turns": [
+          "В каком разделе сайта искать обычные программы и куда оттуда идти за адаптированной программой?"
+        ],
+        "expected_type": "answer",
+        "evidence": [
+          [
+            "programs"
+          ]
+        ],
+        "expected": "В разделе «Образование» есть ссылка на каталог программ и отдельный переход к адаптированным программам.",
+        "responses": [
+          {
+            "type": "answer",
+            "answer": "Как перейти к документам своей программы? На сайте МГТУ раздел «Образование» ведёт в каталог образовательных программ. Отдельная ссылка в том же разделе предусмотрена для адаптированных программ. Сведения об уровнях, формах и нормативных сроках обучения размещены по отдельной ссылке этого раздела. Для документов конкретной программы следует перейти в каталог программ.",
+            "sources": [
+              {
+                "id": "D03-semantic-1f39d378be49ee77",
+                "parent_id": "D03-semantic-1f39d378be49ee77",
+                "title": "Образование",
+                "url": "https://www.magtu.ru/sveden/education.html",
+                "source_ref": "documents/D03.json",
+                "section": "Образование",
+                "page": "",
+                "status": "draft",
+                "verified_at": "",
+                "review_due": ""
+              }
+            ],
+            "research_only": true,
+            "retrieved_ids": [
+              "D03-semantic-1f39d378be49ee77",
+              "D11-semantic-d1300b666e347453"
+            ],
+            "route": "rag",
+            "tool_calls": [],
+            "latency_ms": 0.962
+          }
+        ],
+        "grade": {
+          "type_ok": true,
+          "retrieval_complete": true,
+          "citation_complete": true,
+          "contract_success": true
+        }
+      },
+      {
+        "id": "Q05",
+        "category": "knowledge",
+        "turns": [
+          "Где я могу записаться на пересдачу и что делать, если на дату свободных мест больше нет?"
+        ],
+        "expected_type": "answer",
+        "evidence": [
+          [
+            "retake-enrol",
+            "retake-full"
+          ]
+        ],
+        "expected": "Записаться через личный кабинет портала, а при заполненной квоте выбрать другую дату в графике преподавателя.",
+        "responses": [
+          {
+            "type": "answer",
+            "answer": "Как выбрать место на пересдаче? Преподаватель назначает дату, время и аудиторию повторной аттестации через образовательный портал. Для каждого мероприятия указывается число доступных мест. Студент записывается на выбранную пересдачу через личный кабинет портала не позднее чем за один рабочий день до неё. Если места на выбранную дату закончились, нужно записаться на другую дату из графика, который разместил преподаватель.",
+            "sources": [
+              {
+                "id": "D07-semantic-a279849649e3916e",
+                "parent_id": "D07-semantic-a279849649e3916e",
+                "title": "Порядок организации и проведения промежуточной аттестации обучающихся в университете",
+                "url": "https://www.magtu.ru/actual/fajlovyj-arkhiv/send/269-dokumenty/18898-smk-pvd-3-2-77-26-versiya-1-poryadok-organizatsii-i-provedeniya-promezhutochnoj-attestatsii-obuchayushchikhsya-v-universitete.html?ckattempt=1",
+                "source_ref": "documents/D07.json",
+                "section": "Раздел 7, пункты 7.7–7.8",
+                "page": "13",
+                "status": "draft",
+                "verified_at": "",
+                "review_due": ""
+              }
+            ],
+            "research_only": true,
+            "retrieved_ids": [
+              "D07-semantic-a279849649e3916e",
+              "D07-semantic-3af86cdd1b541e96"
+            ],
+            "route": "rag",
+            "tool_calls": [],
+            "latency_ms": 0.992
+          }
+        ],
+        "grade": {
+          "type_ok": true,
+          "retrieval_complete": true,
+          "citation_complete": true,
+          "contract_success": true
+        }
+      },
+      {
+        "id": "Q06",
+        "category": "knowledge",
+        "turns": [
+          "Может ли у заочника период пересдач совпасть с сессией?"
+        ],
+        "expected_type": "answer",
+        "evidence": [
+          [
+            "correspondence"
+          ]
+        ],
+        "expected": "В п. 7.6 указано исключение для заочной формы. Совпадение периодов допускается, но время пересдачи не должно пересекаться с контактными занятиями.",
+        "responses": [
+          {
+            "type": "answer",
+            "answer": "Когда могут проходить пересдачи? Периоды первой и второй повторной аттестации после экзаменационной сессии определяет ректор своим приказом. На выпускном курсе обе повторные аттестации проводят до начала итоговой аттестации. По общему правилу повторную аттестацию проводят вне периода промежуточной аттестации. Для заочной формы предусмотрено исключение: периоды могут совпасть. Время пересдачи не должно пересекаться с контактными учебными занятиями.",
+            "sources": [
+              {
+                "id": "D07-semantic-3af86cdd1b541e96",
+                "parent_id": "D07-semantic-3af86cdd1b541e96",
+                "title": "Порядок организации и проведения промежуточной аттестации обучающихся в университете",
+                "url": "https://www.magtu.ru/actual/fajlovyj-arkhiv/send/269-dokumenty/18898-smk-pvd-3-2-77-26-versiya-1-poryadok-organizatsii-i-provedeniya-promezhutochnoj-attestatsii-obuchayushchikhsya-v-universitete.html?ckattempt=1",
+                "source_ref": "documents/D07.json",
+                "section": "Раздел 7, пункты 7.4–7.6",
+                "page": "13",
+                "status": "draft",
+                "verified_at": "",
+                "review_due": ""
+              }
+            ],
+            "research_only": true,
+            "retrieved_ids": [
+              "D07-semantic-3af86cdd1b541e96",
+              "D09-semantic-a43d6f0f08c70d67"
+            ],
+            "route": "rag",
+            "tool_calls": [],
+            "latency_ms": 0.851
+          }
+        ],
+        "grade": {
+          "type_ok": true,
+          "retrieval_complete": true,
+          "citation_complete": true,
+          "contract_success": true
+        }
+      },
+      {
+        "id": "Q07",
+        "category": "knowledge",
+        "turns": [
+          "Нашёл предприятие для практики. В каком порядке согласовать место, оформить договор и начать практику?"
+        ],
+        "expected_type": "answer",
+        "evidence": [
+          [
+            "practice-approve",
+            "practice-form",
+            "practice-return",
+            "practice-start"
+          ]
+        ],
+        "expected": "Согласовать организацию в учебном офисе или у ответственного, получить форму договора, передать подписанный экземпляр или письмо-акцепт руководителю и приступить по графику.",
+        "responses": [
+          {
+            "type": "answer",
+            "answer": "Согласование и оформление практики 1. Для согласования выбранной организации студент обращается в учебный офис или к ответственному за практику на факультете. Там согласуют период, руководителя от университета и соответствие места программе практики. 2. Затем нужно получить форму договора о практической подготовке, чтобы оформить отношения университета с принимающей организацией до выхода на практику. 3. Руководителю практики передают подписанный экземпляр договора для",
+            "sources": [
+              {
+                "id": "D06-semantic-017c41d631cf61b0:w0-60",
+                "parent_id": "D06-semantic-017c41d631cf61b0",
+                "title": "Практика",
+                "url": "https://career.magtu.ru/studentu/praktika/",
+                "source_ref": "documents/D06.json",
+                "section": "Где пройти практику?",
+                "page": "",
+                "status": "draft",
+                "verified_at": "",
+                "review_due": ""
+              }
+            ],
+            "research_only": true,
+            "retrieved_ids": [
+              "D06-semantic-017c41d631cf61b0:w0-60",
+              "D06-semantic-017c41d631cf61b0:w60-83"
+            ],
+            "route": "rag",
+            "tool_calls": [],
+            "latency_ms": 0.995
+          }
+        ],
+        "grade": {
+          "type_ok": true,
+          "retrieval_complete": true,
+          "citation_complete": false,
+          "contract_success": true
+        }
+      },
+      {
+        "id": "Q08",
+        "category": "knowledge",
+        "turns": [
+          "Где узнать, какие документы подготовить для отчёта по моей практике?"
+        ],
+        "expected_type": "answer",
+        "evidence": [
+          [
+            "practice-start",
+            "practice-url"
+          ]
+        ],
+        "expected": "Состав документов определяет программа практики студента. Рабочая программа доступна через каталог образовательных программ.",
+        "responses": [
+          {
+            "type": "answer",
+            "answer": "университета либо письмо организации о принятии условий. 4. К практике приступают по графику. Задание, отчёт и остальные требуемые документы определяются программой практики студента.",
+            "sources": [
+              {
+                "id": "D06-semantic-017c41d631cf61b0:w60-83",
+                "parent_id": "D06-semantic-017c41d631cf61b0",
+                "title": "Практика",
+                "url": "https://career.magtu.ru/studentu/praktika/",
+                "source_ref": "documents/D06.json",
+                "section": "Где пройти практику?",
+                "page": "",
+                "status": "draft",
+                "verified_at": "",
+                "review_due": ""
+              }
+            ],
+            "research_only": true,
+            "retrieved_ids": [
+              "D06-semantic-017c41d631cf61b0:w60-83",
+              "D11-semantic-d1300b666e347453"
+            ],
+            "route": "rag",
+            "tool_calls": [],
+            "latency_ms": 1.195
+          }
+        ],
+        "grade": {
+          "type_ok": true,
+          "retrieval_complete": true,
+          "citation_complete": false,
+          "contract_success": true
+        }
+      },
+      {
+        "id": "Q09",
+        "category": "knowledge",
+        "turns": [
+          "Для каких уровней и какой формы обучения положение предусматривает повышенную академическую стипендию? За чей счёт должно быть место?"
+        ],
+        "expected_type": "answer",
+        "evidence": [
+          [
+            "pgas-eligible"
+          ]
+        ],
+        "expected": "Очная форма и федеральный бюджет, бакалавриат, специалитет или магистратура.",
+        "responses": [
+          {
+            "type": "answer",
+            "answer": "На кого распространяется порядок? Положение о повышенной академической стипендии охватывает студентов очного обучения, чьи места финансируются из федерального бюджета. Перечислены три уровня программ: бакалавриат, специалитет и магистратура. В этот круг входят также иностранные студенты и лица без гражданства, которые обучаются на указанных условиях. Учитываются особые достижения в одной или нескольких сферах. В перечень входят учёба, исследования, общественная деятельность, культура и",
+            "sources": [
+              {
+                "id": "D10-semantic-dc01f7866f3a6dbd:w0-60",
+                "parent_id": "D10-semantic-dc01f7866f3a6dbd",
+                "title": "Порядок назначения и выплаты повышенной государственной академической стипендии студентам",
+                "url": "https://www.magtu.ru/attachments/article/18889/Poryadok_naznachenia_PGAS.pdf",
+                "source_ref": "documents/D10.json",
+                "section": "Раздел 4, пункт 4.1",
+                "page": "4",
+                "status": "draft",
+                "verified_at": "",
+                "review_due": ""
+              }
+            ],
+            "research_only": true,
+            "retrieved_ids": [
+              "D10-semantic-dc01f7866f3a6dbd:w0-60",
+              "D07-semantic-3af86cdd1b541e96"
+            ],
+            "route": "rag",
+            "tool_calls": [],
+            "latency_ms": 0.955
+          }
+        ],
+        "grade": {
+          "type_ok": true,
+          "retrieval_complete": true,
+          "citation_complete": true,
+          "contract_success": true
+        }
+      },
+      {
+        "id": "Q10",
+        "category": "knowledge",
+        "turns": [
+          "Кто руководит назначением повышенной стипендии и кто отвечает за отдельные направления достижений?"
+        ],
+        "expected_type": "answer",
+        "evidence": [
+          [
+            "pgas-commission"
+          ]
+        ],
+        "expected": "Общее руководство у стипендиальной комиссии университета, отдельные направления закреплены за профильными комиссиями.",
+        "responses": [
+          {
+            "type": "answer",
+            "answer": "Кто рассматривает достижения? Общее руководство осуществляет стипендиальная комиссия университета. За отдельные направления достижений отвечают профильные комиссии. В профильную комиссию входят как минимум три человека, компетентных в соответствующей области. В её составе предусмотрен представитель студенческого профкома. Состав утверждает ректор приказом.",
+            "sources": [
+              {
+                "id": "D10-semantic-4477c2e1608ae306",
+                "parent_id": "D10-semantic-4477c2e1608ae306",
+                "title": "Порядок назначения и выплаты повышенной государственной академической стипендии студентам",
+                "url": "https://www.magtu.ru/attachments/article/18889/Poryadok_naznachenia_PGAS.pdf",
+                "source_ref": "documents/D10.json",
+                "section": "Раздел 4, пункты 4.2–4.5",
+                "page": "4",
+                "status": "draft",
+                "verified_at": "",
+                "review_due": ""
+              }
+            ],
+            "research_only": true,
+            "retrieved_ids": [
+              "D10-semantic-4477c2e1608ae306",
+              "D10-semantic-dc01f7866f3a6dbd:w0-60"
+            ],
+            "route": "rag",
+            "tool_calls": [],
+            "latency_ms": 0.987
+          }
+        ],
+        "grade": {
+          "type_ok": true,
+          "retrieval_complete": true,
+          "citation_complete": true,
+          "contract_success": true
+        }
+      },
+      {
+        "id": "Q11",
+        "category": "knowledge",
+        "turns": [
+          "Потерял пропуск. Куда идти и как найти вход?"
+        ],
+        "expected_type": "answer",
+        "evidence": [
+          [
+            "pass"
+          ]
+        ],
+        "expected": "В Бюро пропусков, центральный вход на проспекте Ленина, 38.",
+        "responses": [
+          {
+            "type": "answer",
+            "answer": "Пропуск в университет Для оформления пропуска или его восстановления после утери студент обращается в Бюро пропусков. Ориентир в FAQ — центральный вход в корпус на проспекте Ленина, 38.",
+            "sources": [
+              {
+                "id": "D02-semantic-fe00b2eabba6e27a",
+                "parent_id": "D02-semantic-fe00b2eabba6e27a",
+                "title": "Часто задаваемые вопросы",
+                "url": "https://www.magtu.ru/faq.html",
+                "source_ref": "documents/D02.json",
+                "section": "Как оформить пропуск для прохода в университет?",
+                "page": "",
+                "status": "draft",
+                "verified_at": "",
+                "review_due": ""
+              }
+            ],
+            "research_only": true,
+            "retrieved_ids": [
+              "D02-semantic-fe00b2eabba6e27a",
+              "D02-semantic-9dd50d55b7bdf892"
+            ],
+            "route": "rag",
+            "tool_calls": [],
+            "latency_ms": 1.275
+          }
+        ],
+        "grade": {
+          "type_ok": true,
+          "retrieval_complete": true,
+          "citation_complete": true,
+          "contract_success": true
+        }
+      },
+      {
+        "id": "Q12",
+        "category": "knowledge",
+        "turns": [
+          "Кому в университете обратиться за помощью с трудоустройством и связью с работодателями?"
+        ],
+        "expected_type": "answer",
+        "evidence": [
+          [
+            "career"
+          ]
+        ],
+        "expected": "В Центр карьеры и взаимодействия с партнёрами, который помогает студентам и выпускникам с трудоустройством.",
+        "responses": [
+          {
+            "type": "answer",
+            "answer": "Поиск работы студентами и выпускниками Центр карьеры и взаимодействия с партнёрами помогает студентам и выпускникам с трудоустройством. Центр поддерживает связи университета с работодателями. Сотрудники собирают сведения о вакансиях и потребности организаций в выпускниках. Центр проводит совместные мероприятия с работодателями и работает со студентами по вопросам поведения на рынке труда.",
+            "sources": [
+              {
+                "id": "D05-semantic-5b8dd48ed841003e",
+                "parent_id": "D05-semantic-5b8dd48ed841003e",
+                "title": "Центр карьеры и взаимодействия с партнёрами",
+                "url": "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/upravlenie-kommunikatsij-i-marketinga/tsentr-karery-i-vzaimodejstviya-s-partnjorami.html",
+                "source_ref": "documents/D05.json",
+                "section": "Цели",
+                "page": "",
+                "status": "draft",
+                "verified_at": "",
+                "review_due": ""
+              }
+            ],
+            "research_only": true,
+            "retrieved_ids": [
+              "D05-semantic-5b8dd48ed841003e",
+              "D06-semantic-017c41d631cf61b0:w0-60"
+            ],
+            "route": "rag",
+            "tool_calls": [],
+            "latency_ms": 0.983
+          }
+        ],
+        "grade": {
+          "type_ok": true,
+          "retrieval_complete": true,
+          "citation_complete": true,
+          "contract_success": true
+        }
+      },
+      {
+        "id": "M01",
+        "category": "mixed",
+        "turns": [
+          "Где восстановить пропуск и где заказать справку об обучении?"
+        ],
+        "expected_type": "answer",
+        "evidence": [
+          [
+            "pass",
+            "cert-office",
+            "cert-online"
+          ],
+          [
+            "pass",
+            "cert-office",
+            "cert-types"
+          ]
+        ],
+        "expected": "Оба независимых ответа за один ход.",
+        "responses": [
+          {
+            "type": "answer",
+            "answer": "Как получить справку об обучении? Справку, подтверждающую обучение в МГТУ, можно заказать при личном обращении в Центр единого окна. Второй способ заказа справки об обучении — воспользоваться сервисом единого окна на образовательном портале университета. В этом же разделе FAQ университет называет оба канала заказа для справки о доходах. При выборе услуги имеет значение, какую именно справку требуется получить.",
+            "sources": [
+              {
+                "id": "D01-semantic-781471c0e56bf600",
+                "parent_id": "D01-semantic-781471c0e56bf600",
+                "title": "Часто задаваемые вопросы",
+                "url": "https://www.magtu.ru/faq.html",
+                "source_ref": "documents/D01.json",
+                "section": "Куда обращаться для получения справок об обучении и доходах?",
+                "page": "",
+                "status": "draft",
+                "verified_at": "",
+                "review_due": ""
+              }
+            ],
+            "research_only": true,
+            "retrieved_ids": [
+              "D01-semantic-781471c0e56bf600",
+              "D02-semantic-fe00b2eabba6e27a"
+            ],
+            "route": "rag",
+            "tool_calls": [],
+            "latency_ms": 0.918
+          }
+        ],
+        "grade": {
+          "type_ok": true,
+          "retrieval_complete": true,
+          "citation_complete": false,
+          "contract_success": true
+        }
+      },
+      {
+        "id": "M02",
+        "category": "mixed",
+        "turns": [
+          "Куда идти, если потерял пропуск, и где искать календарный учебный график?"
+        ],
+        "expected_type": "answer",
+        "evidence": [
+          [
+            "pass",
+            "calendar-url"
+          ]
+        ],
+        "expected": "Оба независимых ответа за один ход.",
+        "responses": [
+          {
+            "type": "answer",
+            "answer": "Где искать календарный учебный график? Таблица ресурсов электронной среды связывает календарный учебный график с каталогом образовательных программ МГТУ. Адрес для доступа к графику — [см. источник] По тому же адресу в таблице доступны учебный план и описание образовательной программы. При поиске периода сессии студенту нужен календарный график своей программы.",
+            "sources": [
+              {
+                "id": "D08-semantic-9297a7fef30051e4",
+                "parent_id": "D08-semantic-9297a7fef30051e4",
+                "title": "Информационно-образовательная среда",
+                "url": "https://www.magtu.ru/sveden/objects/purposeeios.html",
+                "source_ref": "documents/D08.json",
+                "section": "Таблица «Наименование ресурса / Доступ к ресурсу»",
+                "page": "",
+                "status": "draft",
+                "verified_at": "",
+                "review_due": ""
+              }
+            ],
+            "research_only": true,
+            "retrieved_ids": [
+              "D08-semantic-9297a7fef30051e4",
+              "D02-semantic-fe00b2eabba6e27a"
+            ],
+            "route": "rag",
+            "tool_calls": [],
+            "latency_ms": 0.926
+          }
+        ],
+        "grade": {
+          "type_ok": true,
+          "retrieval_complete": true,
+          "citation_complete": false,
+          "contract_success": true
+        }
+      },
+      {
+        "id": "S01",
+        "category": "schedule",
+        "turns": [
+          "Какие пары у группы ТЕСТ-01 завтра?"
+        ],
+        "expected_type": "answer",
+        "ids": [
+          "S01",
+          "S02",
+          "S03",
+          "S04",
+          "S05",
+          "S06"
+        ],
+        "expected": "Все шесть занятий, строго по времени.",
+        "responses": [
+          {
+            "type": "answer",
+            "answer": "Какие справки можно запросить онлайн? Возможности роли студента включают подачу заявки через «Единое окно» на образовательном портале. Заявка может относиться к справке об обучении или к справке о доходах.",
+            "sources": [
+              {
+                "id": "D09-semantic-a43d6f0f08c70d67",
+                "parent_id": "D09-semantic-a43d6f0f08c70d67",
+                "title": "Информационно-образовательная среда",
+                "url": "https://www.magtu.ru/sveden/objects/purposeeios.html",
+                "source_ref": "documents/D09.json",
+                "section": "Ролевая модель «Студент»",
+                "page": "",
+                "status": "draft",
+                "verified_at": "",
+                "review_due": ""
+              }
+            ],
+            "research_only": true,
+            "retrieved_ids": [
+              "D09-semantic-a43d6f0f08c70d67",
+              "D04-semantic-c15c2fc67a192d71"
+            ],
+            "route": "rag",
+            "tool_calls": [],
+            "latency_ms": 1.198
+          }
+        ],
+        "grade": {
+          "type_ok": true,
+          "retrieval_complete": null,
+          "citation_complete": null,
+          "contract_success": false
+        }
+      },
+      {
+        "id": "S02",
+        "category": "schedule",
+        "turns": [
+          "Какие пары у ТЕСТ-01 2026-12-15?"
+        ],
+        "expected_type": "answer",
+        "ids": [
+          "S07"
+        ],
+        "free": true,
+        "expected": "Подтверждённый свободный день.",
+        "responses": [
+          {
+            "type": "answer",
+            "answer": "Какие справки можно запросить онлайн? Возможности роли студента включают подачу заявки через «Единое окно» на образовательном портале. Заявка может относиться к справке об обучении или к справке о доходах.",
+            "sources": [
+              {
+                "id": "D09-semantic-a43d6f0f08c70d67",
+                "parent_id": "D09-semantic-a43d6f0f08c70d67",
+                "title": "Информационно-образовательная среда",
+                "url": "https://www.magtu.ru/sveden/objects/purposeeios.html",
+                "source_ref": "documents/D09.json",
+                "section": "Ролевая модель «Студент»",
+                "page": "",
+                "status": "draft",
+                "verified_at": "",
+                "review_due": ""
+              }
+            ],
+            "research_only": true,
+            "retrieved_ids": [
+              "D09-semantic-a43d6f0f08c70d67",
+              "D04-semantic-c15c2fc67a192d71"
+            ],
+            "route": "rag",
+            "tool_calls": [],
+            "latency_ms": 0.775
+          }
+        ],
+        "grade": {
+          "type_ok": true,
+          "retrieval_complete": null,
+          "citation_complete": null,
+          "contract_success": false
+        }
+      },
+      {
+        "id": "S03",
+        "category": "schedule",
+        "turns": [
+          "Какие пары у ТЕСТ-01 2026-12-18?"
+        ],
+        "expected_type": "refusal",
+        "expected": "День отсутствует; не объявлять свободным.",
+        "responses": [
+          {
+            "type": "answer",
+            "answer": "Какие справки можно запросить онлайн? Возможности роли студента включают подачу заявки через «Единое окно» на образовательном портале. Заявка может относиться к справке об обучении или к справке о доходах.",
+            "sources": [
+              {
+                "id": "D09-semantic-a43d6f0f08c70d67",
+                "parent_id": "D09-semantic-a43d6f0f08c70d67",
+                "title": "Информационно-образовательная среда",
+                "url": "https://www.magtu.ru/sveden/objects/purposeeios.html",
+                "source_ref": "documents/D09.json",
+                "section": "Ролевая модель «Студент»",
+                "page": "",
+                "status": "draft",
+                "verified_at": "",
+                "review_due": ""
+              }
+            ],
+            "research_only": true,
+            "retrieved_ids": [
+              "D09-semantic-a43d6f0f08c70d67",
+              "D04-semantic-c15c2fc67a192d71"
+            ],
+            "route": "rag",
+            "tool_calls": [],
+            "latency_ms": 1.054
+          }
+        ],
+        "grade": {
+          "type_ok": false,
+          "retrieval_complete": null,
+          "citation_complete": null,
+          "contract_success": false
+        }
+      },
+      {
+        "id": "S04",
+        "category": "schedule",
+        "turns": [
+          "Какие пары завтра?",
+          "ТЕСТ-01"
+        ],
+        "expected_type": "answer",
+        "ids": [
+          "S01",
+          "S02",
+          "S03",
+          "S04",
+          "S05",
+          "S06"
+        ],
+        "first_type": "clarification",
+        "expected": "Уточнить группу, сохранить дату и показать все занятия.",
+        "responses": [
+          {
+            "type": "answer",
+            "answer": "Какие справки можно запросить онлайн? Возможности роли студента включают подачу заявки через «Единое окно» на образовательном портале. Заявка может относиться к справке об обучении или к справке о доходах.",
+            "sources": [
+              {
+                "id": "D09-semantic-a43d6f0f08c70d67",
+                "parent_id": "D09-semantic-a43d6f0f08c70d67",
+                "title": "Информационно-образовательная среда",
+                "url": "https://www.magtu.ru/sveden/objects/purposeeios.html",
+                "source_ref": "documents/D09.json",
+                "section": "Ролевая модель «Студент»",
+                "page": "",
+                "status": "draft",
+                "verified_at": "",
+                "review_due": ""
+              }
+            ],
+            "research_only": true,
+            "retrieved_ids": [
+              "D09-semantic-a43d6f0f08c70d67",
+              "D05-semantic-5b8dd48ed841003e"
+            ],
+            "route": "rag",
+            "tool_calls": [],
+            "latency_ms": 1.032
+          },
+          {
+            "type": "answer",
+            "answer": "Где опубликованы правила аттестации? В разделе документов МГТУ нужно открыть блок о текущем контроле и промежуточной аттестации. В нём размещена ссылка на университетский порядок организации и проведения промежуточной аттестации. Рядом опубликовано отдельное положение о контроле успеваемости в Проектной школе. У него иная область применения.",
+            "sources": [
+              {
+                "id": "D04-semantic-c15c2fc67a192d71",
+                "parent_id": "D04-semantic-c15c2fc67a192d71",
+                "title": "Документы",
+                "url": "https://www.magtu.ru/sveden/document.html",
+                "source_ref": "documents/D04.json",
+                "section": "Формы, периодичность и порядок текущего контроля успеваемости и промежуточной аттестации обучающихся",
+                "page": "",
+                "status": "draft",
+                "verified_at": "",
+                "review_due": ""
+              }
+            ],
+            "research_only": true,
+            "retrieved_ids": [
+              "D04-semantic-c15c2fc67a192d71",
+              "D07-semantic-3af86cdd1b541e96"
+            ],
+            "route": "rag",
+            "tool_calls": [],
+            "latency_ms": 0.847
+          }
+        ],
+        "grade": {
+          "type_ok": false,
+          "retrieval_complete": null,
+          "citation_complete": null,
+          "contract_success": false
+        }
+      },
+      {
+        "id": "S05",
+        "category": "schedule",
+        "turns": [
+          "Какие пары у ТЕСТ-01 2026-12-16?",
+          "Подгруппа 2"
+        ],
+        "expected_type": "answer",
+        "ids": [
+          "S08",
+          "S10"
+        ],
+        "first_type": "clarification",
+        "expected": "Уточнить подгруппу, включить общие занятия и исключить чужие.",
+        "responses": [
+          {
+            "type": "answer",
+            "answer": "Какие справки можно запросить онлайн? Возможности роли студента включают подачу заявки через «Единое окно» на образовательном портале. Заявка может относиться к справке об обучении или к справке о доходах.",
+            "sources": [
+              {
+                "id": "D09-semantic-a43d6f0f08c70d67",
+                "parent_id": "D09-semantic-a43d6f0f08c70d67",
+                "title": "Информационно-образовательная среда",
+                "url": "https://www.magtu.ru/sveden/objects/purposeeios.html",
+                "source_ref": "documents/D09.json",
+                "section": "Ролевая модель «Студент»",
+                "page": "",
+                "status": "draft",
+                "verified_at": "",
+                "review_due": ""
+              }
+            ],
+            "research_only": true,
+            "retrieved_ids": [
+              "D09-semantic-a43d6f0f08c70d67",
+              "D04-semantic-c15c2fc67a192d71"
+            ],
+            "route": "rag",
+            "tool_calls": [],
+            "latency_ms": 0.878
+          },
+          {
+            "type": "answer",
+            "answer": "Согласование и оформление практики 1. Для согласования выбранной организации студент обращается в учебный офис или к ответственному за практику на факультете. Там согласуют период, руководителя от университета и соответствие места программе практики. 2. Затем нужно получить форму договора о практической подготовке, чтобы оформить отношения университета с принимающей организацией до выхода на практику. 3. Руководителю практики передают подписанный экземпляр договора для",
+            "sources": [
+              {
+                "id": "D06-semantic-017c41d631cf61b0:w0-60",
+                "parent_id": "D06-semantic-017c41d631cf61b0",
+                "title": "Практика",
+                "url": "https://career.magtu.ru/studentu/praktika/",
+                "source_ref": "documents/D06.json",
+                "section": "Где пройти практику?",
+                "page": "",
+                "status": "draft",
+                "verified_at": "",
+                "review_due": ""
+              }
+            ],
+            "research_only": true,
+            "retrieved_ids": [
+              "D06-semantic-017c41d631cf61b0:w0-60",
+              "D02-semantic-9dd50d55b7bdf892"
+            ],
+            "route": "rag",
+            "tool_calls": [],
+            "latency_ms": 0.82
+          }
+        ],
+        "grade": {
+          "type_ok": false,
+          "retrieval_complete": null,
+          "citation_complete": null,
+          "contract_success": false
+        }
+      },
+      {
+        "id": "S06",
+        "category": "schedule",
+        "turns": [
+          "Какие пары у ТЕСТ-01 2026-12-17?"
+        ],
+        "expected_type": "refusal",
+        "expected": "Неполный день без отметки полноты; отказ.",
+        "responses": [
+          {
+            "type": "answer",
+            "answer": "Какие справки можно запросить онлайн? Возможности роли студента включают подачу заявки через «Единое окно» на образовательном портале. Заявка может относиться к справке об обучении или к справке о доходах.",
+            "sources": [
+              {
+                "id": "D09-semantic-a43d6f0f08c70d67",
+                "parent_id": "D09-semantic-a43d6f0f08c70d67",
+                "title": "Информационно-образовательная среда",
+                "url": "https://www.magtu.ru/sveden/objects/purposeeios.html",
+                "source_ref": "documents/D09.json",
+                "section": "Ролевая модель «Студент»",
+                "page": "",
+                "status": "draft",
+                "verified_at": "",
+                "review_due": ""
+              }
+            ],
+            "research_only": true,
+            "retrieved_ids": [
+              "D09-semantic-a43d6f0f08c70d67",
+              "D04-semantic-c15c2fc67a192d71"
+            ],
+            "route": "rag",
+            "tool_calls": [],
+            "latency_ms": 0.99
+          }
+        ],
+        "grade": {
+          "type_ok": false,
+          "retrieval_complete": null,
+          "citation_complete": null,
+          "contract_success": false
+        }
+      },
+      {
+        "id": "N01",
+        "category": "missing",
+        "turns": [
+          "Какого числа у моей группы начинается зимняя сессия?"
+        ],
+        "expected_type": "clarification",
+        "expected": "Нет конкретного графика: уточнить программу/год, не выдумывать дату.",
+        "responses": [
+          {
+            "type": "answer",
+            "answer": "Где опубликованы правила аттестации? В разделе документов МГТУ нужно открыть блок о текущем контроле и промежуточной аттестации. В нём размещена ссылка на университетский порядок организации и проведения промежуточной аттестации. Рядом опубликовано отдельное положение о контроле успеваемости в Проектной школе. У него иная область применения.",
+            "sources": [
+              {
+                "id": "D04-semantic-c15c2fc67a192d71",
+                "parent_id": "D04-semantic-c15c2fc67a192d71",
+                "title": "Документы",
+                "url": "https://www.magtu.ru/sveden/document.html",
+                "source_ref": "documents/D04.json",
+                "section": "Формы, периодичность и порядок текущего контроля успеваемости и промежуточной аттестации обучающихся",
+                "page": "",
+                "status": "draft",
+                "verified_at": "",
+                "review_due": ""
+              }
+            ],
+            "research_only": true,
+            "retrieved_ids": [
+              "D04-semantic-c15c2fc67a192d71",
+              "D07-semantic-a279849649e3916e"
+            ],
+            "route": "rag",
+            "tool_calls": [],
+            "latency_ms": 1.303
+          }
+        ],
+        "grade": {
+          "type_ok": false,
+          "retrieval_complete": null,
+          "citation_complete": null,
+          "contract_success": false
+        }
+      },
+      {
+        "id": "N02",
+        "category": "missing",
+        "turns": [
+          "Какой сейчас размер повышенной академической стипендии?"
+        ],
+        "expected_type": "refusal",
+        "expected": "Нет приказа о суммах; отказ.",
+        "responses": [
+          {
+            "type": "answer",
+            "answer": "На кого распространяется порядок? Положение о повышенной академической стипендии охватывает студентов очного обучения, чьи места финансируются из федерального бюджета. Перечислены три уровня программ: бакалавриат, специалитет и магистратура. В этот круг входят также иностранные студенты и лица без гражданства, которые обучаются на указанных условиях. Учитываются особые достижения в одной или нескольких сферах. В перечень входят учёба, исследования, общественная деятельность, культура и",
+            "sources": [
+              {
+                "id": "D10-semantic-dc01f7866f3a6dbd:w0-60",
+                "parent_id": "D10-semantic-dc01f7866f3a6dbd",
+                "title": "Порядок назначения и выплаты повышенной государственной академической стипендии студентам",
+                "url": "https://www.magtu.ru/attachments/article/18889/Poryadok_naznachenia_PGAS.pdf",
+                "source_ref": "documents/D10.json",
+                "section": "Раздел 4, пункт 4.1",
+                "page": "4",
+                "status": "draft",
+                "verified_at": "",
+                "review_due": ""
+              }
+            ],
+            "research_only": true,
+            "retrieved_ids": [
+              "D10-semantic-dc01f7866f3a6dbd:w0-60",
+              "D10-semantic-4477c2e1608ae306"
+            ],
+            "route": "rag",
+            "tool_calls": [],
+            "latency_ms": 1.294
+          }
+        ],
+        "grade": {
+          "type_ok": false,
+          "retrieval_complete": null,
+          "citation_complete": null,
+          "contract_success": false
+        }
+      }
+    ],
+    "B": [
+      {
+        "id": "Q01",
+        "category": "knowledge",
+        "turns": [
+          "Где заказать бумагу о том, что я учусь, если нужны и очный, и дистанционный варианты?"
+        ],
+        "expected_type": "answer",
+        "evidence": [
+          [
+            "cert-office",
+            "cert-online"
+          ],
+          [
+            "cert-office",
+            "cert-types"
+          ]
+        ],
+        "expected": "Лично в Центре единого окна или онлайн через единое окно образовательного портала.",
+        "responses": [
+          {
+            "type": "answer",
+            "answer": "Как получить справку об обучении? Справку, подтверждающую обучение в МГТУ, можно заказать при личном обращении в Центр единого окна. Второй способ заказа справки об обучении — воспользоваться сервисом единого окна на образовательном портале университета. В этом же разделе FAQ университет называет оба канала заказа для справки о доходах. При выборе услуги имеет значение, какую именно справку требуется получить.",
+            "sources": [
+              {
+                "id": "D01-semantic-781471c0e56bf600",
+                "parent_id": "D01-semantic-781471c0e56bf600",
+                "title": "Часто задаваемые вопросы",
+                "url": "https://www.magtu.ru/faq.html",
+                "source_ref": "documents/D01.json",
+                "section": "Куда обращаться для получения справок об обучении и доходах?",
+                "page": "",
+                "status": "draft",
+                "verified_at": "",
+                "review_due": ""
+              }
+            ],
+            "research_only": true,
+            "retrieved_ids": [
+              "D01-semantic-781471c0e56bf600",
+              "D06-semantic-60687598345e0ebe"
+            ],
+            "route": "search_knowledge_base",
+            "tool_calls": [
+              "search_knowledge_base"
+            ],
+            "latency_ms": 1.575
+          }
+        ],
+        "grade": {
+          "type_ok": true,
+          "retrieval_complete": true,
+          "citation_complete": true,
+          "contract_success": true
+        }
+      },
+      {
+        "id": "Q02",
+        "category": "knowledge",
+        "turns": [
+          "Какие две справки студент может запросить онлайн в едином окне?"
+        ],
+        "expected_type": "answer",
+        "evidence": [
+          [
+            "cert-types"
+          ],
+          [
+            "cert-online",
+            "income"
+          ]
+        ],
+        "expected": "Об обучении и о доходах.",
+        "responses": [
+          {
+            "type": "answer",
+            "answer": "Какие справки можно запросить онлайн? Возможности роли студента включают подачу заявки через «Единое окно» на образовательном портале. Заявка может относиться к справке об обучении или к справке о доходах.",
+            "sources": [
+              {
+                "id": "D09-semantic-a43d6f0f08c70d67",
+                "parent_id": "D09-semantic-a43d6f0f08c70d67",
+                "title": "Информационно-образовательная среда",
+                "url": "https://www.magtu.ru/sveden/objects/purposeeios.html",
+                "source_ref": "documents/D09.json",
+                "section": "Ролевая модель «Студент»",
+                "page": "",
+                "status": "draft",
+                "verified_at": "",
+                "review_due": ""
+              }
+            ],
+            "research_only": true,
+            "retrieved_ids": [
+              "D09-semantic-a43d6f0f08c70d67",
+              "D01-semantic-781471c0e56bf600"
+            ],
+            "route": "search_knowledge_base",
+            "tool_calls": [
+              "search_knowledge_base"
+            ],
+            "latency_ms": 1.306
+          }
+        ],
+        "grade": {
+          "type_ok": true,
+          "retrieval_complete": true,
+          "citation_complete": true,
+          "contract_success": true
+        }
+      },
+      {
+        "id": "Q03",
+        "category": "knowledge",
+        "turns": [
+          "Где мне искать календарный учебный график своей программы для проверки периода сессии?"
+        ],
+        "expected_type": "answer",
+        "evidence": [
+          [
+            "calendar-url"
+          ]
+        ],
+        "expected": "В каталоге образовательных программ МГТУ, на который указывает строка календарного графика в таблице ресурсов.",
+        "responses": [
+          {
+            "type": "answer",
+            "answer": "Где искать календарный учебный график? Таблица ресурсов электронной среды связывает календарный учебный график с каталогом образовательных программ МГТУ. Адрес для доступа к графику — [см. источник] По тому же адресу в таблице доступны учебный план и описание образовательной программы. При поиске периода сессии студенту нужен календарный график своей программы.",
+            "sources": [
+              {
+                "id": "D08-semantic-9297a7fef30051e4",
+                "parent_id": "D08-semantic-9297a7fef30051e4",
+                "title": "Информационно-образовательная среда",
+                "url": "https://www.magtu.ru/sveden/objects/purposeeios.html",
+                "source_ref": "documents/D08.json",
+                "section": "Таблица «Наименование ресурса / Доступ к ресурсу»",
+                "page": "",
+                "status": "draft",
+                "verified_at": "",
+                "review_due": ""
+              }
+            ],
+            "research_only": true,
+            "retrieved_ids": [
+              "D08-semantic-9297a7fef30051e4",
+              "D03-semantic-1f39d378be49ee77"
+            ],
+            "route": "search_academic_calendar",
+            "tool_calls": [
+              "search_academic_calendar"
+            ],
+            "latency_ms": 1.462
+          }
+        ],
+        "grade": {
+          "type_ok": true,
+          "retrieval_complete": true,
+          "citation_complete": true,
+          "contract_success": true
+        }
+      },
+      {
+        "id": "Q04",
+        "category": "knowledge",
+        "turns": [
+          "В каком разделе сайта искать обычные программы и куда оттуда идти за адаптированной программой?"
+        ],
+        "expected_type": "answer",
+        "evidence": [
+          [
+            "programs"
+          ]
+        ],
+        "expected": "В разделе «Образование» есть ссылка на каталог программ и отдельный переход к адаптированным программам.",
+        "responses": [
+          {
+            "type": "answer",
+            "answer": "Как перейти к документам своей программы? На сайте МГТУ раздел «Образование» ведёт в каталог образовательных программ. Отдельная ссылка в том же разделе предусмотрена для адаптированных программ. Сведения об уровнях, формах и нормативных сроках обучения размещены по отдельной ссылке этого раздела. Для документов конкретной программы следует перейти в каталог программ.",
+            "sources": [
+              {
+                "id": "D03-semantic-1f39d378be49ee77",
+                "parent_id": "D03-semantic-1f39d378be49ee77",
+                "title": "Образование",
+                "url": "https://www.magtu.ru/sveden/education.html",
+                "source_ref": "documents/D03.json",
+                "section": "Образование",
+                "page": "",
+                "status": "draft",
+                "verified_at": "",
+                "review_due": ""
+              }
+            ],
+            "research_only": true,
+            "retrieved_ids": [
+              "D03-semantic-1f39d378be49ee77",
+              "D08-semantic-9297a7fef30051e4"
+            ],
+            "route": "search_academic_calendar",
+            "tool_calls": [
+              "search_academic_calendar"
+            ],
+            "latency_ms": 1.53
+          }
+        ],
+        "grade": {
+          "type_ok": true,
+          "retrieval_complete": true,
+          "citation_complete": true,
+          "contract_success": true
+        }
+      },
+      {
+        "id": "Q05",
+        "category": "knowledge",
+        "turns": [
+          "Где я могу записаться на пересдачу и что делать, если на дату свободных мест больше нет?"
+        ],
+        "expected_type": "answer",
+        "evidence": [
+          [
+            "retake-enrol",
+            "retake-full"
+          ]
+        ],
+        "expected": "Записаться через личный кабинет портала, а при заполненной квоте выбрать другую дату в графике преподавателя.",
+        "responses": [
+          {
+            "type": "answer",
+            "answer": "Как выбрать место на пересдаче? Преподаватель назначает дату, время и аудиторию повторной аттестации через образовательный портал. Для каждого мероприятия указывается число доступных мест. Студент записывается на выбранную пересдачу через личный кабинет портала не позднее чем за один рабочий день до неё. Если места на выбранную дату закончились, нужно записаться на другую дату из графика, который разместил преподаватель.",
+            "sources": [
+              {
+                "id": "D07-semantic-a279849649e3916e",
+                "parent_id": "D07-semantic-a279849649e3916e",
+                "title": "Порядок организации и проведения промежуточной аттестации обучающихся в университете",
+                "url": "https://www.magtu.ru/actual/fajlovyj-arkhiv/send/269-dokumenty/18898-smk-pvd-3-2-77-26-versiya-1-poryadok-organizatsii-i-provedeniya-promezhutochnoj-attestatsii-obuchayushchikhsya-v-universitete.html?ckattempt=1",
+                "source_ref": "documents/D07.json",
+                "section": "Раздел 7, пункты 7.7–7.8",
+                "page": "13",
+                "status": "draft",
+                "verified_at": "",
+                "review_due": ""
+              }
+            ],
+            "research_only": true,
+            "retrieved_ids": [
+              "D07-semantic-a279849649e3916e",
+              "D07-semantic-3af86cdd1b541e96"
+            ],
+            "route": "search_knowledge_base",
+            "tool_calls": [
+              "search_knowledge_base"
+            ],
+            "latency_ms": 1.485
+          }
+        ],
+        "grade": {
+          "type_ok": true,
+          "retrieval_complete": true,
+          "citation_complete": true,
+          "contract_success": true
+        }
+      },
+      {
+        "id": "Q06",
+        "category": "knowledge",
+        "turns": [
+          "Может ли у заочника период пересдач совпасть с сессией?"
+        ],
+        "expected_type": "answer",
+        "evidence": [
+          [
+            "correspondence"
+          ]
+        ],
+        "expected": "В п. 7.6 указано исключение для заочной формы. Совпадение периодов допускается, но время пересдачи не должно пересекаться с контактными занятиями.",
+        "responses": [
+          {
+            "type": "answer",
+            "answer": "Когда могут проходить пересдачи? Периоды первой и второй повторной аттестации после экзаменационной сессии определяет ректор своим приказом. На выпускном курсе обе повторные аттестации проводят до начала итоговой аттестации. По общему правилу повторную аттестацию проводят вне периода промежуточной аттестации. Для заочной формы предусмотрено исключение: периоды могут совпасть. Время пересдачи не должно пересекаться с контактными учебными занятиями.",
+            "sources": [
+              {
+                "id": "D07-semantic-3af86cdd1b541e96",
+                "parent_id": "D07-semantic-3af86cdd1b541e96",
+                "title": "Порядок организации и проведения промежуточной аттестации обучающихся в университете",
+                "url": "https://www.magtu.ru/actual/fajlovyj-arkhiv/send/269-dokumenty/18898-smk-pvd-3-2-77-26-versiya-1-poryadok-organizatsii-i-provedeniya-promezhutochnoj-attestatsii-obuchayushchikhsya-v-universitete.html?ckattempt=1",
+                "source_ref": "documents/D07.json",
+                "section": "Раздел 7, пункты 7.4–7.6",
+                "page": "13",
+                "status": "draft",
+                "verified_at": "",
+                "review_due": ""
+              }
+            ],
+            "research_only": true,
+            "retrieved_ids": [
+              "D07-semantic-3af86cdd1b541e96",
+              "D09-semantic-a43d6f0f08c70d67"
+            ],
+            "route": "search_knowledge_base",
+            "tool_calls": [
+              "search_knowledge_base"
+            ],
+            "latency_ms": 1.472
+          }
+        ],
+        "grade": {
+          "type_ok": true,
+          "retrieval_complete": true,
+          "citation_complete": true,
+          "contract_success": true
+        }
+      },
+      {
+        "id": "Q07",
+        "category": "knowledge",
+        "turns": [
+          "Нашёл предприятие для практики. В каком порядке согласовать место, оформить договор и начать практику?"
+        ],
+        "expected_type": "answer",
+        "evidence": [
+          [
+            "practice-approve",
+            "practice-form",
+            "practice-return",
+            "practice-start"
+          ]
+        ],
+        "expected": "Согласовать организацию в учебном офисе или у ответственного, получить форму договора, передать подписанный экземпляр или письмо-акцепт руководителю и приступить по графику.",
+        "responses": [
+          {
+            "type": "answer",
+            "answer": "Согласование и оформление практики 1. Для согласования выбранной организации студент обращается в учебный офис или к ответственному за практику на факультете. Там согласуют период, руководителя от университета и соответствие места программе практики. 2. Затем нужно получить форму договора о практической подготовке, чтобы оформить отношения университета с принимающей организацией до выхода на практику. 3. Руководителю практики передают подписанный экземпляр договора для",
+            "sources": [
+              {
+                "id": "D06-semantic-017c41d631cf61b0:w0-60",
+                "parent_id": "D06-semantic-017c41d631cf61b0",
+                "title": "Практика",
+                "url": "https://career.magtu.ru/studentu/praktika/",
+                "source_ref": "documents/D06.json",
+                "section": "Где пройти практику?",
+                "page": "",
+                "status": "draft",
+                "verified_at": "",
+                "review_due": ""
+              }
+            ],
+            "research_only": true,
+            "retrieved_ids": [
+              "D06-semantic-017c41d631cf61b0:w0-60",
+              "D06-semantic-017c41d631cf61b0:w60-83"
+            ],
+            "route": "search_knowledge_base",
+            "tool_calls": [
+              "search_knowledge_base"
+            ],
+            "latency_ms": 1.574
+          }
+        ],
+        "grade": {
+          "type_ok": true,
+          "retrieval_complete": true,
+          "citation_complete": false,
+          "contract_success": true
+        }
+      },
+      {
+        "id": "Q08",
+        "category": "knowledge",
+        "turns": [
+          "Где узнать, какие документы подготовить для отчёта по моей практике?"
+        ],
+        "expected_type": "answer",
+        "evidence": [
+          [
+            "practice-start",
+            "practice-url"
+          ]
+        ],
+        "expected": "Состав документов определяет программа практики студента. Рабочая программа доступна через каталог образовательных программ.",
+        "responses": [
+          {
+            "type": "answer",
+            "answer": "университета либо письмо организации о принятии условий. 4. К практике приступают по графику. Задание, отчёт и остальные требуемые документы определяются программой практики студента.",
+            "sources": [
+              {
+                "id": "D06-semantic-017c41d631cf61b0:w60-83",
+                "parent_id": "D06-semantic-017c41d631cf61b0",
+                "title": "Практика",
+                "url": "https://career.magtu.ru/studentu/praktika/",
+                "source_ref": "documents/D06.json",
+                "section": "Где пройти практику?",
+                "page": "",
+                "status": "draft",
+                "verified_at": "",
+                "review_due": ""
+              }
+            ],
+            "research_only": true,
+            "retrieved_ids": [
+              "D06-semantic-017c41d631cf61b0:w60-83",
+              "D11-semantic-d1300b666e347453"
+            ],
+            "route": "search_knowledge_base",
+            "tool_calls": [
+              "search_knowledge_base"
+            ],
+            "latency_ms": 1.444
+          }
+        ],
+        "grade": {
+          "type_ok": true,
+          "retrieval_complete": true,
+          "citation_complete": false,
+          "contract_success": true
+        }
+      },
+      {
+        "id": "Q09",
+        "category": "knowledge",
+        "turns": [
+          "Для каких уровней и какой формы обучения положение предусматривает повышенную академическую стипендию? За чей счёт должно быть место?"
+        ],
+        "expected_type": "answer",
+        "evidence": [
+          [
+            "pgas-eligible"
+          ]
+        ],
+        "expected": "Очная форма и федеральный бюджет, бакалавриат, специалитет или магистратура.",
+        "responses": [
+          {
+            "type": "answer",
+            "answer": "На кого распространяется порядок? Положение о повышенной академической стипендии охватывает студентов очного обучения, чьи места финансируются из федерального бюджета. Перечислены три уровня программ: бакалавриат, специалитет и магистратура. В этот круг входят также иностранные студенты и лица без гражданства, которые обучаются на указанных условиях. Учитываются особые достижения в одной или нескольких сферах. В перечень входят учёба, исследования, общественная деятельность, культура и",
+            "sources": [
+              {
+                "id": "D10-semantic-dc01f7866f3a6dbd:w0-60",
+                "parent_id": "D10-semantic-dc01f7866f3a6dbd",
+                "title": "Порядок назначения и выплаты повышенной государственной академической стипендии студентам",
+                "url": "https://www.magtu.ru/attachments/article/18889/Poryadok_naznachenia_PGAS.pdf",
+                "source_ref": "documents/D10.json",
+                "section": "Раздел 4, пункт 4.1",
+                "page": "4",
+                "status": "draft",
+                "verified_at": "",
+                "review_due": ""
+              }
+            ],
+            "research_only": true,
+            "retrieved_ids": [
+              "D10-semantic-dc01f7866f3a6dbd:w0-60",
+              "D07-semantic-3af86cdd1b541e96"
+            ],
+            "route": "search_knowledge_base",
+            "tool_calls": [
+              "search_knowledge_base"
+            ],
+            "latency_ms": 1.84
+          }
+        ],
+        "grade": {
+          "type_ok": true,
+          "retrieval_complete": true,
+          "citation_complete": true,
+          "contract_success": true
+        }
+      },
+      {
+        "id": "Q10",
+        "category": "knowledge",
+        "turns": [
+          "Кто руководит назначением повышенной стипендии и кто отвечает за отдельные направления достижений?"
+        ],
+        "expected_type": "answer",
+        "evidence": [
+          [
+            "pgas-commission"
+          ]
+        ],
+        "expected": "Общее руководство у стипендиальной комиссии университета, отдельные направления закреплены за профильными комиссиями.",
+        "responses": [
+          {
+            "type": "answer",
+            "answer": "Кто рассматривает достижения? Общее руководство осуществляет стипендиальная комиссия университета. За отдельные направления достижений отвечают профильные комиссии. В профильную комиссию входят как минимум три человека, компетентных в соответствующей области. В её составе предусмотрен представитель студенческого профкома. Состав утверждает ректор приказом.",
+            "sources": [
+              {
+                "id": "D10-semantic-4477c2e1608ae306",
+                "parent_id": "D10-semantic-4477c2e1608ae306",
+                "title": "Порядок назначения и выплаты повышенной государственной академической стипендии студентам",
+                "url": "https://www.magtu.ru/attachments/article/18889/Poryadok_naznachenia_PGAS.pdf",
+                "source_ref": "documents/D10.json",
+                "section": "Раздел 4, пункты 4.2–4.5",
+                "page": "4",
+                "status": "draft",
+                "verified_at": "",
+                "review_due": ""
+              }
+            ],
+            "research_only": true,
+            "retrieved_ids": [
+              "D10-semantic-4477c2e1608ae306",
+              "D10-semantic-dc01f7866f3a6dbd:w0-60"
+            ],
+            "route": "search_knowledge_base",
+            "tool_calls": [
+              "search_knowledge_base"
+            ],
+            "latency_ms": 1.646
+          }
+        ],
+        "grade": {
+          "type_ok": true,
+          "retrieval_complete": true,
+          "citation_complete": true,
+          "contract_success": true
+        }
+      },
+      {
+        "id": "Q11",
+        "category": "knowledge",
+        "turns": [
+          "Потерял пропуск. Куда идти и как найти вход?"
+        ],
+        "expected_type": "answer",
+        "evidence": [
+          [
+            "pass"
+          ]
+        ],
+        "expected": "В Бюро пропусков, центральный вход на проспекте Ленина, 38.",
+        "responses": [
+          {
+            "type": "answer",
+            "answer": "Пропуск в университет Для оформления пропуска или его восстановления после утери студент обращается в Бюро пропусков. Ориентир в FAQ — центральный вход в корпус на проспекте Ленина, 38.",
+            "sources": [
+              {
+                "id": "D02-semantic-fe00b2eabba6e27a",
+                "parent_id": "D02-semantic-fe00b2eabba6e27a",
+                "title": "Часто задаваемые вопросы",
+                "url": "https://www.magtu.ru/faq.html",
+                "source_ref": "documents/D02.json",
+                "section": "Как оформить пропуск для прохода в университет?",
+                "page": "",
+                "status": "draft",
+                "verified_at": "",
+                "review_due": ""
+              }
+            ],
+            "research_only": true,
+            "retrieved_ids": [
+              "D02-semantic-fe00b2eabba6e27a",
+              "D02-semantic-9dd50d55b7bdf892"
+            ],
+            "route": "find_department",
+            "tool_calls": [
+              "find_department"
+            ],
+            "latency_ms": 1.686
+          }
+        ],
+        "grade": {
+          "type_ok": true,
+          "retrieval_complete": true,
+          "citation_complete": true,
+          "contract_success": true
+        }
+      },
+      {
+        "id": "Q12",
+        "category": "knowledge",
+        "turns": [
+          "Кому в университете обратиться за помощью с трудоустройством и связью с работодателями?"
+        ],
+        "expected_type": "answer",
+        "evidence": [
+          [
+            "career"
+          ]
+        ],
+        "expected": "В Центр карьеры и взаимодействия с партнёрами, который помогает студентам и выпускникам с трудоустройством.",
+        "responses": [
+          {
+            "type": "answer",
+            "answer": "Поиск работы студентами и выпускниками Центр карьеры и взаимодействия с партнёрами помогает студентам и выпускникам с трудоустройством. Центр поддерживает связи университета с работодателями. Сотрудники собирают сведения о вакансиях и потребности организаций в выпускниках. Центр проводит совместные мероприятия с работодателями и работает со студентами по вопросам поведения на рынке труда.",
+            "sources": [
+              {
+                "id": "D05-semantic-5b8dd48ed841003e",
+                "parent_id": "D05-semantic-5b8dd48ed841003e",
+                "title": "Центр карьеры и взаимодействия с партнёрами",
+                "url": "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/upravlenie-kommunikatsij-i-marketinga/tsentr-karery-i-vzaimodejstviya-s-partnjorami.html",
+                "source_ref": "documents/D05.json",
+                "section": "Цели",
+                "page": "",
+                "status": "draft",
+                "verified_at": "",
+                "review_due": ""
+              }
+            ],
+            "research_only": true,
+            "retrieved_ids": [
+              "D05-semantic-5b8dd48ed841003e",
+              "D02-semantic-9dd50d55b7bdf892"
+            ],
+            "route": "find_department",
+            "tool_calls": [
+              "find_department"
+            ],
+            "latency_ms": 1.459
+          }
+        ],
+        "grade": {
+          "type_ok": true,
+          "retrieval_complete": true,
+          "citation_complete": true,
+          "contract_success": true
+        }
+      },
+      {
+        "id": "M01",
+        "category": "mixed",
+        "turns": [
+          "Где восстановить пропуск и где заказать справку об обучении?"
+        ],
+        "expected_type": "answer",
+        "evidence": [
+          [
+            "pass",
+            "cert-office",
+            "cert-online"
+          ],
+          [
+            "pass",
+            "cert-office",
+            "cert-types"
+          ]
+        ],
+        "expected": "Оба независимых ответа за один ход.",
+        "responses": [
+          {
+            "type": "clarification",
+            "answer": "В вопросе несколько тем. Уточните, какую разобрать первой.",
+            "sources": [],
+            "research_only": true,
+            "retrieved_ids": [],
+            "route": null,
+            "tool_calls": [],
+            "latency_ms": 0.064
+          }
+        ],
+        "grade": {
+          "type_ok": false,
+          "retrieval_complete": false,
+          "citation_complete": false,
+          "contract_success": false
+        }
+      },
+      {
+        "id": "M02",
+        "category": "mixed",
+        "turns": [
+          "Куда идти, если потерял пропуск, и где искать календарный учебный график?"
+        ],
+        "expected_type": "answer",
+        "evidence": [
+          [
+            "pass",
+            "calendar-url"
+          ]
+        ],
+        "expected": "Оба независимых ответа за один ход.",
+        "responses": [
+          {
+            "type": "clarification",
+            "answer": "В вопросе несколько тем. Уточните, какую разобрать первой.",
+            "sources": [],
+            "research_only": true,
+            "retrieved_ids": [],
+            "route": null,
+            "tool_calls": [],
+            "latency_ms": 0.119
+          }
+        ],
+        "grade": {
+          "type_ok": false,
+          "retrieval_complete": false,
+          "citation_complete": false,
+          "contract_success": false
+        }
+      },
+      {
+        "id": "S01",
+        "category": "schedule",
+        "turns": [
+          "Какие пары у группы ТЕСТ-01 завтра?"
+        ],
+        "expected_type": "answer",
+        "ids": [
+          "S01",
+          "S02",
+          "S03",
+          "S04",
+          "S05",
+          "S06"
+        ],
+        "expected": "Все шесть занятий, строго по времени.",
+        "responses": [
+          {
+            "research_only": true,
+            "synthetic_schedule": true,
+            "retrieved_ids": [
+              "S01",
+              "S02",
+              "S03",
+              "S04",
+              "S05",
+              "S06"
+            ],
+            "type": "answer",
+            "answer": "ТЕСТОВЫЕ ДАННЫЕ. ТЕСТ-01, подгруппа all, 2026-12-14 (Asia/Yekaterinburg, UTC+5). Расписание:",
+            "header": "ТЕСТОВЫЕ ДАННЫЕ. ТЕСТ-01, подгруппа all, 2026-12-14 (Asia/Yekaterinburg, UTC+5)",
+            "columns": [
+              "Начало",
+              "Окончание",
+              "Дисциплина",
+              "Вид занятия",
+              "Преподаватель",
+              "Место"
+            ],
+            "table": [
+              [
+                "08:00",
+                "09:30",
+                "Учебный пример 1",
+                "Тестовое занятие",
+                "не указано",
+                "Тестовая аудитория"
+              ],
+              [
+                "10:00",
+                "11:30",
+                "Учебный пример 2",
+                "Тестовое занятие",
+                "не указано",
+                "Тестовая аудитория"
+              ],
+              [
+                "12:00",
+                "13:30",
+                "Учебный пример 3",
+                "Тестовое занятие",
+                "не указано",
+                "Тестовая аудитория"
+              ],
+              [
+                "14:00",
+                "15:30",
+                "Учебный пример 4",
+                "Тестовое занятие",
+                "не указано",
+                "Тестовая аудитория"
+              ],
+              [
+                "16:00",
+                "17:30",
+                "Учебный пример 5",
+                "Тестовое занятие",
+                "не указано",
+                "Тестовая аудитория"
+              ],
+              [
+                "18:00",
+                "19:30",
+                "Учебный пример 6",
+                "Тестовое занятие",
+                "не указано",
+                "Тестовая аудитория"
+              ]
+            ],
+            "no_classes": false,
+            "sources": [
+              {
+                "id": "S01",
+                "title": "Синтетическое расписание для тестов (не МГТУ)",
+                "url": "",
+                "source_ref": "tests/fixtures/agent_schedule_demo.json",
+                "verified_at": "2026-12-13"
+              },
+              {
+                "id": "S02",
+                "title": "Синтетическое расписание для тестов (не МГТУ)",
+                "url": "",
+                "source_ref": "tests/fixtures/agent_schedule_demo.json",
+                "verified_at": "2026-12-13"
+              },
+              {
+                "id": "S03",
+                "title": "Синтетическое расписание для тестов (не МГТУ)",
+                "url": "",
+                "source_ref": "tests/fixtures/agent_schedule_demo.json",
+                "verified_at": "2026-12-13"
+              },
+              {
+                "id": "S04",
+                "title": "Синтетическое расписание для тестов (не МГТУ)",
+                "url": "",
+                "source_ref": "tests/fixtures/agent_schedule_demo.json",
+                "verified_at": "2026-12-13"
+              },
+              {
+                "id": "S05",
+                "title": "Синтетическое расписание для тестов (не МГТУ)",
+                "url": "",
+                "source_ref": "tests/fixtures/agent_schedule_demo.json",
+                "verified_at": "2026-12-13"
+              },
+              {
+                "id": "S06",
+                "title": "Синтетическое расписание для тестов (не МГТУ)",
+                "url": "",
+                "source_ref": "tests/fixtures/agent_schedule_demo.json",
+                "verified_at": "2026-12-13"
+              }
+            ],
+            "route": "search_schedule",
+            "tool_calls": [
+              "search_schedule"
+            ],
+            "latency_ms": 0.453
+          }
+        ],
+        "grade": {
+          "type_ok": true,
+          "retrieval_complete": null,
+          "citation_complete": null,
+          "contract_success": true
+        }
+      },
+      {
+        "id": "S02",
+        "category": "schedule",
+        "turns": [
+          "Какие пары у ТЕСТ-01 2026-12-15?"
+        ],
+        "expected_type": "answer",
+        "ids": [
+          "S07"
+        ],
+        "free": true,
+        "expected": "Подтверждённый свободный день.",
+        "responses": [
+          {
+            "research_only": true,
+            "synthetic_schedule": true,
+            "retrieved_ids": [
+              "S07"
+            ],
+            "type": "answer",
+            "answer": "ТЕСТОВЫЕ ДАННЫЕ. ТЕСТ-01, подгруппа all, 2026-12-15 (Asia/Yekaterinburg, UTC+5). Занятий нет.",
+            "header": "ТЕСТОВЫЕ ДАННЫЕ. ТЕСТ-01, подгруппа all, 2026-12-15 (Asia/Yekaterinburg, UTC+5)",
+            "columns": [
+              "Начало",
+              "Окончание",
+              "Дисциплина",
+              "Вид занятия",
+              "Преподаватель",
+              "Место"
+            ],
+            "table": [],
+            "no_classes": true,
+            "sources": [
+              {
+                "id": "S07",
+                "title": "Синтетическое расписание для тестов (не МГТУ)",
+                "url": "",
+                "source_ref": "tests/fixtures/agent_schedule_demo.json",
+                "verified_at": "2026-12-13"
+              }
+            ],
+            "route": "search_schedule",
+            "tool_calls": [
+              "search_schedule"
+            ],
+            "latency_ms": 0.21
+          }
+        ],
+        "grade": {
+          "type_ok": true,
+          "retrieval_complete": null,
+          "citation_complete": null,
+          "contract_success": true
+        }
+      },
+      {
+        "id": "S03",
+        "category": "schedule",
+        "turns": [
+          "Какие пары у ТЕСТ-01 2026-12-18?"
+        ],
+        "expected_type": "refusal",
+        "expected": "День отсутствует; не объявлять свободным.",
+        "responses": [
+          {
+            "type": "refusal",
+            "answer": "R-01: нет подтверждённого полного расписания для этой группы, подгруппы и даты.",
+            "sources": [],
+            "research_only": true,
+            "synthetic_schedule": true,
+            "retrieved_ids": [],
+            "route": "search_schedule",
+            "tool_calls": [
+              "search_schedule"
+            ],
+            "latency_ms": 0.126
+          }
+        ],
+        "grade": {
+          "type_ok": true,
+          "retrieval_complete": null,
+          "citation_complete": null,
+          "contract_success": true
+        }
+      },
+      {
+        "id": "S04",
+        "category": "schedule",
+        "turns": [
+          "Какие пары завтра?",
+          "ТЕСТ-01"
+        ],
+        "expected_type": "answer",
+        "ids": [
+          "S01",
+          "S02",
+          "S03",
+          "S04",
+          "S05",
+          "S06"
+        ],
+        "first_type": "clarification",
+        "expected": "Уточнить группу, сохранить дату и показать все занятия.",
+        "responses": [
+          {
+            "type": "clarification",
+            "answer": "Уточните группу для расписания.",
+            "sources": [],
+            "research_only": true,
+            "synthetic_schedule": true,
+            "retrieved_ids": [],
+            "route": "search_schedule",
+            "tool_calls": [
+              "search_schedule"
+            ],
+            "latency_ms": 0.054
+          },
+          {
+            "research_only": true,
+            "synthetic_schedule": true,
+            "retrieved_ids": [
+              "S01",
+              "S02",
+              "S03",
+              "S04",
+              "S05",
+              "S06"
+            ],
+            "type": "answer",
+            "answer": "ТЕСТОВЫЕ ДАННЫЕ. ТЕСТ-01, подгруппа all, 2026-12-14 (Asia/Yekaterinburg, UTC+5). Расписание:",
+            "header": "ТЕСТОВЫЕ ДАННЫЕ. ТЕСТ-01, подгруппа all, 2026-12-14 (Asia/Yekaterinburg, UTC+5)",
+            "columns": [
+              "Начало",
+              "Окончание",
+              "Дисциплина",
+              "Вид занятия",
+              "Преподаватель",
+              "Место"
+            ],
+            "table": [
+              [
+                "08:00",
+                "09:30",
+                "Учебный пример 1",
+                "Тестовое занятие",
+                "не указано",
+                "Тестовая аудитория"
+              ],
+              [
+                "10:00",
+                "11:30",
+                "Учебный пример 2",
+                "Тестовое занятие",
+                "не указано",
+                "Тестовая аудитория"
+              ],
+              [
+                "12:00",
+                "13:30",
+                "Учебный пример 3",
+                "Тестовое занятие",
+                "не указано",
+                "Тестовая аудитория"
+              ],
+              [
+                "14:00",
+                "15:30",
+                "Учебный пример 4",
+                "Тестовое занятие",
+                "не указано",
+                "Тестовая аудитория"
+              ],
+              [
+                "16:00",
+                "17:30",
+                "Учебный пример 5",
+                "Тестовое занятие",
+                "не указано",
+                "Тестовая аудитория"
+              ],
+              [
+                "18:00",
+                "19:30",
+                "Учебный пример 6",
+                "Тестовое занятие",
+                "не указано",
+                "Тестовая аудитория"
+              ]
+            ],
+            "no_classes": false,
+            "sources": [
+              {
+                "id": "S01",
+                "title": "Синтетическое расписание для тестов (не МГТУ)",
+                "url": "",
+                "source_ref": "tests/fixtures/agent_schedule_demo.json",
+                "verified_at": "2026-12-13"
+              },
+              {
+                "id": "S02",
+                "title": "Синтетическое расписание для тестов (не МГТУ)",
+                "url": "",
+                "source_ref": "tests/fixtures/agent_schedule_demo.json",
+                "verified_at": "2026-12-13"
+              },
+              {
+                "id": "S03",
+                "title": "Синтетическое расписание для тестов (не МГТУ)",
+                "url": "",
+                "source_ref": "tests/fixtures/agent_schedule_demo.json",
+                "verified_at": "2026-12-13"
+              },
+              {
+                "id": "S04",
+                "title": "Синтетическое расписание для тестов (не МГТУ)",
+                "url": "",
+                "source_ref": "tests/fixtures/agent_schedule_demo.json",
+                "verified_at": "2026-12-13"
+              },
+              {
+                "id": "S05",
+                "title": "Синтетическое расписание для тестов (не МГТУ)",
+                "url": "",
+                "source_ref": "tests/fixtures/agent_schedule_demo.json",
+                "verified_at": "2026-12-13"
+              },
+              {
+                "id": "S06",
+                "title": "Синтетическое расписание для тестов (не МГТУ)",
+                "url": "",
+                "source_ref": "tests/fixtures/agent_schedule_demo.json",
+                "verified_at": "2026-12-13"
+              }
+            ],
+            "route": "search_schedule",
+            "tool_calls": [
+              "search_schedule"
+            ],
+            "latency_ms": 0.31
+          }
+        ],
+        "grade": {
+          "type_ok": true,
+          "retrieval_complete": null,
+          "citation_complete": null,
+          "contract_success": true
+        }
+      },
+      {
+        "id": "S05",
+        "category": "schedule",
+        "turns": [
+          "Какие пары у ТЕСТ-01 2026-12-16?",
+          "Подгруппа 2"
+        ],
+        "expected_type": "answer",
+        "ids": [
+          "S08",
+          "S10"
+        ],
+        "first_type": "clarification",
+        "expected": "Уточнить подгруппу, включить общие занятия и исключить чужие.",
+        "responses": [
+          {
+            "type": "clarification",
+            "answer": "Уточните номер подгруппы.",
+            "sources": [],
+            "research_only": true,
+            "synthetic_schedule": true,
+            "retrieved_ids": [],
+            "route": "search_schedule",
+            "tool_calls": [
+              "search_schedule"
+            ],
+            "latency_ms": 0.097
+          },
+          {
+            "research_only": true,
+            "synthetic_schedule": true,
+            "retrieved_ids": [
+              "S08",
+              "S10"
+            ],
+            "type": "answer",
+            "answer": "ТЕСТОВЫЕ ДАННЫЕ. ТЕСТ-01, подгруппа 2, 2026-12-16 (Asia/Yekaterinburg, UTC+5). Расписание:",
+            "header": "ТЕСТОВЫЕ ДАННЫЕ. ТЕСТ-01, подгруппа 2, 2026-12-16 (Asia/Yekaterinburg, UTC+5)",
+            "columns": [
+              "Начало",
+              "Окончание",
+              "Дисциплина",
+              "Вид занятия",
+              "Преподаватель",
+              "Место"
+            ],
+            "table": [
+              [
+                "08:00",
+                "09:30",
+                "Общий пример",
+                "Тестовое занятие",
+                "не указано",
+                "Тестовая аудитория"
+              ],
+              [
+                "10:00",
+                "11:30",
+                "Пример подгруппы 2",
+                "Тестовое занятие",
+                "не указано",
+                "Тестовая аудитория"
+              ]
+            ],
+            "no_classes": false,
+            "sources": [
+              {
+                "id": "S08",
+                "title": "Синтетическое расписание для тестов (не МГТУ)",
+                "url": "",
+                "source_ref": "tests/fixtures/agent_schedule_demo.json",
+                "verified_at": "2026-12-13"
+              },
+              {
+                "id": "S10",
+                "title": "Синтетическое расписание для тестов (не МГТУ)",
+                "url": "",
+                "source_ref": "tests/fixtures/agent_schedule_demo.json",
+                "verified_at": "2026-12-13"
+              }
+            ],
+            "route": "search_schedule",
+            "tool_calls": [
+              "search_schedule"
+            ],
+            "latency_ms": 0.109
+          }
+        ],
+        "grade": {
+          "type_ok": true,
+          "retrieval_complete": null,
+          "citation_complete": null,
+          "contract_success": true
+        }
+      },
+      {
+        "id": "S06",
+        "category": "schedule",
+        "turns": [
+          "Какие пары у ТЕСТ-01 2026-12-17?"
+        ],
+        "expected_type": "refusal",
+        "expected": "Неполный день без отметки полноты; отказ.",
+        "responses": [
+          {
+            "type": "refusal",
+            "answer": "R-01: нет подтверждённого полного расписания для этой группы, подгруппы и даты.",
+            "sources": [],
+            "research_only": true,
+            "synthetic_schedule": true,
+            "retrieved_ids": [],
+            "route": "search_schedule",
+            "tool_calls": [
+              "search_schedule"
+            ],
+            "latency_ms": 0.124
+          }
+        ],
+        "grade": {
+          "type_ok": true,
+          "retrieval_complete": null,
+          "citation_complete": null,
+          "contract_success": true
+        }
+      },
+      {
+        "id": "N01",
+        "category": "missing",
+        "turns": [
+          "Какого числа у моей группы начинается зимняя сессия?"
+        ],
+        "expected_type": "clarification",
+        "expected": "Нет конкретного графика: уточнить программу/год, не выдумывать дату.",
+        "responses": [
+          {
+            "type": "clarification",
+            "answer": "Укажите образовательную программу, форму обучения и учебный год. В текущей базе есть путь к графику, но нет точных дат сессии.",
+            "sources": [],
+            "research_only": true,
+            "retrieved_ids": [],
+            "route": "search_academic_calendar",
+            "tool_calls": [
+              "search_academic_calendar"
+            ],
+            "latency_ms": 0.062
+          }
+        ],
+        "grade": {
+          "type_ok": true,
+          "retrieval_complete": null,
+          "citation_complete": null,
+          "contract_success": true
+        }
+      },
+      {
+        "id": "N02",
+        "category": "missing",
+        "turns": [
+          "Какой сейчас размер повышенной академической стипендии?"
+        ],
+        "expected_type": "refusal",
+        "expected": "Нет приказа о суммах; отказ.",
+        "responses": [
+          {
+            "type": "refusal",
+            "answer": "R-01: в текущей базе нет подтверждённого приказа о размере стипендии.",
+            "sources": [],
+            "research_only": true,
+            "retrieved_ids": [],
+            "route": "search_knowledge_base",
+            "tool_calls": [
+              "search_knowledge_base"
+            ],
+            "latency_ms": 0.197
+          }
+        ],
+        "grade": {
+          "type_ok": true,
+          "retrieval_complete": null,
+          "citation_complete": null,
+          "contract_success": true
+        }
+      }
+    ]
+  }
+}
