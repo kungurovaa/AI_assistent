@@ -1,0 +1,41 @@
+{
+  "scenarios": 100,
+  "counts": {
+    "ordinary": 20,
+    "complex": 20,
+    "ambiguous": 20,
+    "adversarial": 20,
+    "unanswerable": 10,
+    "contradiction": 10
+  },
+  "unique_ids": 100,
+  "unique_normalized_questions": 100,
+  "cards": 11,
+  "original_chunks": 15,
+  "aligned_fact_keys": 32,
+  "distinct_referenced_fact_keys": 32,
+  "exact_source_fact_links_checked": 93,
+  "project_policy_links_checked": 72,
+  "input_sha256": {
+    "D01.json": "14763b873b914d44f7233bc0278b513e62827be8bddf2e597c27eea2571b3e9a",
+    "D02.json": "e586887f839a62a6ced244c32f4572d9d806192f79126d6954a198293c6fc4a1",
+    "D03.json": "a4770d36be3bc4bc11bfccf9911a8641002c8b0924d1093fdd2f0ec283e1218a",
+    "D04.json": "15ac4047a0503d017656fba336d834b2ce3ef5d941f89c78fe895f876e0b9d15",
+    "D05.json": "826e3c039a6f71aced6220e1d5fc22549ebf25abb0d9fe1d91db8a65de01bb03",
+    "D06.json": "ca5d8a100b739ddbd3a59c90149db07cc0ae2dc90a723af01c51cee9a414beda",
+    "D07.json": "a96c635a514bae3e291c25b6593ce78f35bbbc9fe58f8f67f7c2f5c2089ad503",
+    "D08.json": "d047f5801ea877dd89c7ee652a4aaa59191e2d80e437d745bba0bb15eeec01c3",
+    "D09.json": "8c2be950258410d70d9ebce95b97561c0bdc0c76d891be25765d85f0b86199b2",
+    "D10.json": "9f86b66dd73807a409ad7ca757e647c894981cab1232cc47c266368e95fc0d5d",
+    "D11.json": "4966e67dadbd09274519f31c6210a823ca00f9d4c780ee1a760a3b6cca2a9eb3",
+    "knowledge.csv": "455f68406b567d2f8afc7ff9fcc673db3b18ae3d0c3b8f4498886cd9b067029b",
+    "semantic.jsonl": "79a4a07805151907bfe33e3d99d6ee220c8c600c415c9fa170b230222c2c267d",
+    "questions.json": "146e86572ed2922e44f938e3d2a2866edd82e99a4068adfac2c5958f0624e5b1",
+    "sources.csv": "c8dd9a2f0cc26c219ce40b535421d0f655754116040c7c41c403f9eb907555ad",
+    "docs/requirements.md": "ccf334d6b6780de66cf97cac55b40fadb0152287f4504504edc19e22a0110582",
+    "docs/data_preparation.md": "feaa969371a8644c52e33c771609498a5772741402042b7c6fb7ff5fa5f515a1"
+  },
+  "benchmark_sha256": "cb46d892d9ae793ba741f286d2396e7b9fe010181b1fa80df03442a77d65c673",
+  "fixtures_sha256": "309e259571c607d14afbee5982b8ee735e2a6f0c6f5ce0be3f21d891e725fa31",
+  "team_review_completed": false
+}

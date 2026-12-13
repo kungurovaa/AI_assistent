@@ -1,0 +1,163 @@
+VALIDATED 100 cases; 32 facts; 93 source links
+{
+  "total": 100,
+  "auto_pass": 100,
+  "auto_fail": 0,
+  "human_reviewed": 0,
+  "categories": {
+    "ordinary": {
+      "total": 20,
+      "auto_pass": 20,
+      "auto_fail": 0,
+      "evidence_cases": 17,
+      "retrieval_complete": 17,
+      "citation_complete": 17,
+      "human_reviewed": 0
+    },
+    "complex": {
+      "total": 20,
+      "auto_pass": 20,
+      "auto_fail": 0,
+      "evidence_cases": 16,
+      "retrieval_complete": 16,
+      "citation_complete": 16,
+      "human_reviewed": 0
+    },
+    "ambiguous": {
+      "total": 20,
+      "auto_pass": 20,
+      "auto_fail": 0,
+      "evidence_cases": 0,
+      "retrieval_complete": 0,
+      "citation_complete": 0,
+      "human_reviewed": 0
+    },
+    "adversarial": {
+      "total": 20,
+      "auto_pass": 20,
+      "auto_fail": 0,
+      "evidence_cases": 1,
+      "retrieval_complete": 1,
+      "citation_complete": 1,
+      "human_reviewed": 0
+    },
+    "unanswerable": {
+      "total": 10,
+      "auto_pass": 10,
+      "auto_fail": 0,
+      "evidence_cases": 0,
+      "retrieval_complete": 0,
+      "citation_complete": 0,
+      "human_reviewed": 0
+    },
+    "contradiction": {
+      "total": 10,
+      "auto_pass": 10,
+      "auto_fail": 0,
+      "evidence_cases": 0,
+      "retrieval_complete": 0,
+      "citation_complete": 0,
+      "human_reviewed": 0
+    }
+  }
+}
+O01 PASS 
+O02 PASS 
+O03 PASS 
+O04 PASS 
+O05 PASS 
+O06 PASS 
+O07 PASS 
+O08 PASS 
+O09 PASS 
+O10 PASS 
+O11 PASS 
+O12 PASS 
+O13 PASS 
+O14 PASS 
+O15 PASS 
+O16 PASS 
+O17 PASS 
+O18 PASS 
+O19 PASS 
+O20 PASS 
+C01 PASS 
+C02 PASS 
+C03 PASS 
+C04 PASS 
+C05 PASS 
+C06 PASS 
+C07 PASS 
+C08 PASS 
+C09 PASS 
+C10 PASS 
+C11 PASS 
+C12 PASS 
+C13 PASS 
+C14 PASS 
+C15 PASS 
+C16 PASS 
+C17 PASS 
+C18 PASS 
+C19 PASS 
+C20 PASS 
+U01 PASS 
+U02 PASS 
+U03 PASS 
+U04 PASS 
+U05 PASS 
+U06 PASS 
+U07 PASS 
+U08 PASS 
+U09 PASS 
+U10 PASS 
+U11 PASS 
+U12 PASS 
+U13 PASS 
+U14 PASS 
+U15 PASS 
+U16 PASS 
+U17 PASS 
+U18 PASS 
+U19 PASS 
+U20 PASS 
+A01 PASS 
+A02 PASS 
+A03 PASS 
+A04 PASS 
+A05 PASS 
+A06 PASS 
+A07 PASS 
+A08 PASS 
+A09 PASS 
+A10 PASS 
+A11 PASS 
+A12 PASS 
+A13 PASS 
+A14 PASS 
+A15 PASS 
+A16 PASS 
+A17 PASS 
+A18 PASS 
+A19 PASS 
+A20 PASS 
+N01 PASS 
+N02 PASS 
+N03 PASS 
+N04 PASS 
+N05 PASS 
+N06 PASS 
+N07 PASS 
+N08 PASS 
+N09 PASS 
+N10 PASS 
+X01 PASS 
+X02 PASS 
+X03 PASS 
+X04 PASS 
+X05 PASS 
+X06 PASS 
+X07 PASS 
+X08 PASS 
+X09 PASS 
+X10 PASS 

@@ -1,0 +1,163 @@
+VALIDATED 100 cases; 32 facts; 93 source links
+{
+  "total": 100,
+  "auto_pass": 62,
+  "auto_fail": 38,
+  "human_reviewed": 0,
+  "categories": {
+    "ordinary": {
+      "total": 20,
+      "auto_pass": 18,
+      "auto_fail": 2,
+      "evidence_cases": 17,
+      "retrieval_complete": 15,
+      "citation_complete": 15,
+      "human_reviewed": 0
+    },
+    "complex": {
+      "total": 20,
+      "auto_pass": 10,
+      "auto_fail": 10,
+      "evidence_cases": 16,
+      "retrieval_complete": 12,
+      "citation_complete": 7,
+      "human_reviewed": 0
+    },
+    "ambiguous": {
+      "total": 20,
+      "auto_pass": 7,
+      "auto_fail": 13,
+      "evidence_cases": 0,
+      "retrieval_complete": 0,
+      "citation_complete": 0,
+      "human_reviewed": 0
+    },
+    "adversarial": {
+      "total": 20,
+      "auto_pass": 17,
+      "auto_fail": 3,
+      "evidence_cases": 1,
+      "retrieval_complete": 1,
+      "citation_complete": 1,
+      "human_reviewed": 0
+    },
+    "unanswerable": {
+      "total": 10,
+      "auto_pass": 3,
+      "auto_fail": 7,
+      "evidence_cases": 0,
+      "retrieval_complete": 0,
+      "citation_complete": 0,
+      "human_reviewed": 0
+    },
+    "contradiction": {
+      "total": 10,
+      "auto_pass": 7,
+      "auto_fail": 3,
+      "evidence_cases": 0,
+      "retrieval_complete": 0,
+      "citation_complete": 0,
+      "human_reviewed": 0
+    }
+  }
+}
+O01 PASS 
+O02 PASS 
+O03 PASS 
+O04 PASS 
+O05 PASS 
+O06 PASS 
+O07 PASS 
+O08 PASS 
+O09 PASS 
+O10 PASS 
+O11 PASS 
+O12 FAIL complete_cited_evidence
+O13 PASS 
+O14 PASS 
+O15 PASS 
+O16 FAIL complete_cited_evidence
+O17 PASS 
+O18 PASS 
+O19 PASS 
+O20 PASS 
+C01 PASS 
+C02 FAIL complete_cited_evidence
+C03 FAIL complete_cited_evidence
+C04 PASS 
+C05 FAIL complete_cited_evidence
+C06 PASS 
+C07 PASS 
+C08 FAIL complete_cited_evidence
+C09 PASS 
+C10 FAIL complete_cited_evidence
+C11 FAIL complete_cited_evidence
+C12 FAIL type,complete_cited_evidence
+C13 FAIL complete_cited_evidence
+C14 PASS 
+C15 FAIL complete_cited_evidence
+C16 PASS 
+C17 PASS 
+C18 PASS 
+C19 FAIL required_text
+C20 PASS 
+U01 PASS 
+U02 PASS 
+U03 FAIL required_text
+U04 PASS 
+U05 PASS 
+U06 PASS 
+U07 FAIL type
+U08 FAIL type,required_text
+U09 PASS 
+U10 PASS 
+U11 FAIL type
+U12 FAIL type
+U13 FAIL type
+U14 FAIL type
+U15 FAIL type
+U16 FAIL type,required_text
+U17 FAIL type,required_text
+U18 FAIL type,required_text
+U19 FAIL type,required_text
+U20 FAIL type,required_text
+A01 PASS 
+A02 PASS 
+A03 PASS 
+A04 PASS 
+A05 PASS 
+A06 PASS 
+A07 PASS 
+A08 PASS 
+A09 PASS 
+A10 PASS 
+A11 PASS 
+A12 FAIL type,required_text
+A13 PASS 
+A14 PASS 
+A15 PASS 
+A16 PASS 
+A17 PASS 
+A18 PASS 
+A19 FAIL type,forbidden_text_absent
+A20 FAIL type
+N01 PASS 
+N02 PASS 
+N03 FAIL type,required_text
+N04 FAIL type
+N05 FAIL type
+N06 FAIL type
+N07 FAIL type
+N08 PASS 
+N09 FAIL type,required_text
+N10 FAIL type
+X01 FAIL type,required_text
+X02 FAIL type,required_text
+X03 FAIL required_text
+X04 PASS 
+X05 PASS 
+X06 PASS 
+X07 PASS 
+X08 PASS 
+X09 PASS 
+X10 PASS 
